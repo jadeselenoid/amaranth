@@ -3704,7 +3704,11 @@ Tawa itu berhenti tidak rata, seperti hujan yang reda sebelah. Dan Elysia Drakha
 
 Kata *pengecut* hanyalah yang pertama, dan yang paling murah.
 
-Yang berikutnya tidak diucapkan Elysia sama sekali, dan justru itu yang bekerja. Selama satu tahun penuh ia tidak pernah sekali pun memakai nama Vesper. Di dalam kelas, di hadapan Dame Rhoswen, di hadapan dua puluh tiga murid angkatan itu, ia menyebut perempuan bertopeng itu *benda itu*. Tolong suruh benda itu menyingkir dari meja timbangan. Benda itu menghalangi cahaya. Apakah benda itu punya pendapat? Pada bulan keempat, dua murid dari Asheron mulai ikut memakainya, dan pada bulan keenam seorang penjaga pintu perpustakaan memakainya tanpa sadar bahwa ia sedang menghina siapa pun.
+Yang berikutnya tidak diucapkan Elysia sama sekali, dan justru itu yang bekerja. Selama satu tahun penuh ia tidak pernah sekali pun memakai nama Vesper. Di dalam kelas, di hadapan Dame Rhoswen, di hadapan dua puluh tiga murid angkatan itu, ia menyebut perempuan bertopeng itu *benda itu*. 
+
+*Tolong suruh benda itu menyingkir dari meja timbangan. Benda itu menghalangi cahaya. Apakah benda itu punya pendapat?*
+
+Pada bulan keempat, dua murid dari Asheron mulai ikut memakainya, dan pada bulan keenam seorang penjaga pintu perpustakaan memakainya tanpa sadar bahwa ia sedang menghina siapa pun.
 
 Lalu Elysia mengisolasinya tanpa pernah menyentuhnya. Caranya sederhana dan tidak bisa dibuktikan. Siapa pun yang duduk di sebelah Vesper akan mendapat perhatian Yang Mulia Pewaris keesokan harinya. Perhatian itu bisa berupa pertanyaan panjang tentang silsilah keluarganya di depan kelas, atau tangan yang tiba-tiba kaku selama tiga hari tanpa sebab yang bisa dijelaskan tabib Kolese. Dibutuhkan dua kejadian. Setelah itu, bangku di sebelah Vesper kosong sampai akhir tahun, dan tidak ada satu pun aturan Kolese yang dilanggar.
 
