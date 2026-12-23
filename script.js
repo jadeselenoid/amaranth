@@ -47,7 +47,6 @@ const ICONS = {
   scroll: 'M7 3h10v18H7zM12 7v9M9 13.500l3 3 3-3',
   type: 'M4 11h16v8H4zM7 11V4h10v7M7.500 15h.01M12 15h.01M16.500 15h.01',
   reset: 'M12 5v10M8.500 11.500L12 15l3.500-3.500M5 20h14',
-  song: 'M9 18V5l11-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zM20 16a3 3 0 11-6 0 3 3 0 016 0zM9 9l11-2',
   flame: 'M12 3c4.500 5 5.500 8 5.500 11a5.500 5.500 0 01-11 0c0-2.500 1.500-4 2.500-6 .8 1.500 1.500 2 2 2 .8-2 1.200-4 1-7z'
 };
 
@@ -181,14 +180,12 @@ const Sound = {
   voices: [],
   pools: {},
   wanted: { music: null, ambient: null },
-  song: null,
-  singing: false,
-  duck: 1,
   unlock() {
     if (this.ready) return;
     this.ready = true;
     this.sync();
     setInterval(() => this.tick(), 70);
+    refreshSoundButtons();
   },
   scene(music, ambient) {
     this.wanted = { music, ambient };
@@ -214,12 +211,6 @@ const Sound = {
   },
   tick() {
     const silent = settings().muted || document.hidden;
-    this.duck = clamp(this.duck + (this.singing ? -0.035 : 0.035), 0, 1);
-    if (this.singing) {
-      this.song.volume = clamp((1 - this.duck) * settings().music, 0, 1);
-      if (silent && !this.song.paused) this.song.pause();
-      if (!silent && this.song.paused && !this.song.ended) this.song.play().catch(() => {});
-    }
     for (const voice of [...this.voices]) {
       const { element } = voice;
       const remaining = element.duration - element.currentTime;
@@ -228,7 +219,7 @@ const Sound = {
         this.start(voice.kind, voice.name);
       }
       voice.gain = clamp(voice.gain + (voice.leaving ? -0.024 : 0.024), 0, 1);
-      element.volume = silent ? 0 : clamp(voice.gain * settings()[voice.kind] * (voice.kind === 'music' ? this.duck : 0.3 + this.duck * 0.7), 0, 1);
+      element.volume = silent ? 0 : clamp(voice.gain * settings()[voice.kind], 0, 1);
       if (silent && !element.paused) element.pause();
       if (!silent && element.paused && !element.ended) element.play().catch(() => {});
       if (voice.leaving && (voice.gain === 0 || element.ended)) {
@@ -248,61 +239,28 @@ const Sound = {
     element.volume = clamp(settings().effects * level, 0, 1);
     element.play().catch(() => {});
   },
-  async toggleSong() {
-    this.unlock();
-    if (this.singing) {
-      this.song.pause();
-      this.singing = false;
-      return refreshSoundButtons();
-    }
-    if (!this.song) {
-      this.song = new Audio(CONFIG.audio.song.file);
-      this.song.addEventListener('ended', () => { this.singing = false; this.song.currentTime = 0; refreshSoundButtons(); });
-    }
-    if (settings().muted) this.toggle();
-    this.song.volume = 0;
-    try {
-      await this.song.play();
-      this.singing = true;
-    } catch {
-      this.song = null;
-      toast('Song', 'Not available yet', 'song');
-    }
-    refreshSoundButtons();
-  },
   toggle() {
-    settings().muted = !settings().muted;
+    settings().muted = this.ready && !settings().muted;
+    this.unlock();
     Store.save();
     refreshSoundButtons();
   }
 };
 
 function soundButton() {
-  const node = button('Mute', () => { Sound.unlock(); Sound.toggle(); }, { glyph: 'sound', iconOnly: true, 'data-sound': true });
-  queueMicrotask(refreshSoundButtons);
-  return node;
-}
-
-function songButton(cls = '') {
-  const node = h('button', { type: 'button', class: `btn song ${cls}`, 'data-song': true, onclick: () => Sound.toggleSong() }, icon('song'), h('span', { class: 'song-label' }), h('span', { class: 'bars', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')));
+  const node = button('Turn sound on', () => Sound.toggle(), { iconOnly: true, cls: 'sound', 'data-sound': true });
   queueMicrotask(refreshSoundButtons);
   return node;
 }
 
 function refreshSoundButtons() {
-  $$('[data-song]').forEach(node => {
-    const label = `${Sound.singing ? 'Pause' : 'Play'} the song ${CONFIG.audio.song.title}`;
-    node.classList.toggle('playing', Sound.singing);
-    $('.song-label', node).textContent = `${Sound.singing ? 'Pause' : 'Play'} “${CONFIG.audio.song.title}”`;
-    node.setAttribute('aria-label', label);
-    node.setAttribute('aria-pressed', String(Sound.singing));
-    node.title = label;
-  });
+  const on = Sound.ready && !settings().muted;
+  const label = on ? 'Turn sound off' : 'Turn sound on';
   $$('[data-sound]').forEach(node => {
-    const muted = settings().muted;
-    node.replaceChildren(icon(muted ? 'mute' : 'sound'));
-    node.setAttribute('aria-label', muted ? 'Unmute' : 'Mute');
-    node.title = muted ? 'Unmute' : 'Mute';
+    node.replaceChildren(icon(on ? 'sound' : 'mute'));
+    node.classList.toggle('on', on);
+    node.setAttribute('aria-label', label);
+    node.title = label;
   });
 }
 
@@ -776,7 +734,7 @@ function drawNav(active) {
     h('a', { class: 'brand', href: '#/title', 'aria-label': 'Title screen' }, progressRing(), h('span', {}, CONFIG.title)),
     h('nav', { 'aria-label': 'Main' }, TABS.map(tab =>
       h('a', { href: `#/${tab.id}`, class: 'tab', 'aria-current': tab.id === active ? 'page' : null }, icon(tab.glyph), h('span', {}, tab.name)))),
-    h('div', { class: 'nav-end' }, songButton(), soundButton(), state.last ? button('Continue', continueReading, { glyph: 'play', cls: 'btn-main nav-continue' }) : null));
+    h('div', { class: 'nav-end' }, soundButton(), state.last ? button('Continue', continueReading, { glyph: 'play', cls: 'btn-main nav-continue' }) : null));
 }
 
 function continueReading() {
@@ -829,7 +787,7 @@ function titleScreen() {
         link('Chapter Index', 'chapters'))),
     cover,
     story('blockquote', { class: 'title-quote' }, CONFIG.quote),
-    h('div', { class: 'title-sound' }, songButton(), soundButton()));
+    h('div', { class: 'title-sound' }, soundButton()));
   return screen;
 }
 
@@ -1206,10 +1164,10 @@ class Reader {
         button('Chapters', () => { location.hash = `#/chapters/${chapter.id}`; }, { glyph: 'back', cls: 'leave' }),
         story('p', { class: 'reader-title' }, h('small', {}, chapter.label), h('span', {}, chapter.title)),
         h('div', { class: 'reader-tools' }, this.modes, this.markButton,
-          button('Settings', () => this.openSettings(), { glyph: 'settings', iconOnly: true }), soundButton())),
+          button('Settings', () => this.openSettings(), { glyph: 'settings', iconOnly: true }))),
       this.stage,
       h('footer', { class: 'reader-foot' }, this.prevButton, this.playButton,
-        h('div', { class: 'progress', role: 'progressbar', 'aria-label': 'Chapter progress', 'aria-valuemin': 0, 'aria-valuemax': 100 }, this.bar), this.count, this.nextButton, songButton()));
+        h('div', { class: 'progress', role: 'progressbar', 'aria-label': 'Chapter progress', 'aria-valuemin': 0, 'aria-valuemax': 100 }, this.bar), this.count, this.nextButton, soundButton()));
     this.root.addEventListener('click', event => this.click(event));
     this.root.onkey = event => this.key(event);
     this.root.onmount = async () => {
@@ -1677,9 +1635,10 @@ async function route(first) {
 addEventListener('hashchange', () => route());
 addEventListener('resize', () => { if (view && view.resize) view.resize(); });
 addEventListener('pagehide', () => Store.save());
-addEventListener('pointerdown', () => Sound.unlock(), { capture: true });
+const wake = event => { if (!event.target.closest || !event.target.closest('[data-sound]')) Sound.unlock(); };
+addEventListener('pointerdown', wake, { capture: true });
 addEventListener('keydown', event => {
-  Sound.unlock();
+  if (event.key.toLowerCase() !== 'm') wake(event);
   if (event.ctrlKey || event.metaKey || event.altKey || $('dialog[open]') || event.target.matches('input')) return;
   const key = event.key.toLowerCase();
   if (key === 'm') return Sound.toggle();

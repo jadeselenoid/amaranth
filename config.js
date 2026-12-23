@@ -19,10 +19,10 @@ const CONFIG = {
   titleFlames: [[0.7238, 0.5594], [0.6952, 0.6086], [0.6014, 0.6327], [0.4655, 0.642], [0.345, 0.6415], [0.2826, 0.5813], [0.2835, 0.5362], [0.3291, 0.5213], [0.3985, 0.4965], [0.479, 0.482], [0.5615, 0.4889], [0.6379, 0.5031], [0.6978, 0.517]],
 
   audio: {
-    titleMusic: 'marsh',
+    titleMusic: 'amaranth',
     titleAmbient: 'marsh',
-    song: { title: 'Amaranth', file: 'assets/audio/amaranth.mp3' },
     music: {
+      amaranth: 'assets/audio/amaranth.mp3',
       marsh: 'assets/audio/music-marsh.mp3',
       academy: 'assets/audio/music-academy.mp3',
       throne: 'assets/audio/music-throne.mp3',
@@ -57,7 +57,7 @@ const CONFIG = {
     fontSize: 19,
     typeSpeed: 45,
     music: 0.5,
-    ambient: 0.45,
+    ambient: 0.25,
     effects: 0.6,
     muted: false,
     reducedMotion: false
