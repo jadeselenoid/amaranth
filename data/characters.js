@@ -1,46 +1,99 @@
 const CHARACTERS = [
   {
     id: "vanesha",
-    title: "Vesper dari Mereth",
+    title: "Anak Peramu Sarrowen",
     name: "Vanesha Mornhaven",
     image: "assets/images/characters/vesper.webp",
     images: [
       {
         src: "assets/images/characters/vesper.webp",
-        label: "Vesper"
+        label: "Vesper",
+        chapter: "bab-7"
       },
       {
         src: "assets/images/characters/vanesha.webp",
-        label: "Unmasked"
+        label: "Unmasked",
+        chapter: "bab-30"
       }
     ],
     text: "Anak peramu dari Tanah Rendah Sarrowen yang melihat ayahnya dieksekusi pada umur dua belas tahun. Ia menempa topeng baja dari pelat peti mati ayahnya, mengenakan jubah ungu amaranth, dan memakai nama Vesper supaya bisa mendekati Wangsa Drakhal.",
     role: [
-      "Peramu",
-      "Asisten Fakultas Bayang",
-      "Penasihat Ritual Mahkota"
+      {
+        text: "Peramu",
+        chapter: "prolog"
+      },
+      {
+        text: "Asisten Fakultas Bayang",
+        chapter: "bab-11"
+      },
+      {
+        text: "Penasihat Ritual Mahkota",
+        chapter: "bab-29"
+      }
     ],
     power: [
-      "Akar: memindahkan sakit",
-      "Bayang: menggambar lingkar"
+      {
+        text: "Akar: memindahkan sakit",
+        chapter: "bab-1"
+      },
+      {
+        text: "Bayang: menggambar lingkar",
+        chapter: "bab-13"
+      }
     ],
-    chapter: "prolog"
+    chapter: "prolog",
+    titles: [
+      {
+        text: "Anak Peramu Sarrowen",
+        chapter: "prolog"
+      },
+      {
+        text: "Vesper dari Mereth",
+        chapter: "bab-7"
+      },
+      {
+        text: "Ahli Ritual Mahkota",
+        chapter: "bab-29"
+      }
+    ]
   },
   {
     id: "elysia",
-    title: "Ratu Valdenmar",
+    title: "Pewaris Takhta Valdenmar",
     name: "Elysia Drakhal",
     image: "assets/images/characters/elysia.webp",
     text: "Anak tunggal Raja Tyrion. Rambutnya hitam bergelombang dengan pita merah, dan pisau upacara di pinggangnya tidak pernah ia tarik. Ia dididik untuk ditakuti, dan harus memutuskan sendiri ratu seperti apa yang ia inginkan.",
     role: [
-      "Pewaris takhta",
-      "Murid Kolese Ordhallen",
-      "Ratu"
+      {
+        text: "Pewaris takhta",
+        chapter: "bab-6"
+      },
+      {
+        text: "Murid Kolese Ordhallen",
+        chapter: "bab-12"
+      },
+      {
+        text: "Ratu",
+        chapter: "bab-25"
+      }
     ],
     power: [
-      "Mengecap perih dan ingatan dari darah"
+      {
+        text: "Mengecap perih dan ingatan dari darah",
+        chapter: "bab-25"
+      }
     ],
-    chapter: "bab-6"
+    chapter: "bab-6",
+    titles: [
+      {
+        text: "Pewaris Takhta Valdenmar",
+        chapter: "bab-6"
+      },
+      {
+        text: "Ratu Valdenmar",
+        chapter: "bab-25"
+      }
+    ]
   },
   {
     id: "marithe",
@@ -49,13 +102,28 @@ const CHARACTERS = [
     image: "assets/images/characters/marithe.webp",
     text: "Ibu Vanesha, perempuan berjubah ungu tua yang memimpin Lingkar Ketujuh. Pada malam kedua puluh enam Musim Abu ia membuat perjanjian dengan tiga belas lilin dan membayarnya dengan namanya sendiri, sehingga selama tujuh belas tahun hanya anaknya yang masih bisa menyebut nama itu.",
     role: [
-      "Penjaga Lingkar"
+      {
+        text: "Penjaga Lingkar",
+        chapter: "prolog"
+      }
     ],
     power: [
-      "Membuka lingkar besar",
-      "Membayar dengan nama"
+      {
+        text: "Membuka lingkar besar",
+        chapter: "prolog"
+      },
+      {
+        text: "Membayar dengan nama",
+        chapter: "bab-4"
+      }
     ],
-    chapter: "prolog"
+    chapter: "prolog",
+    titles: [
+      {
+        text: "Penjaga Lingkar Ketujuh",
+        chapter: "prolog"
+      }
+    ]
   },
   {
     id: "alaric",
@@ -64,28 +132,62 @@ const CHARACTERS = [
     image: "assets/images/characters/alaric.webp",
     text: "Ayah Vanesha, lelaki kurus dengan punggung sedikit membungkuk dan tangan yang selalu dingin. Ia mengajari anaknya memindahkan sakit ke daun, dan berkali-kali melanggar aturannya sendiri dengan menanggung sakit orang lain di tubuhnya.",
     role: [
-      "Peramu",
-      "Penyembuh"
+      {
+        text: "Peramu",
+        chapter: "bab-1"
+      },
+      {
+        text: "Penyembuh",
+        chapter: "bab-2"
+      }
     ],
     power: [
-      "Akar: memindahkan sakit ke daun"
+      {
+        text: "Akar: memindahkan sakit ke daun",
+        chapter: "bab-1"
+      }
     ],
-    chapter: "bab-1"
+    chapter: "bab-1",
+    titles: [
+      {
+        text: "Peramu Tanah Rendah",
+        chapter: "bab-1"
+      }
+    ]
   },
   {
     id: "ilva",
-    title: "Yang Mengingat",
+    title: "Perempuan dari Rawa Kelmoor",
     name: "Nenek Ilva",
     image: "assets/images/characters/ilva.webp",
     text: "Perempuan buta yang menyimpan nama seluruh anggota sekte di dalam kepalanya, karena sekte dilarang menulis daftar. Ia tinggal di rumah perahu di rawa Kelmoor dan memanggil Vanesha dengan sebutan Nak.",
     role: [
-      "Pengingat nama sekte"
+      {
+        text: "Pengingat nama sekte",
+        chapter: "bab-10"
+      }
     ],
     power: [
-      "Menghafal setiap nama",
-      "Membaca tali bersimpul"
+      {
+        text: "Menghafal setiap nama",
+        chapter: "bab-10"
+      },
+      {
+        text: "Membaca tali bersimpul",
+        chapter: "bab-10"
+      }
     ],
-    chapter: "bab-2"
+    chapter: "bab-2",
+    titles: [
+      {
+        text: "Perempuan dari Rawa Kelmoor",
+        chapter: "bab-2"
+      },
+      {
+        text: "Yang Mengingat",
+        chapter: "bab-10"
+      }
+    ]
   },
   {
     id: "rhoswen",
@@ -94,12 +196,24 @@ const CHARACTERS = [
     image: "assets/images/characters/rhoswen.webp",
     text: "Perempuan bertubuh kecil dengan rambut hitam sependek lelaki dan tangan penuh bercak putih. Bicaranya tajam, tetapi ia menerima Vesper tanpa memintanya menjelaskan topengnya.",
     role: [
-      "Guru Besar Kolese Ordhallen"
+      {
+        text: "Guru Besar Kolese Ordhallen",
+        chapter: "bab-11"
+      }
     ],
     power: [
-      "Bayang: mengajarkan lingkar"
+      {
+        text: "Bayang: mengajarkan lingkar",
+        chapter: "bab-13"
+      }
     ],
-    chapter: "bab-11"
+    chapter: "bab-11",
+    titles: [
+      {
+        text: "Guru Besar Fakultas Bayang",
+        chapter: "bab-11"
+      }
+    ]
   },
   {
     id: "tyrion",
@@ -108,12 +222,24 @@ const CHARACTERS = [
     image: "assets/images/characters/tyrion.webp",
     text: "Raja Valdenmar, Penjaga Delapan Kadipaten, dan ayah Elysia. Ia memerintah dengan rasa takut selama puluhan tahun. Hal yang paling mengganggu Vanesha adalah wajahnya yang ternyata biasa saja.",
     role: [
-      "Raja Valdenmar"
+      {
+        text: "Raja Valdenmar",
+        chapter: "bab-6"
+      }
     ],
     power: [
-      "Pemegang Jantung Besi"
+      {
+        text: "Pemegang Jantung Besi",
+        chapter: "bab-6"
+      }
     ],
-    chapter: "bab-6"
+    chapter: "bab-6",
+    titles: [
+      {
+        text: "Yang Bertangan Besi",
+        chapter: "bab-6"
+      }
+    ]
   },
   {
     id: "crest",
@@ -122,13 +248,28 @@ const CHARACTERS = [
     image: "assets/images/characters/crest.webp",
     text: "Panglima kerajaan yang kurus, dengan rambut kelabu dipangkas pendek. Suaranya tenang dan sopan sempurna, dan selama sembilan belas tahun tidak seorang pun di istana pernah mendengarnya meninggikan suara.",
     role: [
-      "Marsekal",
-      "Pelindung Mahkota"
+      {
+        text: "Marsekal",
+        chapter: "bab-13"
+      },
+      {
+        text: "Pelindung Mahkota",
+        chapter: "bab-25"
+      }
     ],
     power: [
-      "Memegang seluruh garnisun"
+      {
+        text: "Memegang seluruh garnisun",
+        chapter: "bab-13"
+      }
     ],
-    chapter: "bab-13"
+    chapter: "bab-13",
+    titles: [
+      {
+        text: "Marsekal Valdenmar",
+        chapter: "bab-13"
+      }
+    ]
   },
   {
     id: "hett",
@@ -137,12 +278,24 @@ const CHARACTERS = [
     image: "assets/images/characters/hett.webp",
     text: "Penasihat dua orang pemegang takhta, dengan suara merdu dan kebiasaan memutar cincin jabatannya. Ia menghitung setiap langkah Ratu sebelum orang lain sadar ada yang perlu dihitung.",
     role: [
-      "Kanselir"
+      {
+        text: "Kanselir",
+        chapter: "bab-26"
+      }
     ],
     power: [
-      "Penasihat takhta"
+      {
+        text: "Penasihat takhta",
+        chapter: "bab-26"
+      }
     ],
-    chapter: "bab-26"
+    chapter: "bab-26",
+    titles: [
+      {
+        text: "Kanselir Valdenmar",
+        chapter: "bab-26"
+      }
+    ]
   },
   {
     id: "teo",
@@ -151,13 +304,28 @@ const CHARACTERS = [
     image: "assets/images/characters/teo.webp",
     text: "Anak tukang kayu dari Harrowmere yang masuk Kolese karena Dame Rhoswen melihatnya menyembuhkan kuda. Ia orang pertama yang menyapa Vesper di Kolese, dan tidak keberatan ketika Vesper tidak mau menyebut nama keluarganya.",
     role: [
-      "Mahasiswa",
-      "Tukang kayu"
+      {
+        text: "Mahasiswa",
+        chapter: "bab-11"
+      },
+      {
+        text: "Tukang kayu",
+        chapter: "bab-11"
+      }
     ],
     power: [
-      "Akar: menyembuhkan"
+      {
+        text: "Akar: menyembuhkan",
+        chapter: "bab-11"
+      }
     ],
-    chapter: "bab-11"
+    chapter: "bab-11",
+    titles: [
+      {
+        text: "Mahasiswa Fakultas Akar",
+        chapter: "bab-11"
+      }
+    ]
   },
   {
     id: "lirren",
@@ -166,13 +334,28 @@ const CHARACTERS = [
     image: "assets/images/characters/lirren.webp",
     text: "Pendeta Tungku Corvhein yang masih muda, cucu pendeta yang membacakan eksekusi di Lapangan Abu. Ia dipanggil Ratu untuk ditanyai tentang tata cara, lalu ikut menyelidiki dengan sekotak garam yang ia takar tiga kali.",
     role: [
-      "Pendeta Tungku"
+      {
+        text: "Pendeta Tungku",
+        chapter: "bab-35"
+      }
     ],
     power: [
-      "Menakar garam lingkar",
-      "Ahli tata cara"
+      {
+        text: "Menakar garam lingkar",
+        chapter: "bab-35"
+      },
+      {
+        text: "Ahli tata cara",
+        chapter: "bab-35"
+      }
     ],
-    chapter: "bab-35"
+    chapter: "bab-35",
+    titles: [
+      {
+        text: "Pendeta Tungku",
+        chapter: "bab-35"
+      }
+    ]
   },
   {
     id: "seril",
@@ -181,12 +364,24 @@ const CHARACTERS = [
     image: "assets/images/characters/seril.webp",
     text: "Pelayan Elysia selama sebelas tahun. Pada umur dua belas ia bekerja sebagai pengangkut magang di Lapangan Abu, dan sejak itu menyimpan satu keping tembaga yang tidak pernah berani ia belanjakan.",
     role: [
-      "Pelayan istana"
+      {
+        text: "Pelayan istana",
+        chapter: "bab-32"
+      }
     ],
     power: [
-      "Saksi eksekusi tahun 1186"
+      {
+        text: "Saksi eksekusi tahun 1186",
+        chapter: "bab-32"
+      }
     ],
-    chapter: "bab-32"
+    chapter: "bab-32",
+    titles: [
+      {
+        text: "Pelayan Pribadi Ratu",
+        chapter: "bab-32"
+      }
+    ]
   },
   {
     id: "davic",
@@ -195,12 +390,24 @@ const CHARACTERS = [
     image: "assets/images/characters/davic.webp",
     text: "Juru tulis berumur enam puluh tujuh tahun yang bekerja di istana selama empat puluh satu tahun. Ia membeli tintanya sendiri karena tidak suka tinta mahkota, dan namanya tercatat di dalam daftar yang ia salin.",
     role: [
-      "Juru tulis"
+      {
+        text: "Juru tulis",
+        chapter: "bab-30"
+      }
     ],
     power: [
-      "Menyalin arsip mahkota"
+      {
+        text: "Menyalin arsip mahkota",
+        chapter: "bab-30"
+      }
     ],
-    chapter: "bab-30"
+    chapter: "bab-30",
+    titles: [
+      {
+        text: "Juru Tulis Istana",
+        chapter: "bab-30"
+      }
+    ]
   },
   {
     id: "maren",
@@ -209,13 +416,27 @@ const CHARACTERS = [
     image: "assets/images/characters/maren.webp",
     text: "Lelaki tua berumur tujuh puluh satu tahun dengan rambut kelabu pendek dan tangan kiri yang kehilangan tiga jari. Ia duduk di kursi rotan di sudut rumah perahu Kelmoor, dan menjawab pertanyaan Vanesha dengan kesabaran orang yang sudah lama menunggu lawan bicara yang pantas.",
     role: [
-      "Mantan Adipati Greymarch",
-      "Anggota Lingkar Ketujuh"
+      {
+        text: "Mantan Adipati Greymarch",
+        chapter: "bab-42"
+      },
+      {
+        text: "Anggota Lingkar Ketujuh",
+        chapter: "bab-42"
+      }
     ],
     power: [
-      "Menawar, mencatat, dan menagih"
+      {
+        text: "Menawar, mencatat, dan menagih",
+        chapter: "bab-42"
+      }
     ],
     chapter: "bab-42",
-    reveal: "bab-42"
+    titles: [
+      {
+        text: "Adipati Greymarch yang Dicatat Meninggal",
+        chapter: "bab-42"
+      }
+    ]
   }
 ];

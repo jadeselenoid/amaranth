@@ -212,10 +212,10 @@ const EVIDENCE = [
     emblem: true,
     about: "Maklumat resmi wafatnya Raja Tyrion, dipaku di dekat kantor syahbandar Mereth. Vesper membacanya dalam perjalanan pulang ke Kepalan.",
     body: [
+      "Ia turun dari tanggul dan berjalan pulang ke Kepalan lewat jalan yang lebih panjang, melewati gerbang pelabuhan, dan di papan pengumuman dekat kantor syahbandar ia melihatnya, maklumat yang sudah dipaku semalam, dengan lambang anjing pemburu yang menoleh ke belakang dicap di bagian bawah.",
       "Dimaklumkan kepada seluruh Valdenmar dan kepada kota-kota sahabat:",
       "Yang Mulia Tyrion dari Wangsa Drakhal, Raja Valdenmar, Penjaga Delapan Kadipaten, Pemegang Jantung Besi, Yang Bertangan Besi, telah berpulang pada hari kesembilan belas Musim Mati, Tahun Mahkota 1201.",
-      "Penobatan pewaris akan dilaksanakan pada hari pertama Musim Panen tahun depan di Corvhein.",
-      "Ditandatangani atas nama mahkota: Iovan Crest, Marsekal Valdenmar."
+      "Penobatan pewaris akan dilaksanakan pada hari pertama Musim Panen tahun depan di Corvhein."
     ]
   },
   {
@@ -237,10 +237,10 @@ const EVIDENCE = [
     seal: "R",
     about: "Surat Dame Rhoswen Vael yang mengirim Vesper ke istana Ratu. Syaratnya hanya satu, yaitu topeng Vesper tidak boleh dibuka untuk siapa pun.",
     body: [
+      "Surat Dame Rhoswen kepada Ratu berbunyi delapan baris, dan Vesper membacanya tiga kali di kapal:",
       "Yang Mulia. Saya punya orangnya. Dia bukan dari Valdenmar, tidak berutang kepada kadipaten mana pun, dan tidak akan menjual isi laporannya kepada siapa pun karena tidak ada seorang pun di dunia ini yang mau membeli sesuatu darinya.",
       "Dia menguasai Akar dan Bayang. Dia bekerja dengan tangannya sendiri dan tidak memakai perantara hidup. Dia akan menolak dibayar lebih dari upah peramu biasa, dan saya sarankan Yang Mulia tidak memaksa.",
-      "Satu syarat. Dia tidak membuka topengnya, tidak untuk Yang Mulia, tidak untuk dewan, tidak untuk pendeta Tungku, dan tidak untuk siapa pun. Kalau syarat itu tidak bisa dipenuhi, kembalikan dia dengan kapal yang sama dan jangan tanyakan apa-apa.",
-      "Saya mengirim asisten terbaik yang pernah saya miliki dalam tiga puluh tiga tahun. Jaga dia, atau kembalikan dia utuh."
+      "Satu syarat. Dia tidak membuka topengnya, tidak untuk Yang Mulia, tidak untuk dewan, tidak untuk pendeta Tungku, dan tidak untuk siapa pun. Kalau syarat itu tidak bisa dipenuhi, kembalikan dia dengan kapal yang sama dan jangan tanyakan apa-apa."
     ]
   },
   {
@@ -250,11 +250,11 @@ const EVIDENCE = [
     title: "The Attendance Roll",
     about: "Salinan daftar hadir eksekusi Tiga Tanda sejak Tahun Mahkota 1162. Di baris inilah Vesper menemukan siapa saja yang berdiri di barisan depan ketika ayahnya dieksekusi.",
     body: [
+      "Pada jam keempat ia menemukan baris itu.",
       "TM 1186, Musim Mati, hari kesembilan. Lapangan Abu, Corvhein.",
       "Dieksekusi: Alaric Mornhaven, peramu, Tanah Rendah Sarrowen, Kadipaten Kelmoor. Tuduhan: persekongkolan dengan pelaku serangan terhadap mahkota.",
       "Algojo: Hesk Varran, pembantu algojo mahkota.",
-      "Pembacaan: Pendeta Tungku Orlen Hale.",
-      "Hadir di barisan depan: Yang Mulia Raja Tyrion Drakhal; Putri Elysia Drakhal; Marsekal Iovan Crest; Kanselir Ambrose Hett; Adipati Serrin dari Kelmoor; juru tulis Davic Orne."
+      "Pembacaan: Pendeta Tungku Orlen Hale."
     ]
   },
   {

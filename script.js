@@ -103,6 +103,7 @@ function parseBlocks(chapter) {
   chapter.blocks = chapter.text.trim().split(/\n\s*\n/).map(raw => {
     const directive = raw.match(/^\[\[(\w+):([\w./-]+)\]\]$/);
     if (directive) return { type: directive[1], id: directive[2] };
+    if (raw.startsWith('~')) return { type: 'paper', text: raw.slice(1).trim() };
     if (raw.startsWith('>')) {
       const lines = raw.split('\n').map(line => line.replace(/^>\s?/, ''));
       return { type: 'quote', text: lines.join('\n') };
@@ -165,6 +166,8 @@ const still = () => settings().reducedMotion;
 const record = id => state.chapters[id] || (state.chapters[id] = { p: 0, done: false, b: 0 });
 const peek = id => state.chapters[id] || { p: 0, done: false, b: 0 };
 const isDone = id => peek(id).done;
+const isReached = id => { const saved = peek(id); return saved.done || saved.p > 0; };
+const reached = item => !item.chapter || isReached(item.chapter);
 
 function isOpen(chapter) {
   if (CONFIG.unlockAllChapters) return true;
@@ -976,19 +979,22 @@ function archiveScreen(target) {
 
 function charactersScreen(target) {
   setScene({ image: CONFIG.images.title, atmosphere: 'ember', music: CONFIG.audio.titleMusic, ambient: 'vault' });
-  const cast = CHARACTERS.filter(entry => !entry.reveal || isDone(entry.reveal));
+  const cast = CHARACTERS.filter(reached);
   let index = Math.max(0, cast.findIndex(entry => entry.id === (target || memory.character)));
   const stage = h('div', { class: 'cast-stage' });
   const strip = h('div', { class: 'cast-strip', role: 'tablist', 'aria-label': 'Characters' }, cast.map((entry, at) =>
     h('button', { type: 'button', role: 'tab', class: 'cast-pick', title: entry.name, 'aria-label': entry.name, onclick: () => { Sound.play('tick', 0.5); show(at); } }, h('img', { src: entry.image, alt: '' }))));
-  const chips = (title, list) => [h('h3', {}, title), story('ul', { class: 'cast-chips' }, list.map(text => h('li', {}, text)))];
+  const chips = (title, list) => !list.length ? [] : [h('h3', {}, title), story('ul', { class: 'cast-chips' }, list.map(item => h('li', {}, item.text)))];
 
   function show(next) {
     index = (next + cast.length) % cast.length;
     const entry = cast[index];
     const chapter = chapterById(entry.chapter);
     memory.character = entry.id;
-    const shots = entry.images || [{ src: entry.image, label: entry.name }];
+    const open = (entry.images || []).filter(reached);
+    const shots = open.length ? open : [{ src: entry.image, label: entry.name }];
+    const known = (entry.titles || []).filter(reached);
+    const rank = known.length ? known[known.length - 1].text : entry.title;
     const art = h('img', { src: shots[0].src, alt: entry.name });
     const pose = shots.length < 2 ? null : h('div', { class: 'cast-pose' }, shots.map((shot, at) => {
       const tab = button(shot.label, () => {
@@ -1001,11 +1007,11 @@ function charactersScreen(target) {
     stage.replaceChildren(
       h('div', { class: 'cast-portrait' }, art, pose),
       h('div', { class: 'cast-text' },
-        story('small', { class: 'kicker' }, entry.title),
+        story('small', { class: 'kicker' }, rank),
         story('h2', {}, entry.name),
         story('p', { class: 'about' }, entry.text),
-        chips('Occupation', entry.role),
-        chips('Power', entry.power),
+        chips('Occupation', entry.role.filter(reached)),
+        chips('Power', entry.power.filter(reached)),
         h('a', { class: 'cast-chapter', href: `#/chapters/${chapter.id}` }, 'First seen in ', story('span', {}, `${chapter.label}, ${chapter.title}`))));
     stage.scrollTop = 0;
     $$('.cast-pick', strip).forEach((pick, at) => pick.setAttribute('aria-selected', at === index));
@@ -1013,6 +1019,8 @@ function charactersScreen(target) {
     strip.scrollTo({ left: pick.offsetLeft - strip.clientWidth / 2 + pick.offsetWidth / 2, behavior: still() ? 'auto' : 'smooth' });
   }
 
+  if (!cast.length) return h('section', { class: 'cast cast-empty' }, h('h1', { class: 'menu-title' }, 'Characters'),
+    h('p', { class: 'cast-none' }, 'No one here yet. Characters appear as you read, and their titles grow with the story.'));
   const root = h('section', { class: 'cast' }, h('h1', { class: 'menu-title' }, 'Characters'), stage,
     h('div', { class: 'cast-bar' },
       button('Previous character', () => show(index - 1), { glyph: 'prev', iconOnly: true }), strip,
@@ -1261,6 +1269,7 @@ class Reader {
       return story('p', { ...attrs, html: inline(block.text) });
     }
     if (block.type === 'quote') return story('blockquote', attrs, paragraphs(block.text));
+    if (block.type === 'paper') return h('div', attrs, h('div', { class: 'pin-wrap' }, h('div', { class: 'pinned' }, story('p', { class: 'scrawl', html: inline(block.text) })), h('span', { class: 'tape left' }), h('span', { class: 'tape right' })));
     if (block.type === 'image') return h('figure', attrs, picture(imagePath(block.id)));
     if (block.type === 'location') return this.place(block, index, attrs);
     return h('div', { ...attrs, 'aria-hidden': 'true' });
@@ -1570,7 +1579,7 @@ class Reader {
     const node = this.block(this.typed);
     const block = this.blocks[this.typed];
     this.strip.append(node);
-    if (block && (block.type === 'text' || block.type === 'quote') && !still()) {
+    if (block && (block.type === 'text' || block.type === 'quote' || block.type === 'paper') && !still()) {
       const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
       const texts = [];
       while (walker.nextNode()) texts.push(walker.currentNode);
