@@ -472,6 +472,35 @@ p.block { text-wrap: pretty; hanging-punctuation: first; }
 @keyframes leaf-forward { from { transform: rotateY(0); } to { transform: rotateY(-180deg); } }
 @keyframes leaf-backward { from { transform: rotateY(-180deg); } to { transform: rotateY(0); } }
 
+.about { font-size: 1.12rem; line-height: 1.55; color: #ddd0bd; }
+.layer-about { width: min(32rem, 100%); margin: 1.2rem auto 0; text-align: center; }
+.cast { position: absolute; inset: 84px 0 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; padding: clamp(.8rem, 2.4vh, 1.8rem) clamp(1rem, 3vw, 2.6rem) 1rem; max-width: 1440px; margin: 0 auto; }
+.cast .menu-title { margin-bottom: 0; }
+.cast-stage { grid-row: 2; min-height: 0; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 4vw, 4rem); }
+.cast-portrait { container-type: size; height: 100%; min-height: 0; display: grid; grid-template-rows: auto auto; justify-items: end; align-content: center; gap: .55rem; overflow: hidden; }
+.cast-portrait { position: relative; }
+.cast-portrait img { width: min(100cqw, 74cqh); max-height: 88cqh; height: auto; aspect-ratio: 4 / 5; object-fit: contain; filter: drop-shadow(0 .5rem 1.4rem rgba(0, 0, 0, .55)); -webkit-mask: linear-gradient(180deg, #000 68%, rgba(0, 0, 0, .72) 84%, rgba(0, 0, 0, .25) 94%, transparent 100%); mask: linear-gradient(180deg, #000 68%, rgba(0, 0, 0, .72) 84%, rgba(0, 0, 0, .25) 94%, transparent 100%); animation: settle .7s var(--ease); }
+.cast-portrait::before { content: ''; position: absolute; inset: 6% 0 12%; background: radial-gradient(ellipse 46% 44% at 50% 46%, rgba(168, 104, 44, .34), rgba(120, 62, 28, .14) 58%, transparent 74%); pointer-events: none; }
+.cast-pose .pose-btn { padding: .35rem .9rem; font-size: .76rem; letter-spacing: .14em; }
+.cast-pose .pose-btn[aria-pressed='true'] { background: var(--gold); color: #1a120b; border-color: #f0dba3; }
+.cast-pose { justify-self: center; display: flex; gap: .5rem; }
+.cast-text { display: grid; gap: .8rem; justify-items: start; max-width: 33rem; max-height: 100%; overflow: auto; padding-right: .4rem; animation: settle .7s var(--ease); }
+.cast-text .kicker { letter-spacing: .22em; }
+.cast-text h2 { font: 400 clamp(2rem, 3.6vw, 3.4rem)/1.08 var(--head); color: transparent; background: var(--gold); -webkit-background-clip: text; background-clip: text; padding-bottom: .08em; }
+.cast-text h3 { font: 600 .78rem var(--label); letter-spacing: .16em; text-transform: uppercase; color: var(--brass); margin-top: .3rem; }
+.cast-chips { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 0; }
+.cast-chips li { padding: .45rem .95rem; border: 1px solid var(--brass-line); background: rgba(24, 20, 18, .7); color: #ecdfc9; font-size: 1.04rem; }
+.cast-chapter { display: inline-block; min-height: 44px; padding-top: .7rem; color: var(--ash); font-style: italic; }
+.cast-chapter span { color: var(--lit); text-decoration: underline; text-underline-offset: .25em; }
+.cast-bar { grid-row: 3; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .8rem; padding-top: .8rem; }
+.cast-strip { position: relative; display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding: 4px; }
+.cast-strip::before, .cast-strip::after { content: ''; margin: auto; }
+.cast-pick { flex: none; width: 60px; height: 72px; border: 1px solid var(--brass-line); overflow: hidden; opacity: .6; transition: opacity .25s; }
+.cast-pick { background: linear-gradient(180deg, rgba(58, 38, 24, .55), rgba(14, 11, 10, .8)); }
+.cast-pick img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 6%; transform: scale(1.5); transform-origin: 50% 12%; -webkit-mask: linear-gradient(180deg, #000 78%, transparent 100%); mask: linear-gradient(180deg, #000 78%, transparent 100%); }
+.cast-pick:hover, .cast-pick[aria-selected='true'] { opacity: 1; }
+.cast-pick[aria-selected='true'] { outline: 2px solid #f0dba3; outline-offset: 1px; }
+
 @media (max-width: 1080px) {
   .menu { grid-template: auto auto 1fr / minmax(17rem, 1fr) minmax(19rem, 1fr); }
   .rail { grid-column: 1 / -1; flex-direction: row; margin-bottom: 1rem; }
@@ -496,6 +525,13 @@ p.block { text-wrap: pretty; hanging-punctuation: first; }
   .show-detail .detail { display: block; position: absolute; inset: 0; z-index: 3; }
   .detail-inner { padding: .3rem .3rem 1rem; }
   .detail-back { display: inline-flex; }
+  .tab { font-size: .62rem; letter-spacing: 0; }
+  .cast { inset: 0 0 calc(66px + env(safe-area-inset-bottom)); padding: 1rem 1rem .5rem; }
+  .cast-stage { overflow: auto; grid-template-columns: 1fr; align-content: start; gap: .8rem; }
+  .cast-portrait { height: min(40vh, 23rem); justify-items: center; }
+  .cast-text { max-width: none; max-height: none; overflow: visible; justify-items: center; text-align: center; padding: 0 0 .6rem; }
+  .cast-chips { justify-content: center; }
+  .cast-pick { width: 46px; height: 56px; }
   .map-screen { inset: 0 0 calc(66px + env(safe-area-inset-bottom)); }
   .split .map-frame { right: 0; bottom: 62%; }
   .map-panel { top: auto; bottom: 0; width: 100%; height: 62%; transform: translateY(102%); }
@@ -616,4 +652,26 @@ p.block { text-wrap: pretty; hanging-punctuation: first; }
   .tome { left: 81%; top: 58%; }
   [data-scene='title'] .scene-image { inset: -3% -85% -3% 0; }
   .reader { grid-template-rows: 48px minmax(0, 1fr) 48px; }
+}
+
+@media (max-height: 560px) and (min-width: 761px) {
+  .cast .menu-title { display: none; }
+  .cast-text { align-self: start; }
+  .cast-pick { width: 44px; height: 46px; }
+  .cast-bar { padding-top: .3rem; }
+}
+
+@media (max-height: 480px) {
+  .menu-archive .plate { display: none; }
+  .menu-archive .detail .actions { position: static; }
+  .menu-archive .detail .about { order: 1; }
+}
+
+@media (max-height: 760px) and (min-width: 761px) {
+  .cast-text { gap: .45rem; }
+  .cast-text h2 { font-size: 2rem; }
+  .cast-text .about { font-size: 1.04rem; line-height: 1.45; }
+  .cast-chips li { padding: .25rem .7rem; font-size: .96rem; }
+  .cast-chapter { padding-top: .3rem; }
+  .cast-pick { height: 60px; }
 }

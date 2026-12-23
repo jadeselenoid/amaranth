@@ -2,7 +2,7 @@ const CONFIG = {
   title: 'Amaranth and Ash',
   titleLines: ['Amaranth', 'and Ash'],
   byline: 'A story by Vaneshia',
-  quote: '“Kalau utang ini belum lunas waktu aku mati, jangan kautagih dari—”',
+  quote: '“Kalau utang ini belum lunas waktu aku meninggal, jangan kautagih dari—”',
   storyLanguage: 'id',
   storageKey: 'amaranth-and-ash',
   unlockAllChapters: true,

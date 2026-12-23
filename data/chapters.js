@@ -20,7 +20,7 @@ Seorang perempuan berdiri di tengah cincin itu, bertelanjang kaki.
 
 Kalau ada yang menuliskan namanya pada malam itu, tulisan itu sudah hilang sekarang. Tak seorang pun yang masih hidup bisa menyebutnya. Dalam sekte ia disebut Penjaga Lingkar Ketujuh, dan dalam rumah kecil beratap daun nipah di seberang air ia disebut Ibu, dan untuk sebagian besar sejarah Valdenmar ia tidak disebut apa-apa, karena sejarah Valdenmar ditulis oleh orang yang membakar rumahnya.
 
-Ia mengenakan jubah ungu tua yang warnanya didapat dari getah buah amaranth, dan ujung jubah itu basah karena ia berjalan ke gundukan tanpa perahu. Rambutnya diikat ke belakang dengan tali rami. Tangannya bergetar. Bukan karena takut. Perempuan itu sudah tiga kali memegang tangan orang yang sedang mati tanpa sekali pun melepaskannya; getaran itu datang dari sesuatu yang lain, sesuatu yang baru akan dimengerti orang lain dua belas tahun kemudian.
+Ia mengenakan jubah ungu tua yang warnanya didapat dari getah buah amaranth, dan ujung jubah itu basah karena ia berjalan ke gundukan tanpa perahu. Rambutnya diikat ke belakang dengan tali rami. Tangannya bergetar. Bukan karena takut. Perempuan itu sudah tiga kali memegang tangan orang yang sedang sekarat tanpa sekali pun melepaskannya; getaran itu datang dari sesuatu yang lain, sesuatu yang baru akan dimengerti orang lain dua belas tahun kemudian.
 
 Di balik rumpun gelagah, dua belas langkah dari cincin garam, seorang anak perempuan menahan napas.
 
@@ -50,7 +50,7 @@ Ibu Vanesha tidak mundur.
 
 Sunyi.
 
-“Aku mau Tyrion Drakhal mati,” katanya. “Bukan kalah. Bukan jatuh sakit. Mati, dan seluruh wangsanya ikut padam bersamanya, dan tidak ada satu pun dari mereka yang sempat memerintahkan satu pembantaian lagi.”
+“Aku mau nyawa Tyrion Drakhal,” katanya. “Bukan kekalahannya. Bukan sakitnya. Nyawanya, dan seluruh wangsanya ikut padam bersamanya, dan tidak ada satu pun dari mereka yang sempat memerintahkan satu pembantaian lagi.”
 
 Air di sekitar gundukan bergerak sekali, melingkar, seperti ada yang menarik napas di bawahnya.
 
@@ -98,7 +98,7 @@ Dalam gelap itu, ibunya berbicara. Satu kalimat. Suaranya berbeda—bukan karena
 
 Yang berhasil ia simpan hanya ini.
 
-“Kalau utang ini belum lunas waktu aku mati, jangan kautagih dari—”
+“Kalau utang ini belum lunas waktu aku meninggal, jangan kautagih dari—”
 
 Sisanya tidak ada.
 
@@ -186,7 +186,7 @@ Dan Vanesha melihatnya baik-baik, dan menyimpan segalanya, dan dua belas tahun k
 
 Mereka menyeberang bersama. Di belakang mereka, tiga belas lilin padam satu per satu dari arah yang salah, dan rawa mulai berbunyi lagi, bunyi katak dan kelelawar buah dan air yang merayap. Yang berhenti akan tenggelam.
 
-Seratus empat puluh tujuh hari kemudian, perempuan tanpa nama itu akan mati di tangga Istana Jantung Besi, tiga langkah dari Raja Tyrion Drakhal, dengan pisau upacara yang tidak sempat ia angkat.
+Seratus empat puluh tujuh hari kemudian, perempuan tanpa nama itu akan tewas di tangga Istana Jantung Besi, tiga langkah dari Raja Tyrion Drakhal, dengan pisau upacara yang tidak sempat ia angkat.
 
 Delapan belas hari sesudahnya, suaminya akan dieksekusi di Lapangan Abu dengan Tiga Tanda, sementara anak perempuan mereka menonton dari dalam kerumunan.
 
@@ -402,7 +402,7 @@ Tangan itu berhenti di puncak kepalanya.
 
 “Kapan?”
 
-“Di rumah kesebelas. Ada orang yang datang malam-malam menanyakan apakah ada tabib di gundukan ini.” Ia menarik tangannya dan memandang ke air. “Aku bilang tidak ada. Orang itu pergi, dan dua hari kemudian ada yang menemukan dia di rawa dangkal, dan aku tidak pernah tahu apakah dia mati karena yang ada di dalam dadanya atau karena aku berbohong.”
+“Di rumah kesebelas. Ada orang yang datang malam-malam menanyakan apakah ada tabib di gundukan ini.” Ia menarik tangannya dan memandang ke air. “Aku bilang tidak ada. Orang itu pergi, dan dua hari kemudian ada yang menemukan dia di rawa dangkal, dan aku tidak pernah tahu apakah dia meninggal karena yang ada di dalam dadanya atau karena aku berbohong.”
 
 Vanesha tidak tahu harus berkata apa, jadi ia tidak berkata apa-apa.
 
@@ -514,7 +514,7 @@ Ia mengulanginya lagi.
 
 Vanesha memikirkan kalimat itu lebih lama daripada yang ia sadari, dan akhirnya mengajukan pertanyaan yang sejak tadi berdiri di tenggorokannya.
 
-“Nenek,” katanya. “Kalau Nenek mati, nama-nama itu ke mana?”
+“Nenek,” katanya. “Kalau Nenek meninggal, nama-nama itu ke mana?”
 
 Nenek Ilva tertawa. Tawanya pendek dan sama sekali tidak ramah, suara orang yang baru saja mendengar pertanyaan yang sudah ia tunggu dari seseorang selama bertahun-tahun, dan tidak senang bahwa yang bertanya ternyata anak berumur dua belas tahun.
 
@@ -1114,11 +1114,11 @@ Sesuatu bergerak di sekeliling lingkaran—bukan suara, lebih seperti dua belas 
 
 “Kitab Lingkar melarangnya,” kata seorang lelaki bernama Hollis, pembuat perahu, yang tangannya penuh bekas dempul. “Baris keempat puluh satu.”
 
-“Aku hafal baris keempat puluh satu,” kata ibu Vanesha. “Aku juga hafal nama tiga puluh satu orang yang mati bulan lalu. Mau kusebutkan? Aku bisa sambil menyebut baris Kitab, kalau kau mau mendengar keduanya bersamaan.”
+“Aku hafal baris keempat puluh satu,” kata ibu Vanesha. “Aku juga hafal nama tiga puluh satu orang yang meninggal bulan lalu. Mau kusebutkan? Aku bisa sambil menyebut baris Kitab, kalau kau mau mendengar keduanya bersamaan.”
 
 “Jangan begitu,” kata Nenek Ilva pelan.
 
-“Lalu bagaimana?” Suara ibunya tidak naik. Itu yang membuatnya menakutkan. “Dua puluh dua tahun kita pindah. Dua puluh dua tahun kita mengubur orang tanpa nisan supaya nisannya tidak jadi petunjuk. Lingkar Kedua habis. Keempat dan Kelima habis sejak dua puluh empat tahun lalu. Kita yang ketujuh, dan kita tinggal dua belas orang dan empat anak. Hollis, kau punya anak perempuan. Berapa umurnya?”
+“Lalu bagaimana?” Suara ibunya tidak naik. Itu yang membuatnya menakutkan. “Dua puluh dua tahun kita pindah. Dua puluh dua tahun kita mengubur orang tanpa nisan supaya nisannya tidak jadi petunjuk. Lingkar Kedua habis. Keempat habis tahun lalu, dan Kelima membubarkan diri sendiri. Kita yang ketujuh, dan kita tinggal dua belas orang dan empat anak. Hollis, kau punya anak perempuan. Berapa umurnya?”
 
 Lelaki itu tidak menjawab.
 
@@ -1156,7 +1156,7 @@ Udara di gundukan itu berubah.
 
 “Aku Yang Mengingat.”
 
-“Dan itulah persisnya masalahmu, Ilva,” kata ibunya, dan untuk pertama kalinya malam itu suaranya naik. “Kau menyimpan nama. Kau tidak menyimpan orangnya. Kau hafal tiga puluh satu nama dari Lingkar Kedua dan kau akan hafal nama kami juga, dan ketika kau mati, kami semua akan hilang dua kali.”
+“Dan itulah persisnya masalahmu, Ilva,” kata ibunya, dan untuk pertama kalinya malam itu suaranya naik. “Kau menyimpan nama. Kau tidak menyimpan orangnya. Kau hafal tiga puluh satu nama dari Lingkar Kedua dan kau akan hafal nama kami juga, dan ketika kau meninggal, kami semua akan hilang dua kali.”
 
 Nenek Ilva tidak membalas selama beberapa saat.
 
@@ -1228,7 +1228,7 @@ Dan ibunya berdiri di tepi air hitam itu, membelakangi anaknya, dengan jubah ung
 
 “Aku mengajarimu menghitung supaya kau tidak perlu menghitung yang satu ini.”
 
-Lalu ia berjalan pulang, dan Vanesha mengikutinya dari belakang, dan di dalam rumah ayahnya sedang duduk di dekat lampu minyak dengan kaki terentang dan wajah pucat karena baru saja memindahkan bengkak kaki seorang komandan ke tubuhnya sendiri—karena tidak ada daun yang cukup kuat untuk itu, dan karena menolak berarti mati.
+Lalu ia berjalan pulang, dan Vanesha mengikutinya dari belakang, dan di dalam rumah ayahnya sedang duduk di dekat lampu minyak dengan kaki terentang dan wajah pucat karena baru saja memindahkan bengkak kaki seorang komandan ke tubuhnya sendiri—karena tidak ada daun yang cukup kuat untuk itu, dan karena menolak berarti tewas.
 
 Ayahnya melihat istrinya masuk.
 
@@ -1448,7 +1448,7 @@ Di dermaga ibunya berhenti dan membiarkan jubah basah itu meneteskan air ke papa
 
 “Yang tentang membakar satu rawa.”
 
-“Benar,” kata ibunya, tanpa jeda, tanpa melunakkan apa pun. “Kalau aku gagal, mereka akan membakar rawa ini, dan Hollis akan mati, dan anak perempuannya akan mati, dan Keluarga Marek akan mati, dan sebagian dari itu akan karena aku.”
+“Benar,” kata ibunya, tanpa jeda, tanpa melunakkan apa pun. “Kalau aku gagal, mereka akan membakar rawa ini, dan Hollis akan tewas, dan anak perempuannya akan tewas, dan Keluarga Marek akan tewas, dan sebagian dari itu akan karena aku.”
 
 Vanesha menunggu kalimat berikutnya. Kalimat yang menjelaskan. Kalimat yang membuat angka itu terdengar lebih kecil.
 
@@ -1462,7 +1462,7 @@ Vanesha tahu. Semua orang di rawa tahu.
 
 “Rawa dangkal,” katanya.
 
-“Rawa dangkal,” ulang ibunya. “Jadi pilihannya bukan antara bahaya dan aman, Nesh. Pilihannya antara mati sambil diam dan mati sambil melakukan sesuatu. Aku sudah memilih dua puluh dua rumah yang lalu.”
+“Rawa dangkal,” ulang ibunya. “Jadi pilihannya bukan antara bahaya dan aman, Nesh. Pilihannya antara habis sambil diam dan habis sambil melakukan sesuatu. Aku sudah memilih dua puluh dua rumah yang lalu.”
 
 “Ibu tidak pernah menanyakan pendapatku.”
 
@@ -1590,7 +1590,7 @@ Vanesha berdiri di barisan ketiga, memegang keranjang kosong, dan mendengarkan s
 
 Ia mendengar “dihukum di tempat”.
 
-Ia menunggu bagian yang menyebutkan apakah perempuan itu mati. Bagian itu tidak ada. Mahkota tidak pernah mengatakan “mati”; mahkota mengatakan “dihukum”, dan membiarkan orang membayangkan sendiri, karena bayangan orang selalu lebih mengerikan daripada kalimat.
+Ia menunggu bagian yang menyebutkan apakah perempuan itu tewas. Bagian itu tidak ada. Mahkota tidak pernah mengatakan “mati”; mahkota mengatakan “dihukum”, dan membiarkan orang membayangkan sendiri, karena bayangan orang selalu lebih mengerikan daripada kalimat.
 
 Malam itu, ayahnya mengepak dua tas.
 
@@ -1614,7 +1614,7 @@ Perjalanan ke Corvhein memakan waktu sebelas hari, yaitu empat hari perahu menyu
 
 Valdenmar, ternyata, bukan rawa.
 
-Valdenmar adalah ladang gandum yang dijaga menara batu. Valdenmar adalah tiga ratus biri-biri yang digiring melewati gerbang kadipaten sambil dihitung dua kali—sekali oleh penggembala, sekali oleh juru pajak. Valdenmar adalah anak-anak di Kadipaten Veyrin yang berlari mengejar gerobak mereka sambil meminta garam, dan ibu-ibu yang menarik anak-anak itu kembali begitu melihat panji di tiang gerobak.
+Valdenmar adalah negeri ladang gandum yang dijaga menara batu. Di gerbang kadipaten, tiga ratus biri-biri digiring lewat sambil dihitung dua kali, sekali oleh penggembala dan sekali oleh juru pajak. Di Kadipaten Veyrin, anak-anak berlari mengejar gerobak yang ditumpangi Vanesha dan ayahnya sambil meminta garam, sampai ibu-ibu mereka melihat panji mahkota di tiang gerobak dan buru-buru menarik mereka kembali.
 
 [[location:veyrin]]
 
@@ -1734,9 +1734,9 @@ Tanpa seragam. Rambut sependek bulu kuda. Di tangannya sebuah buku kecil, yang i
 
 Tiga Tanda dilakukan menurut urutan yang sudah ditetapkan dua ratus tahun lalu.
 
-Lidah ditandai, supaya orang mati itu dinyatakan telah berbohong kepada mahkota.
+Lidah ditandai, supaya orang yang dihukum itu dinyatakan telah berbohong kepada mahkota.
 
-Telapak tangan dibuka, supaya orang mati itu dinyatakan telah mengambil yang bukan haknya.
+Telapak tangan dibuka, supaya orang yang dihukum itu dinyatakan telah mengambil yang bukan haknya.
 
 Dan mayatnya dipertontonkan tujuh hari, supaya setiap orang yang lewat tahu bahwa mahkota punya waktu, dan rakyat tidak.
 
@@ -1820,7 +1820,7 @@ Dan ia belajar satu hal lagi, yang paling penting dan paling mahal, yaitu bahwa 
 
 Jadi setiap kali ia menolong seseorang, ia menyiapkan dulu satu mangkuk rebusan daun apa saja yang kebetulan ada, bahkan daun yang tidak berguna, supaya ada benda yang bisa ditunjuk orang sebagai penyebab. Ia memakai cara itu selama tiga puluh sembilan hari di jalan selatan, lalu selama dua belas tahun berikutnya di Jalan Tali, dan ia tidak pernah berhenti memakainya seumur hidupnya.
 
-Di Harrowmere, ia hampir mati.
+Di Harrowmere, ia hampir meninggal.
 
 Harrowmere adalah kadipaten tambang garam, dan tanahnya putih, dan udaranya membuat tenggorokan perih. Vanesha tiba di sana pada hari kedua puluh dengan demam yang ia pindahkan sendiri dari seorang anak perempuan kecil di penginapan—karena tidak ada daun di Harrowmere, tidak ada apa pun yang hijau di Harrowmere, dan karena anak itu mengingatkannya pada seseorang yang tidak bisa ia sebut namanya.
 
@@ -1924,7 +1924,7 @@ Ungu amaranth bukan warna yang bisa disalahartikan.
 
 Ia menjahit tudungnya sendiri, miring, dengan jahitan yang jelek dan kuat.
 
-Dan pada malam terakhir Musim Mati, Tahun Mahkota 1187, satu tahun dan delapan puluh dua hari setelah ayahnya mati, seorang anak perempuan berumur tiga belas tahun berdiri di loteng sebuah toko ramuan di Kota Bebas Mereth, mengenakan topeng baja dan jubah ungu, dan menggambar lingkaran garam di lantai kayu dengan tangan yang mantap.
+Dan pada malam terakhir Musim Mati, Tahun Mahkota 1187, satu tahun dan delapan puluh dua hari setelah ayahnya tewas, seorang anak perempuan berumur tiga belas tahun berdiri di loteng sebuah toko ramuan di Kota Bebas Mereth, mengenakan topeng baja dan jubah ungu, dan menggambar lingkaran garam di lantai kayu dengan tangan yang mantap.
 
 Ia tidak punya tiga belas lilin. Ia punya empat.
 
@@ -1966,7 +1966,7 @@ Mereka berdiri begitu untuk beberapa saat, dan ia tahu persis apa yang sedang te
 
 Ia sudah menyiapkan tiga jawaban.
 
-Yang pertama tentang ritus duka peramu di Tanah Rendah, yang tidak ada. Yang kedua tentang nazar untuk seorang ibu yang mati melahirkan, yang akan membuat lelaki itu berhenti bertanya karena sopan. Yang ketiga, kalau keduanya gagal, adalah keluar dari rumah itu pada sore yang sama dan tidak kembali, dan ia sudah mengepak tasnya sejak malam sebelumnya, karena ia selalu mengepak tasnya sebelum tidur.
+Yang pertama tentang ritus duka peramu di Tanah Rendah, yang tidak ada. Yang kedua tentang nazar untuk seorang ibu yang meninggal melahirkan, yang akan membuat lelaki itu berhenti bertanya karena sopan. Yang ketiga, kalau keduanya gagal, adalah keluar dari rumah itu pada sore yang sama dan tidak kembali, dan ia sudah mengepak tasnya sejak malam sebelumnya, karena ia selalu mengepak tasnya sebelum tidur.
 
 Garrick Oanes meminum tehnya.
 
@@ -2008,7 +2008,7 @@ Di Mereth, orang membayar untuk tiga hal, yaitu kapal, garam, dan diam.
 
 Vesper menjual yang ketiga.
 
-Ia membukanya dari sebuah toko sempit di Jalan Tali, di bawah papan nama yang masih bertuliskan nama pemilik lama—*G. OANES, PERAMU*—karena mengganti papan nama berarti mendaftar ulang ke Serikat Peramu, dan mendaftar ulang berarti menjawab pertanyaan. Sudah empat tahun Garrick mati dan papan itu belum ia turunkan. Sebagian orang di Jalan Tali mengira Vesper adalah anak perempuan Garrick. Vesper tidak pernah membantah, karena membantah juga termasuk menjawab pertanyaan.
+Ia membukanya dari sebuah toko sempit di Jalan Tali, di bawah papan nama yang masih bertuliskan nama pemilik lama—*G. OANES, PERAMU*—karena mengganti papan nama berarti mendaftar ulang ke Serikat Peramu, dan mendaftar ulang berarti menjawab pertanyaan. Sudah empat tahun Garrick meninggal dan papan itu belum ia turunkan. Sebagian orang di Jalan Tali mengira Vesper adalah anak perempuan Garrick. Vesper tidak pernah membantah, karena membantah juga termasuk menjawab pertanyaan.
 
 [[location:jalan-tali]]
 
@@ -2032,7 +2032,7 @@ Perempuan itu mendesis.
 
 “Sarung tangannya sobek.”
 
-“Maka jahit sarung tanganmu,” kata Vesper. Suaranya keluar teredam dari balik baja, rata, tanpa naik turun. “Aku bisa menambal kulitmu empat hari sekali sampai salah satu dari kita mati, dan kau akan terus membayar, dan aku akan terus mengambil uangmu. Tapi itu bodoh, dan aku tidak suka melayani orang bodoh dua kali seminggu.”
+“Maka jahit sarung tanganmu,” kata Vesper. Suaranya keluar teredam dari balik baja, rata, tanpa naik turun. “Aku bisa menambal kulitmu empat hari sekali sampai salah satu dari kita meninggal, dan kau akan terus membayar, dan aku akan terus mengambil uangmu. Tapi itu bodoh, dan aku tidak suka melayani orang bodoh dua kali seminggu.”
 
 Perempuan itu tertawa pendek—orang Mereth suka dibentak asal sambil dikerjakan—dan Vesper mulai bekerja.
 
@@ -2164,7 +2164,7 @@ Dua puluh tiga kantong. Dua puluh tiga orang yang pernah datang menanyakan Lingk
 
 Nenek Ilva menyimpan nama di kepalanya. Vesper menyimpan pertanyaan orang di dinding.
 
-Dari dua puluh tiga orang itu, empat belas tidak pernah datang lagi. Lima datang dua kali dan berhenti. Tiga pindah dari Mereth, dan yang satu lagi mati di dermaga dua musim lalu karena peti jatuh, dan Vanesha menyembuhkan tiga orang lain pada pagi yang sama dan tidak sempat mengerjakan yang itu.
+Dari dua puluh tiga orang itu, empat belas tidak pernah datang lagi. Lima datang dua kali dan berhenti. Tiga pindah dari Mereth, dan yang satu lagi tewas di dermaga dua musim lalu karena peti jatuh, dan Vanesha menyembuhkan tiga orang lain pada pagi yang sama dan tidak sempat mengerjakan yang itu.
 
 Ia menyimpan kantong orang itu di tempat yang sama dengan yang lain. Ia tidak pernah menurunkannya.
 
@@ -2368,7 +2368,7 @@ Perahu itu bergoyang. Air pelabuhan berbau minyak dan garam dan tali basah.
 
 Vesper merasakan sesuatu yang panas dan tidak menyenangkan naik ke tenggorokannya.
 
-“Dia tahu dia akan mati.”
+“Dia tahu dia akan tewas.”
 
 “Tentu saja dia tahu,” kata Nenek Ilva. “Dia praktisi terbaik yang pernah kulihat dalam delapan puluh empat tahun, dan dia menyerahkan namanya sendiri sebagai harga. Kau pikir orang menyerahkan nama untuk sesuatu yang dia rencanakan untuk dinikmati sesudahnya?”
 
@@ -2416,13 +2416,13 @@ Vesper memandangi tangannya sendiri di atas lututnya.
 
 “Lalu kenapa kau baru datang sekarang?” tanya Vesper. “Dua belas tahun.”
 
-“Karena dua belas tahun ini aku menunggu kau berhenti marah.” Perempuan tua itu mengangkat bahu yang kurus. “Lalu aku sadar aku akan mati lebih dulu daripada itu. Jadi aku datang sekarang.”
+“Karena dua belas tahun ini aku menunggu kau berhenti marah.” Perempuan tua itu mengangkat bahu yang kurus. “Lalu aku sadar aku akan meninggal lebih dulu daripada itu. Jadi aku datang sekarang.”
 
 “Kau datang untuk apa?”
 
 Nenek Ilva mengulurkan tangannya yang gemetar dan meletakkannya di atas lutut Vesper, dan Vesper tidak menariknya pergi, dan nanti ia akan membenci dirinya sendiri karena itu.
 
-“Lingkar Ketujuh tinggal enam orang,” kata Nenek Ilva. “Dan satu dari enam itu akan mati sebelum musim basah. Aku datang untuk memberimu semua nama yang kusimpan, Nak, karena tidak ada kepala lain yang tersisa untuk menampungnya.”
+“Lingkar Ketujuh tinggal enam orang,” kata Nenek Ilva. “Dan satu dari enam itu akan meninggal sebelum musim basah. Aku datang untuk memberimu semua nama yang kusimpan, Nak, karena tidak ada kepala lain yang tersisa untuk menampungnya.”
 
 Vesper membuka mulut untuk menolak.
 
@@ -2472,7 +2472,7 @@ Maka dimulailah empat hari yang, bertahun-tahun kemudian, akan Vesper anggap seb
 
 Nenek Ilva menyebutkan nama.
 
-Ia mulai dari Lingkar Pertama, yang habis delapan puluh tahun lalu, dan ia menyebut nama-nama itu bukan sebagai daftar melainkan sebagai cerita, *Haveth Lune, pembuat tali, yang bisa menyembuhkan luka bakar tapi tidak bisa menyembuhkan dirinya sendiri; istrinya Orla, yang bisa; anak mereka yang mati sebelum diberi nama, dan karena itu tidak dihitung, dan karena itu kita selalu menghitungnya.*
+Ia mulai dari Lingkar Pertama, yang habis delapan puluh tahun lalu, dan ia menyebut nama-nama itu bukan sebagai daftar melainkan sebagai cerita, *Haveth Lune, pembuat tali, yang bisa menyembuhkan luka bakar tapi tidak bisa menyembuhkan dirinya sendiri; istrinya Orla, yang bisa; anak mereka yang meninggal sebelum diberi nama, dan karena itu tidak dihitung, dan karena itu kita selalu menghitungnya.*
 
 Ia menyebut tiga ratus empat puluh satu nama dalam empat hari.
 
@@ -2496,7 +2496,7 @@ Vesper meletakkan takaran di meja.
 
 “Peramu. Daun demam, akar perut, salep luka.”
 
-“Tempat matinya.”
+“Tempat tewasnya.”
 
 “Lapangan Abu, Corvhein. Subuh hari kesembilan Musim Mati, Tahun Mahkota seribu seratus delapan puluh enam.”
 
@@ -2564,7 +2564,7 @@ Ia memikirkan sembilan belas lembar kertas yang masih tergulung di bawah tikar, 
 
 Nenek Ilva mengangkat kepala.
 
-“Tapi aku tidak akan jadi Yang Mengingat,” lanjut Vesper. “Yang Mengingat cuma menyimpan. Aku tidak mau menyimpan. Lingkar Ketujuh tinggal enam orang, dan kalau yang kita lakukan cuma menghafal mereka dengan rapi sampai mereka mati satu per satu, maka kita bukan sekte. Kita kuburan yang bisa bicara.”
+“Tapi aku tidak akan jadi Yang Mengingat,” lanjut Vesper. “Yang Mengingat cuma menyimpan. Aku tidak mau menyimpan. Lingkar Ketujuh tinggal enam orang, dan kalau yang kita lakukan cuma menghafal mereka dengan rapi sampai mereka meninggal satu per satu, maka kita bukan sekte. Kita kuburan yang bisa bicara.”
 
 “Dan apa yang mau kaulakukan?”
 
@@ -2584,7 +2584,7 @@ Nenek Ilva tidak bisa melihatnya. Tetapi ia mencium baunya, dan wajahnya berubah
 
 “Aku mau mendengarmu mengatakannya.”
 
-“Akar hitam Sarrowen, dikeringkan empat musim,” kata Vesper. “Dicampur dengan dua hal lain yang tidak perlu Nenek ketahui. Tidak ada rasanya. Tidak ada baunya kalau sudah dilarutkan. Orang yang meminumnya akan sakit selama sebelas hari dan mati pada hari kedua belas, dan setiap tabib di Mahkota akan menuliskan demam rawa di catatannya.”
+“Akar hitam Sarrowen, dikeringkan empat musim,” kata Vesper. “Dicampur dengan dua hal lain yang tidak perlu Nenek ketahui. Tidak ada rasanya. Tidak ada baunya kalau sudah dilarutkan. Orang yang meminumnya akan sakit selama sebelas hari dan tewas pada hari kedua belas, dan setiap tabib di Mahkota akan menuliskan demam rawa di catatannya.”
 
 “Berapa lama kau menyimpannya?”
 
@@ -2628,7 +2628,7 @@ Nenek Ilva mengangguk perlahan.
 
 “Ingat itu baik-baik,” katanya. “Karena suatu hari nanti kau akan butuh mengingat dengan tepat apa yang kaulihat sendiri dan apa yang kausimpulkan, dan orang yang mencampur keduanya adalah orang yang paling mudah dipakai oleh lingkar.”
 
-“Pewarisnya datang sembilan hari lagi,” kata Vesper. “Perempuan. Dua puluh satu tahun. Satu-satunya anak Tyrion. Kalau dia mati sebelum naik takhta, Wangsa Drakhal tidak punya penerus langsung, dan delapan kadipaten akan saling bunuh memperebutkan takhta selama sepuluh tahun, dan selama sepuluh tahun itu tidak akan ada seorang pun yang punya waktu untuk memburu sekte.”
+“Pewarisnya datang sembilan hari lagi,” kata Vesper. “Perempuan. Dua puluh satu tahun. Satu-satunya anak Tyrion. Kalau dia tewas sebelum naik takhta, Wangsa Drakhal tidak punya penerus langsung, dan delapan kadipaten akan saling bunuh memperebutkan takhta selama sepuluh tahun, dan selama sepuluh tahun itu tidak akan ada seorang pun yang punya waktu untuk memburu sekte.”
 
 “Itu hitunganmu?”
 
@@ -2642,7 +2642,7 @@ Vesper mengatupkan rahang di balik baja.
 
 “Tiga tahun?”
 
-“Kolese Ordhallen menerima asisten pengajar dari Serikat Peramu. Aku anggota nomor seratus empat belas. Aku punya dua cabang ilmu, dan tidak ada orang lain di kota ini yang punya keduanya, dan Dame Rhoswen Vael sudah dua musim mencari asisten yang tidak mati waktu memegang lingkar.” Vesper duduk kembali. “Aku akan masuk, aku akan dekat dengannya selama tiga tahun, dan aku akan memilih hari yang paling tepat. Dan kalau aku tidak menemukan hari yang tepat, aku akan menunggu sampai dia naik takhta dan menjadi orang yang dia percaya.”
+“Kolese Ordhallen menerima asisten pengajar dari Serikat Peramu. Aku anggota nomor seratus empat belas. Aku punya dua cabang ilmu, dan tidak ada orang lain di kota ini yang punya keduanya, dan Dame Rhoswen Vael sudah dua musim mencari asisten yang tidak tewas waktu memegang lingkar.” Vesper duduk kembali. “Aku akan masuk, aku akan dekat dengannya selama tiga tahun, dan aku akan memilih hari yang paling tepat. Dan kalau aku tidak menemukan hari yang tepat, aku akan menunggu sampai dia naik takhta dan menjadi orang yang dia percaya.”
 
 Nenek Ilva diam lama sekali.
 
@@ -2658,7 +2658,7 @@ Lalu ia berkata, “Kau tahu apa yang paling membuatku takut dari rencanamu?”
 
 “Kau menyuruhku memaafkan?”
 
-“Aku tidak pernah bicara soal maaf,” kata Nenek Ilva tajam. “Aku delapan puluh empat tahun, aku bukan orang suci, dan kalau Tyrion Drakhal mati besok aku akan minum anggur yang sudah kusimpan tiga puluh tahun untuk kesempatan itu. Aku bicara soal apa yang tersisa darimu sesudahnya.”
+“Aku tidak pernah bicara soal maaf,” kata Nenek Ilva tajam. “Aku delapan puluh empat tahun, aku bukan orang suci, dan kalau Tyrion Drakhal meninggal besok aku akan minum anggur yang sudah kusimpan tiga puluh tahun untuk kesempatan itu. Aku bicara soal apa yang tersisa darimu sesudahnya.”
 
 Ia mengulurkan tangan ke arah suara, dan Vesper—setelah ragu sejenak—membiarkan tangan tua itu menyentuh topengnya.
 
@@ -2902,7 +2902,7 @@ Ruang bawah itu dingin, dan Vesper menyadari bahwa ia sudah berhenti bernapas.
 
 “Kenapa?”
 
-“Karena dua musim lagi sembilan dari dua puluh tiga mahasiswaku akan jadi orang yang memutuskan apakah kota ini dibakar atau tidak,” kata Rhoswen, berbalik ke tangga, “dan aku lebih suka mereka tidak mati di ruanganku.”
+“Karena dua musim lagi sembilan dari dua puluh tiga mahasiswaku akan jadi orang yang memutuskan apakah kota ini dibakar atau tidak,” kata Rhoswen, berbalik ke tangga, “dan aku lebih suka tidak ada yang kehabisan napas di ruanganku.”
 
 Teodric Lorch menemukannya dua jam kemudian, waktu ia sedang mencoba membuka pintu kamar di menara barat dengan satu tangan.
 
@@ -2968,7 +2968,7 @@ Ia duduk dengan kemungkinan itu selama waktu yang lebih lama daripada yang panta
 
 Ia menggeleng, satu kali, di dalam kamar yang kosong.
 
-Bukan karena anak itu tidak bersalah. Vesper sudah lama berhenti memakai kata itu; kata itu tidak pernah menolong siapa pun di Lapangan Abu. Melainkan karena seorang anak perempuan yang mati di sebuah kota bebas yang jauh dari Corvhein akan sampai ke telinga ayahnya sebagai kabar tentang demam, atau kecelakaan, atau udara pesisir, dan lelaki itu akan berkabung selama satu musim dan tidak pernah sekali pun mengetahui nama yang seharusnya ia dengar.
+Bukan karena anak itu tidak bersalah. Vesper sudah lama berhenti memakai kata itu; kata itu tidak pernah menolong siapa pun di Lapangan Abu. Melainkan karena seorang anak perempuan yang tewas di sebuah kota bebas yang jauh dari Corvhein akan sampai ke telinga ayahnya sebagai kabar tentang demam, atau kecelakaan, atau udara pesisir, dan lelaki itu akan berkabung selama satu musim dan tidak pernah sekali pun mengetahui nama yang seharusnya ia dengar.
 
 Utang tidak lunas kalau yang berutang tidak tahu sedang ditagih.
 
@@ -3036,7 +3036,7 @@ Elysia turun tanpa dibantu. Ia menyerahkan tali kekang kepada seorang pengawal t
 
 Rambutnya hitam pekat, bergelombang sebahu, diikat setengah dengan pita merah. Kulitnya pucat. Gaun berkudanya hitam dengan jahitan merah di lengan, dan di pinggangnya tergantung sebuah sarung pisau upacara berhulu batu merah.
 
-Ia berumur dua puluh satu tahun dan ia berdiri dengan cara orang yang sudah menghitung berapa orang di halaman itu yang bisa ia perintahkan untuk mati.
+Ia berumur dua puluh satu tahun dan ia berdiri dengan cara orang yang sudah menghitung berapa orang di halaman itu yang bisa ia perintahkan untuk tewas.
 
 Guru Besar Kolese, seorang lelaki tua bernama Ordrec Hallam, melangkah turun dan mulai membaca sambutan.
 
@@ -3174,7 +3174,7 @@ Ia berkedip. “Ya, Dame.”
 
 Vesper tidak menjawab.
 
-“Apa pun yang sedang kauhitung,” kata Rhoswen, masih tanpa menoleh sepenuhnya, “hitunglah sampai selesai sebelum kau melakukan apa-apa. Orang yang berhenti di tengah hitungan biasanya mati di tengah hitungan juga.”
+“Apa pun yang sedang kauhitung,” kata Rhoswen, masih tanpa menoleh sepenuhnya, “hitunglah sampai selesai sebelum kau melakukan apa-apa. Orang yang berhenti di tengah hitungan biasanya tewas di tengah hitungan juga.”
 
 “Saya tidak sedang menghitung apa-apa, Dame.”
 
@@ -3366,7 +3366,7 @@ Ia pernah melihat lumut mati seperti itu satu kali sebelumnya. Umur sebelas tahu
 
 Ayahnya menyeretnya keluar dari ruangan itu dengan satu tangan di tengkuknya dan tidak berbicara kepadanya selama empat hari.
 
-Sesudah itu, selama dua belas tahun, satu-satunya tempat Elysia pernah melihat lumut berubah jadi abu adalah di dalam arsip, di laporan-laporan pembakaran sekte yang dibacakan Marsekal Crest kepada ayahnya dengan suara rata, di bagian yang menyebutkan bukti.
+Sesudah itu, selama sepuluh tahun, satu-satunya tempat Elysia pernah melihat lumut berubah jadi abu adalah di dalam arsip, di laporan-laporan pembakaran sekte yang dibacakan Marsekal Crest kepada ayahnya dengan suara rata, di bagian yang menyebutkan bukti.
 
 Lalu matanya turun ke tangan kanan Vesper.
 
@@ -3412,7 +3412,7 @@ Vesper tidak menjawab. Darah menetes dari telapak tangannya ke lantai batu Fakul
 
 Ia tersenyum di balik kalimat itu dengan cara yang membuat tiga mahasiswa di barisan belakang memalingkan wajah, dan Elysia Drakhal melihat ketiganya memalingkan wajah, dan itu bagian yang paling ia nikmati sepanjang pagi itu, dan ia tidak berusaha menyembunyikannya.
 
-“Obati tanganmu, peramu. Kau tidak berguna bagiku kalau kau mati karena nanah.”
+“Obati tanganmu, peramu. Kau tidak berguna bagiku kalau tanganmu membusuk sampai putus.”
 
 Lalu ia mencondongkan badan, dan suaranya turun sampai ke tempat yang hanya bisa dijangkau dua orang.
 
@@ -3512,7 +3512,7 @@ Yang kedua, di ruang baca. Elysia menaruh cermin tembaga kecil di atas meja yang
 
 Yang ketiga, di dapur. Elysia bertanya kepada juru masak, keras-keras, apakah asisten Fakultas Bayang makan di kamarnya karena sombong atau karena ada sesuatu di bawah baja itu yang tidak boleh dilihat orang waktu mengunyah.
 
-Yang keempat bukan ejekan. Yang keempat terjadi di tangga menara utara, ketika Vesper membawa dua peti lumut dan tergelincir di anak tangga keempat dari bawah, dan tangan yang menahan sikunya sebelum kepalanya membentur batu adalah tangan berpita merah, dan selama satu detik penuh—satu detik yang Vesper putar berulang-ulang di kepalanya selama berminggu-minggu—Elysia Drakhal tidak berkata apa-apa sama sekali, hanya memegangi sikunya dan memastikan ia berdiri, lalu menarik tangannya dan berkata, “Kalau kau mati di tanggaku, aku yang harus menulis suratnya,” dan pergi.
+Yang keempat bukan ejekan. Yang keempat terjadi di tangga menara utara, ketika Vesper membawa dua peti lumut dan tergelincir di anak tangga keempat dari bawah, dan tangan yang menahan sikunya sebelum kepalanya membentur batu adalah tangan berpita merah, dan selama satu detik penuh—satu detik yang Vesper putar berulang-ulang di kepalanya selama berminggu-minggu—Elysia Drakhal tidak berkata apa-apa sama sekali, hanya memegangi sikunya dan memastikan ia berdiri, lalu menarik tangannya dan berkata, “Kalau kau meninggal di tanggaku, aku yang harus menulis suratnya,” dan pergi.
 
 Vesper memasukkan yang keempat ke dalam hitungan dengan sangat enggan.
 
@@ -3570,7 +3570,7 @@ Di bawah angka itu ia menambahkan tiga kata, dan ketiga kata itu bukan catatan t
 
 Ia menuliskannya karena lutut kirinya memar selama sembilan hari sesudahnya, dan karena pada hari kesembilan memar itu hilang, dan karena ia mendapati dirinya kecewa bahwa memar itu hilang, sebab selama sembilan hari itu ada satu hal di tubuhnya yang setiap pagi mengingatkannya pada satu kalimat tanpa ia harus membuka buku.
 
-Sejak malam itu, halaman belakang buku kecil itu berhenti menjadi tempat ia mencatat orang mati.
+Sejak malam itu, halaman belakang buku kecil itu berhenti menjadi tempat ia mencatat nama orang yang sudah meninggal.
 
 Ia menjadi tempat ia mencatat utang.
 
@@ -3618,11 +3618,11 @@ Aula itu diam.
 
 Sesuatu di belakang tulang rusuk Vesper mengencang.
 
-“Dugaan kedua, kau sumpah. Peramu, sekte, nazar duka, apa pun yang membuat orang menutup wajah demi orang mati. Dugaan ini bertahan sampai lima bulan yang lalu.”
+“Dugaan kedua, kau sumpah. Peramu, sekte, nazar duka, apa pun yang membuat orang menutup wajah demi orang yang sudah meninggal. Dugaan ini bertahan sampai lima bulan yang lalu.”
 
 “Apa yang terjadi lima bulan lalu?”
 
-“Kau menolong pelayanku,” kata Elysia. “Orang yang bersumpah demi orang mati tidak melanggar tata krama demi orang hidup yang bukan siapa-siapa. Kau melanggar tiga sekaligus dalam satu napas. Jadi sumpahmu, kalau ada, bukan hal paling penting dalam dirimu.”
+“Kau menolong pelayanku,” kata Elysia. “Orang yang bersumpah demi orang yang sudah meninggal tidak melanggar tata krama demi orang hidup yang bukan siapa-siapa. Kau melanggar tiga sekaligus dalam satu napas. Jadi sumpahmu, kalau ada, bukan hal paling penting dalam dirimu.”
 
 Vesper tidak menjawab, karena untuk pertama kalinya dalam dua belas tahun seseorang baru saja menebak dengan benar dan salah secara bersamaan, dan ia tidak tahu mana yang lebih berbahaya.
 
@@ -3690,13 +3690,13 @@ Vesper berjalan sampai ke tengah halaman, berhenti di bawah hujan, dan berdiri d
 
 Di atas, di jendela aula besar, Elysia Drakhal berdiri memandangi halaman itu lebih lama daripada yang diperlukan seseorang yang baru saja menang.
 
-Ia menanyakannya sekali, di hari itu juga, di depan tiga puluh dua orang.
+Ia menanyakannya sekali, di hari itu juga, di depan dua puluh tiga orang.
 
 “Untuk apa topeng itu?”
 
 Ia tidak sedang bertanya. Seluruh ruangan tahu ia tidak sedang bertanya, karena ia mengucapkannya sambil tersenyum ke arah barisan belakang, seperti orang yang sudah menyiapkan kalimat berikutnya sebelum jawabannya datang. “Wajah yang jelek? Nama yang buruk? Atau cuma supaya ada yang bertanya?”
 
-Dua puluh tahun kemudian, Vanesha masih bisa mengingat bunyi tawa di ruangan itu, dan masih bisa mengingat bahwa tawa itu datang dari tiga puluh satu orang, dan bahwa satu orang di barisan depan—anak laki-laki bertangan tukang kayu dari Harrowmere—tidak ikut tertawa.
+Dua puluh tahun kemudian, Vanesha masih bisa mengingat bunyi tawa di ruangan itu, dan masih bisa mengingat bahwa tawa itu datang dari dua puluh dua orang, dan bahwa satu orang di barisan depan—anak laki-laki bertangan tukang kayu dari Harrowmere—tidak ikut tertawa.
 
 “Ketiganya, Yang Mulia,” katanya.
 
@@ -3704,7 +3704,7 @@ Tawa itu berhenti tidak rata, seperti hujan yang reda sebelah. Dan Elysia Drakha
 
 Kata *pengecut* hanyalah yang pertama, dan yang paling murah.
 
-Yang berikutnya tidak diucapkan Elysia sama sekali, dan justru itu yang bekerja. Selama satu tahun penuh ia tidak pernah sekali pun memakai nama Vesper. Di dalam kelas, di hadapan Dame Rhoswen, di hadapan tiga puluh dua murid angkatan itu, ia menyebut perempuan bertopeng itu *benda itu*. Tolong suruh benda itu menyingkir dari meja timbangan. Benda itu menghalangi cahaya. Apakah benda itu punya pendapat? Pada bulan keempat, dua murid dari Asheron mulai ikut memakainya, dan pada bulan keenam seorang penjaga pintu perpustakaan memakainya tanpa sadar bahwa ia sedang menghina siapa pun.
+Yang berikutnya tidak diucapkan Elysia sama sekali, dan justru itu yang bekerja. Selama satu tahun penuh ia tidak pernah sekali pun memakai nama Vesper. Di dalam kelas, di hadapan Dame Rhoswen, di hadapan dua puluh tiga murid angkatan itu, ia menyebut perempuan bertopeng itu *benda itu*. Tolong suruh benda itu menyingkir dari meja timbangan. Benda itu menghalangi cahaya. Apakah benda itu punya pendapat? Pada bulan keempat, dua murid dari Asheron mulai ikut memakainya, dan pada bulan keenam seorang penjaga pintu perpustakaan memakainya tanpa sadar bahwa ia sedang menghina siapa pun.
 
 Lalu Elysia mengisolasinya tanpa pernah menyentuhnya. Caranya sederhana dan tidak bisa dibuktikan. Siapa pun yang duduk di sebelah Vesper akan mendapat perhatian Yang Mulia Pewaris keesokan harinya. Perhatian itu bisa berupa pertanyaan panjang tentang silsilah keluarganya di depan kelas, atau tangan yang tiba-tiba kaku selama tiga hari tanpa sebab yang bisa dijelaskan tabib Kolese. Dibutuhkan dua kejadian. Setelah itu, bangku di sebelah Vesper kosong sampai akhir tahun, dan tidak ada satu pun aturan Kolese yang dilanggar.
 
@@ -3852,7 +3852,7 @@ Sendok kayu itu mengikis garam di dasar baskom selama beberapa saat.
 
 “Saya mendengarkan.”
 
-“Satu pertanyaan jujur ditukar satu pertanyaan jujur. Kau boleh bertanya lebih dulu, dan kau boleh berhenti kapan saja, dan aku bersumpah atas nama wangsa saya bahwa apa pun yang keluar malam ini tidak masuk ke dalam laporan triwulan.”
+“Satu pertanyaan jujur ditukar satu pertanyaan jujur. Kau boleh bertanya lebih dulu, dan kau boleh berhenti kapan saja, dan aku bersumpah atas nama wangsaku bahwa apa pun yang keluar malam ini tidak masuk ke dalam laporan triwulan.”
 
 “Sumpah atas nama wangsa Yang Mulia tidak bernilai apa-apa bagi saya.”
 
@@ -3946,7 +3946,7 @@ Lalu ia berpikir tentang apa yang ia datang ke kota ini untuk lakukan, dan tenta
 
 Ia mengeluarkan buku kecilnya.
 
-Buku itu punya dua daftar. Yang pertama, ditulis dari depan, berisi nama orang mati, dan panjangnya sudah empat halaman. Yang kedua, ditulis dari arah belakang, berisi hal-hal yang berguna, dan di halaman itulah selama enam tahun ia mencatat setiap celah yang pernah ia temukan pada orang yang suatu hari mungkin harus ia lewati, yaitu pengawal gerbang yang minum sebelum jaga, juru tulis kadipaten yang berutang kepada dua orang sekaligus, dan tukang kunci di Pasar Tiang yang membuat dua salinan untuk setiap satu pesanan.
+Buku itu punya dua daftar. Yang pertama, ditulis dari depan, berisi nama orang yang sudah meninggal, dan panjangnya sudah empat halaman. Yang kedua, ditulis dari arah belakang, berisi hal-hal yang berguna, dan di halaman itulah selama enam tahun ia mencatat setiap celah yang pernah ia temukan pada orang yang suatu hari mungkin harus ia lewati, yaitu pengawal gerbang yang minum sebelum jaga, juru tulis kadipaten yang berutang kepada dua orang sekaligus, dan tukang kunci di Pasar Tiang yang membuat dua salinan untuk setiap satu pesanan.
 
 Ia membuka halaman itu, mencelupkan pena, dan menulis empat kata.
 
@@ -4078,7 +4078,7 @@ Elysia memandangi benda-benda itu.
 
 “Kenapa?”
 
-Vesper tidak menjawab, karena jawabannya adalah *karena orang-orang di sekitarku mati ketika aku tidak membawanya*, dan itu bukan kalimat yang bisa ia berikan kepada siapa pun, paling tidak kepada perempuan ini.
+Vesper tidak menjawab, karena jawabannya adalah *karena orang-orang di sekitarku tewas ketika aku tidak membawanya*, dan itu bukan kalimat yang bisa ia berikan kepada siapa pun, paling tidak kepada perempuan ini.
 
 Mereka mengerjakannya berdua, di genangan air, di bawah tangga batu Gang Garam, dengan hujan Musim Basah jatuh di punggung mereka.
 
@@ -4138,7 +4138,7 @@ Elysia memandanginya dari bawah selama beberapa saat.
 
 Hujan jatuh di antara mereka, di atas anjing yang bernapas, di atas genangan tempat sebuah lingkar kecil tadi digambar dengan jari.
 
-“Orang yang sudah mati,” kata Vesper.
+“Orang yang sudah meninggal,” kata Vesper.
 
 “Nah,” kata Elysia, dan berdiri, dan tidak menanyakan satu hal pun lagi sepanjang malam itu, dan Vesper menghabiskan seluruh perjalanan pulang untuk mencoba memutuskan apakah itu kesopanan atau kesabaran seorang pemburu.
 
@@ -4166,7 +4166,7 @@ Elysia tidak menjawab selama satu tanjakan penuh. Lalu ia berkata, dengan nada y
 
 “Dan itu buruk?”
 
-“Di Corvhein?” Elysia menoleh sedikit, dan air hujan jatuh dari ujung tudungnya. “Di Corvhein itu yang membuat orang mati, Vesper. Bukan kejamnya. Berhentinya.”
+“Di Corvhein?” Elysia menoleh sedikit, dan air hujan jatuh dari ujung tudungnya. “Di Corvhein itu yang membuat orang tewas, Vesper. Bukan kejamnya. Berhentinya.”
 
 Mereka sampai di Kepalan lewat tengah malam.
 
@@ -4236,11 +4236,11 @@ Rhoswen Vael melihat buku itu, lalu melihat pewaris takhta Valdenmar, lalu melih
 
 Vesper berjalan ke depan ruangan. Ia mengambil buku itu dengan tangan bersarung, dan mulai membaca.
 
-Ia membaca enam puluh nama dengan suara rata, satu per satu, dengan jeda yang benar di antara nama dan pekerjaan, persis seperti yang diminta tata cara. Tiga puluh dua murid menyalin ke dalam buku catatan masing-masing. Di barisan ketiga, seseorang menguap.
+Ia membaca enam puluh nama dengan suara rata, satu per satu, dengan jeda yang benar di antara nama dan pekerjaan, persis seperti yang diminta tata cara. Dua puluh tiga murid menyalin ke dalam buku catatan masing-masing. Di barisan ketiga, seseorang menguap.
 
 Nama keenam puluh satu adalah *Alaric Mornhaven, peramu, Tanah Rendah Sarrowen*.
 
-Vesper membacanya. Ia membacanya dengan suara yang sama, dengan jeda yang sama, dan ia tidak berhenti, dan ia tidak mengulang, dan tidak ada satu pun dari tiga puluh dua orang di ruangan itu yang mendengar perbedaan apa pun. Lalu ia membaca tiga nama berikutnya, menutup buku, dan mengembalikannya.
+Vesper membacanya. Ia membacanya dengan suara yang sama, dengan jeda yang sama, dan ia tidak berhenti, dan ia tidak mengulang, dan tidak ada satu pun dari dua puluh tiga orang di ruangan itu yang mendengar perbedaan apa pun. Lalu ia membaca tiga nama berikutnya, menutup buku, dan mengembalikannya.
 
 Tetapi Elysia Drakhal tidak sedang mendengarkan suaranya. Ia sedang menonton tangannya.
 
@@ -4298,7 +4298,7 @@ Mereka duduk berhadapan di lantai kayu. Di dinding, tergantung puluhan untai tal
 
 Vesper mengeluarkan buku kecilnya dan mencatat.
 
-Itu yang mulai tahun itu ia kerjakan setahun sekali, yaitu datang, mendengar, mencatat nama-nama anggota Sekte Amaranth yang mati atau hilang sejak kunjungan terakhir, dan membawanya kembali ke utara di dalam tas bahunya seperti orang membawa utang.
+Itu yang mulai tahun itu ia kerjakan setahun sekali, yaitu datang, mendengar, mencatat nama-nama anggota Sekte Amaranth yang meninggal atau hilang sejak kunjungan terakhir, dan membawanya kembali ke utara di dalam tas bahunya seperti orang membawa utang.
 
 “Sebut yang dari Thornfell,” kata Vesper.
 
@@ -4416,7 +4416,7 @@ Lalu ia menjawab, dan suaranya keluar lebih keras daripada yang ia rencanakan.
 
 “Anjing itu tidak mengubah apa-apa,” setuju Nenek Ilva. “Yang berubah cuma satu hal kecil, yaitu bahwa mulai sekarang kau harus membunuhnya sambil tahu. Dulu kau cuma perlu membunuhnya.”
 
-“Dengar aku,” kata Nenek Ilva, dan sekarang suaranya menjadi keras. “Aku tidak akan menyuruhmu berhenti. Aku penjaga nama, bukan penjaga nurani. Tapi aku akan mengatakan satu hal dan kau akan mengingatnya sampai mati. Lingkar tidak peduli pada niatmu. Lingkar hanya menghitung apa yang kauletakkan di dalamnya.”
+“Dengar aku,” kata Nenek Ilva, dan sekarang suaranya menjadi keras. “Aku tidak akan menyuruhmu berhenti. Aku penjaga nama, bukan penjaga nurani. Tapi aku akan mengatakan satu hal dan kau akan mengingatnya sampai akhir hidupmu. Lingkar tidak peduli pada niatmu. Lingkar hanya menghitung apa yang kauletakkan di dalamnya.”
 
 “Artinya?”
 
@@ -4426,7 +4426,7 @@ Vesper merasakan sesuatu yang dingin naik ke tengkuknya.
 
 “Ikatan perantara.”
 
-“Ikatan perantara,” ulang Nenek Ilva. “Bukan sihir. Bukan pakta. Tidak ada yang menagih apa pun. Tapi setelah tiga belas kali, tubuhmu berhenti bisa membedakan rasa sakitmu dari rasa sakitnya, dan itu tidak bisa dibatalkan, dan tidak ada ramuan untuk itu, dan satu-satunya cara memutusnya adalah salah satu dari kalian mati.”
+“Ikatan perantara,” ulang Nenek Ilva. “Bukan sihir. Bukan pakta. Tidak ada yang menagih apa pun. Tapi setelah tiga belas kali, tubuhmu berhenti bisa membedakan rasa sakitmu dari rasa sakitnya, dan itu tidak bisa dibatalkan, dan tidak ada ramuan untuk itu, dan satu-satunya cara memutusnya adalah salah satu dari kalian meninggal.”
 
 Hujan.
 
@@ -4598,7 +4598,7 @@ Kertasnya tebal dan mahal. Tulisannya rapi, bukan tulisan tangan raja melainkan 
 
 Lalu tiga baris dengan tinta berbeda:
 
-> *Aku tidak akan hidup selama yang dikira orang. Ketika aku mati, yang kauwarisi bukan takhta melainkan utang. Belajar membayar lebih cepat daripada aku dulu.*
+> *Aku tidak akan hidup selama yang dikira orang. Ketika aku meninggal, yang kauwarisi bukan takhta melainkan utang. Belajar membayar lebih cepat daripada aku dulu.*
 
 [[evidence:letter-tyrion]]
 
@@ -4660,7 +4660,7 @@ Mereka memungut pecahan cangkir tanah bersama-sama di lantai kamar menara timur,
 
 “Kenapa itu penting?”
 
-“Karena Crest akan mengingatnya,” kata Elysia. “Crest mengingat semuanya. Dia sudah di istana itu sebelum aku lahir dan dia akan ada di sana setelah ayahku mati, dan satu-satunya alasan dia tidak memandangku seperti memandang perabot adalah karena sampai sekarang dia belum yakin aku lemah.”
+“Karena Crest akan mengingatnya,” kata Elysia. “Crest mengingat semuanya. Dia sudah di istana itu sebelum aku lahir dan dia akan ada di sana setelah ayahku meninggal, dan satu-satunya alasan dia tidak memandangku seperti memandang perabot adalah karena sampai sekarang dia belum yakin aku lemah.”
 
 Ia berdiri dan membuang pecahan ke dalam tungku.
 
@@ -4752,7 +4752,7 @@ Itulah pelajaran yang akhirnya benar-benar masuk, dan yang mengubah bentuk keben
 
 Di halaman belakang buku kecilnya, ia menulis nama Marda Kell, lengkap dengan umur dan tanggal, di baris paling atas halaman baru.
 
-Halaman itu diberi judul dengan empat kata, *Yang mati karena aku.*
+Halaman itu diberi judul dengan empat kata, *Yang tewas karena aku.*
 `
   },
   {
@@ -4802,7 +4802,7 @@ Ia juga tidak merasa jijik.
 
 Yang ia rasakan adalah hal yang jauh lebih buruk, dan butuh waktu hampir satu jam baginya untuk berani menamainya. Ia merasa seperti orang yang sedang menyelesaikan tugas sekolah.
 
-Tiga belas tahun. Tiga ratus lima puluh dua nama. Sebuah lapangan berwarna abu-abu, dua belas paku besi di bawah lantai, dan seorang lelaki yang mengangkat wajah sekali ke arah barisan keempat sebelum mereka membunuhnya. Dan ujung dari semua itu adalah sebuah botol sebesar ibu jari yang dibuat dari bahan yang dicatat sebagai tumpah.
+Dua belas tahun. Tiga ratus lima puluh dua nama. Sebuah lapangan berwarna abu-abu, dua belas paku besi di bawah lantai, dan seorang lelaki yang mengangkat wajah sekali ke arah barisan keempat sebelum mereka membunuhnya. Dan ujung dari semua itu adalah sebuah botol sebesar ibu jari yang dibuat dari bahan yang dicatat sebagai tumpah.
 
 Ia memasukkan botol itu ke dalam tas bahunya.
 
@@ -4928,7 +4928,7 @@ Ia membuat lelaki itu berdiri, membuka kunci, meletakkan kunci itu di telapak ta
 
 Perempuan dan anak itu pergi dengan perahu pagi. Vanesha memastikan.
 
-Toller Breen mulai minum pada pekan itu juga dan tidak pernah berhenti, dan ketika Vanesha lewat Harrowmere lagi dua tahun kemudian, orang-orang di dermaga bercerita tentang lelaki yang mati di parit sambil berkata kepada siapa pun yang mau mendengar bahwa tangannya pernah dipakai orang lain, dan bahwa tidak ada yang percaya kepadanya, dan bahwa itu bagian yang paling buruk.
+Toller Breen mulai minum pada pekan itu juga dan tidak pernah berhenti, dan ketika Vanesha lewat Harrowmere lagi dua tahun kemudian, orang-orang di dermaga bercerita tentang lelaki yang tewas di parit sambil berkata kepada siapa pun yang mau mendengar bahwa tangannya pernah dipakai orang lain, dan bahwa tidak ada yang percaya kepadanya, dan bahwa itu bagian yang paling buruk.
 
 Vanesha memastikan itu juga.
 
@@ -4936,7 +4936,7 @@ Sejak itu ia memakainya tiga kali lagi, dan ia bisa menyebutkan keempat nama itu
 
 Buku itu untuk orang yang dibunuh mahkota. Itu alasan yang ia pakai, dan alasan itu bertahan selama bertahun-tahun karena tidak ada seorang pun yang pernah memeriksanya.
 
-Toller Breen mati karena arak. Itu kalimat kedua yang ia pakai, dan ia tahu persis pada musim apa ia mulai memakainya, dan ia tahu persis bahwa orang yang menghafal kalimat sebaik itu sedang menjawab pertanyaan yang tidak pernah ia izinkan ditanyakan keras-keras.
+Toller Breen meninggal karena arak. Itu kalimat kedua yang ia pakai, dan ia tahu persis pada musim apa ia mulai memakainya, dan ia tahu persis bahwa orang yang menghafal kalimat sebaik itu sedang menjawab pertanyaan yang tidak pernah ia izinkan ditanyakan keras-keras.
 
 Ia tidak menganggap dirinya penyihir. Ia menganggap dirinya tabib yang punya dua tangan dan satu pintu.
 
@@ -5014,7 +5014,7 @@ Yang ia bayar adalah bau terakhir ayahnya.
     text: `
 Ujian Lingkar Besar diadakan sekali setahun, pada hari terakhir Musim Basah, dan Kolese Ordhallen telah mengadakannya seratus lima puluh sembilan kali.
 
-Tiga kali di antaranya ada yang mati.
+Tiga kali di antaranya ada yang tewas.
 
 Aturannya sederhana, dan justru itu yang membuatnya mengerikan. Setiap pasangan tahun kedua menggambar satu lingkar di halaman ritual, di bawah langit terbuka, tanpa bantuan pengajar, dan menahannya tetap utuh selama satu jam penuh sementara tiga pengajar bergantian membebaninya. Bukan menyerang. Membebani—menambah berat, satu demi satu, seperti orang menumpuk batu di atas papan untuk mengetahui kapan papan itu patah.
 
@@ -5250,7 +5250,7 @@ Topeng itu bergeser dua jari. Tidak lebih. Lalu pergelangan tangan kanan Elysia 
 
 “Jangan pernah,” kata suara di balik topeng itu, sangat pelan, “menyentuh ini lagi.”
 
-Seluruh lorong kosong. Tidak ada saksi. Dan itulah yang membuat Vesper melepaskannya dan mundur satu langkah, karena ia tiba-tiba sadar bahwa ia baru saja menempelkan wajah pewaris takhta ke dinding dan bahwa hukuman untuk itu adalah tiang gantung, dan karena ia belum selesai dengan rencananya, dan karena mati tahun ini berarti ibunya mati untuk tidak ada apa-apa.
+Seluruh lorong kosong. Tidak ada saksi. Dan itulah yang membuat Vesper melepaskannya dan mundur satu langkah, karena ia tiba-tiba sadar bahwa ia baru saja menempelkan wajah pewaris takhta ke dinding dan bahwa hukuman untuk itu adalah tiang gantung, dan karena ia belum selesai dengan rencananya, dan karena tewas tahun ini berarti ibunya tewas untuk tidak ada apa-apa.
 
 Elysia bangkit pelan-pelan. Ia merapikan kerah bajunya. Pergelangan tangannya menggantung salah bentuk, dan ia meliriknya dengan rasa ingin tahu, seperti orang melihat jam yang berhenti.
 
@@ -5376,7 +5376,7 @@ Vesper bergerak.
 
 Ia tidak memutuskan apa pun.
 
-Ini penting, dan ia akan memikirkannya berulang-ulang selama bertahun-tahun sesudahnya. Ia tidak berpikir *tolong dia*. Ia juga tidak berpikir *biarkan*. Tidak ada kalimat sama sekali di dalam kepalanya pada saat itu. Yang ada hanya dua belas tahun latihan dan seorang lelaki bernama Alaric Mornhaven yang pernah berkata, di sebuah rumah yang berpindah-pindah, *tangan dulu, Nesha. Pikiran menyusul. Kalau kau menunggu pikiran, orangnya sudah mati.*
+Ini penting, dan ia akan memikirkannya berulang-ulang selama bertahun-tahun sesudahnya. Ia tidak berpikir *tolong dia*. Ia juga tidak berpikir *biarkan*. Tidak ada kalimat sama sekali di dalam kepalanya pada saat itu. Yang ada hanya dua belas tahun latihan dan seorang lelaki bernama Alaric Mornhaven yang pernah berkata, di sebuah rumah yang berpindah-pindah, *tangan dulu, Nesha. Pikiran menyusul. Kalau kau menunggu pikiran, orangnya sudah meninggal.*
 
 Ia berlutut di dalam tepi lingkar yang sedang menutup, yang merupakan hal paling bodoh yang bisa dilakukan seorang praktisi Bayang, dan ia menggambar.
 
@@ -5674,7 +5674,7 @@ Angin. Tungku. Hujan yang berbalik arah di luar jendela.
 
 “Kenapa dia berdiri?”
 
-“Karena orang itu tidak mempercepat napasnya,” kata Elysia. “Tiga puluh langkah, dan tidak ada percepatan sama sekali. Aku menghitung dua kali. Ayahku bertanya berapa, dan aku bilang tidak ada, dan dia tidak percaya, dan dia berdiri untuk melihat sendiri.” Ia menggeleng pelan. “Dia marah sepanjang perjalanan pulang. Marah pada orang mati. Aku tidak pernah mengerti itu sampai bertahun-tahun kemudian.”
+“Karena orang itu tidak mempercepat napasnya,” kata Elysia. “Tiga puluh langkah, dan tidak ada percepatan sama sekali. Aku menghitung dua kali. Ayahku bertanya berapa, dan aku bilang tidak ada, dan dia tidak percaya, dan dia berdiri untuk melihat sendiri.” Ia menggeleng pelan. “Dia marah sepanjang perjalanan pulang. Marah pada orang yang sudah meninggal. Aku tidak pernah mengerti itu sampai bertahun-tahun kemudian.”
 
 Vesper tidak bisa bicara.
 
@@ -5846,7 +5846,7 @@ Bukan garisnya. Melainkan bahwa seorang lelaki yang menghabiskan tiga puluh tahu
 
 Pada malam ketiga pembacaan itu, seseorang berdiri di ujung rak dan memperhatikannya cukup lama sebelum berbicara.
 
-“Halaman yang sama,” kata Elysia Drakhal. “Tiga malam berturut-turut, halaman yang sama, dan kau membalikkannya ke depan lalu ke belakang seolah-olah ia mengira tulisannya akan berubah.”
+“Halaman yang sama,” kata Elysia Drakhal. “Tiga malam berturut-turut, halaman yang sama, dan kau membalikkannya ke depan lalu ke belakang seperti orang yang menunggu tulisannya berubah.”
 
 Vesper menutup buku itu dengan satu tangan, pelan, supaya gerakannya tidak terlihat seperti menutup.
 
@@ -5896,7 +5896,7 @@ Vesper duduk.
 
 “Empat.”
 
-“Tiga di antaranya mati pada tahun delapan puluh enam. Yang keempat masih hidup dan tidak akan kuberitahukan kepadamu, karena itu bukan milikku untuk diberikan.”
+“Tiga di antaranya tewas pada tahun delapan puluh enam. Yang keempat masih hidup dan tidak akan kuberitahukan kepadamu, karena itu bukan milikku untuk diberikan.”
 
 Vesper merasakan udara ruangan itu menjadi terlalu sempit.
 
@@ -5912,7 +5912,7 @@ Vesper memegangi tepi meja dengan tangan kirinya, dan tiga jarinya yang kaku tid
 
 “Kenapa Dame menerima saya?”
 
-“Karena kau bisa dua cabang dan aku serakah,” kata Rhoswen datar. “Dan karena orang yang berutang pada nama-nama mati biasanya bekerja lebih keras daripada orang yang berutang pada orang tuanya yang hidup. Jangan cari kebaikan hati di ruangan ini, Nak. Tidak ada.”
+“Karena kau bisa dua cabang dan aku serakah,” kata Rhoswen datar. “Dan karena orang yang berutang pada nama-nama yang sudah tiada biasanya bekerja lebih keras daripada orang yang berutang pada orang tuanya yang hidup. Jangan cari kebaikan hati di ruangan ini, Nak. Tidak ada.”
 
 Vesper membuka Daftar Lingkar dan memutar buku itu menghadap perempuan tua itu, dan menunjuk satu garis mendatar di tempat yang seharusnya ada nama.
 
@@ -5950,7 +5950,7 @@ Vesper tidak bergerak.
 
 Tungku berderak di sudut ruangan.
 
-“Tiga,” kata Rhoswen, dan untuk kalimat ketiga ini suaranya turun sampai nyaris bisikan. “Kalau nama seseorang hilang dari dunia padahal orangnya sudah mati empat belas tahun, maka yang menahannya bukan kerajaan, bukan arsip, dan bukan ketakutan orang kampung. Yang menahannya adalah sesuatu yang masih menunggu dibayar.”
+“Tiga,” kata Rhoswen, dan untuk kalimat ketiga ini suaranya turun sampai nyaris bisikan. “Kalau nama seseorang hilang dari dunia padahal orangnya sudah meninggal empat belas tahun, maka yang menahannya bukan kerajaan, bukan arsip, dan bukan ketakutan orang kampung. Yang menahannya adalah sesuatu yang masih menunggu dibayar.”
 
 Hening.
 
@@ -5964,13 +5964,13 @@ Hening.
 
 “Ya, Dame.”
 
-“Kalau kau memang anak perempuan dari perempuan itu,” kata Rhoswen Vael, “maka utang itu tidak berhenti waktu dia mati. Utang tidak pernah berhenti di tempat orangnya berhenti. Dia berpindah ke penjamin berikutnya.” Perempuan tua itu memandangnya lurus-lurus. “Jadi berhentilah mencari nama ibumu, dan mulailah menghitung berapa lama kau sudah hidup sejak hari dia mati.”
+“Kalau kau memang anak perempuan dari perempuan itu,” kata Rhoswen Vael, “maka utang itu tidak berhenti waktu dia meninggal. Utang tidak pernah berhenti di tempat orangnya berhenti. Dia berpindah ke penjamin berikutnya.” Perempuan tua itu memandangnya lurus-lurus. “Jadi berhentilah mencari nama ibumu, dan mulailah menghitung berapa lama kau sudah hidup sejak hari dia meninggal.”
 
 Vesper berdiri di koridor menara timur setelah pintu itu tertutup, dengan Daftar Lingkar di tangannya, selama waktu yang tidak ia hitung.
 
 Empat belas tahun.
 
-Ia berumur dua puluh enam, dan ibunya mati ketika ia berumur dua belas, dan di antara dua hal itu ada empat belas tahun yang selama ini ia sebut *hidup dalam pelarian* dan yang baru saja diberi nama lain oleh seorang perempuan tua di dalam ruangan berbau tinta dan lumut kering.
+Ia berumur dua puluh enam, dan ibunya tewas ketika ia berumur dua belas, dan di antara dua hal itu ada empat belas tahun yang selama ini ia sebut *hidup dalam pelarian* dan yang baru saja diberi nama lain oleh seorang perempuan tua di dalam ruangan berbau tinta dan lumut kering.
 
 Penangguhan.
 
@@ -5996,7 +5996,7 @@ Mereka makan roti itu di lantai, di antara dua rak catatan ritual, seperti dua m
 
 “Boleh.”
 
-“Kalau ada orang berutang kepada sesuatu, dan orang itu mati sebelum lunas, menurut hukum Valdenmar utangnya pindah ke mana?”
+“Kalau ada orang berutang kepada sesuatu, dan orang itu meninggal sebelum lunas, menurut hukum Valdenmar utangnya pindah ke mana?”
 
 Elysia mengunyah pelan, dan menjawab seperti seseorang yang sudah hafal.
 
@@ -6058,7 +6058,7 @@ Lalu ia melipatnya, memasukkannya ke dalam saku mantelnya, dan berkata kepada pe
 
 Penunggang itu ragu. “Marsekal Crest yang menandatangani suratnya, Yang Mulia.”
 
-Dan dari kalimat itu—dari kenyataan bahwa surat tentang raja yang sedang mati ditandatangani oleh panglimanya, bukan oleh juru tulis istana, bukan oleh kanselir, bukan oleh raja itu sendiri—Elysia tahu lebih banyak daripada yang tertulis di dalam suratnya, dan Vesper, yang berdiri di bawah lengkung koridor dua puluh langkah jauhnya, melihat perempuan itu mengerti semuanya dalam satu tarikan napas.
+Dan dari kalimat itu—dari kenyataan bahwa surat tentang raja yang sedang sekarat ditandatangani oleh panglimanya, bukan oleh juru tulis istana, bukan oleh kanselir, bukan oleh raja itu sendiri—Elysia tahu lebih banyak daripada yang tertulis di dalam suratnya, dan Vesper, yang berdiri di bawah lengkung koridor dua puluh langkah jauhnya, melihat perempuan itu mengerti semuanya dalam satu tarikan napas.
 
 “Bangunkan Guru Besar,” kata Elysia. “Bangunkan kepala kandang. Aku berangkat sebelum subuh.”
 
@@ -6152,11 +6152,11 @@ Hujan di luar jendela.
 
 “Tiga huruf itu apa?” tanya Vesper.
 
-“Namaku. Salah eja.” Elysia tersenyum sedikit, dan senyum itu adalah hal paling menyedihkan yang pernah dilihat Vesper sepanjang hidupnya. “Dia tidak pernah bisa mengeja namaku dengan benar. Ibuku yang memilihnya, dan ibuku mati waktu melahirkanku, dan dia tidak pernah bertanya kepada siapa pun bagaimana cara menulisnya.”
+“Namaku. Salah eja.” Elysia tersenyum sedikit, dan senyum itu adalah hal paling menyedihkan yang pernah dilihat Vesper sepanjang hidupnya. “Dia tidak pernah bisa mengeja namaku dengan benar. Ibuku yang memilihnya, dan ibuku meninggal waktu melahirkanku, dan dia tidak pernah bertanya kepada siapa pun bagaimana cara menulisnya.”
 
 Ia memasukkan bilah itu kembali ke dalam sarungnya.
 
-“Jadi itu jawabannya,” katanya. “Nol kali. Karena kalau aku menariknya, semua orang akan melihat bahwa benda yang membuat mereka takut selama lima belas tahun adalah mainan anak-anak yang ditumpulkan oleh seorang lelaki yang membawa anaknya menonton orang mati setiap bulan.” Ia memasukkannya ke dalam peti. “Dan aku tidak tahu harus bagaimana dengan kedua hal itu sekaligus. Sampai sekarang.”
+“Jadi itu jawabannya,” katanya. “Nol kali. Karena kalau aku menariknya, semua orang akan melihat bahwa benda yang membuat mereka takut selama lima belas tahun adalah mainan anak-anak yang ditumpulkan oleh seorang lelaki yang membawa anaknya menonton orang dihukum setiap bulan.” Ia memasukkannya ke dalam peti. “Dan aku tidak tahu harus bagaimana dengan kedua hal itu sekaligus. Sampai sekarang.”
 
 Vesper berdiri di tengah kamar itu dengan satu jubah terlipat di tangannya dan tidak bisa mengatakan apa-apa.
 
@@ -6230,7 +6230,7 @@ Selama sepuluh tahun ia menyusun satu hal.
 
 Ia menyusunnya seperti orang menyusun lingkar, dengan takaran, dengan urutan, dengan kesabaran yang membuat Dame Rhoswen pernah berkata bahwa ia adalah murid paling menakutkan yang pernah diajarnya. Ia tahu nama penjaga gerbang Corvhein. Ia tahu pada malam apa dalam sebulan sayap timur istana dijaga oleh sepuluh orang dan bukan empat belas. Ia tahu tiga jenis racun yang tidak meninggalkan bau dan satu yang meninggalkan bau tetapi tidak bisa dibedakan dari bau tungku.
 
-Dan sekarang lelaki itu akan mati di ranjangnya sendiri, dengan selimut, dengan tabib, dengan pendeta Tungku di sudut kamar, karena sesuatu di dalam tubuhnya yang tidak tahu apa-apa tentang Lingkar Ketujuh.
+Dan sekarang lelaki itu akan meninggal di ranjangnya sendiri, dengan selimut, dengan tabib, dengan pendeta Tungku di sudut kamar, karena sesuatu di dalam tubuhnya yang tidak tahu apa-apa tentang Lingkar Ketujuh.
 
 Tidak ada yang akan dibayar.
 
@@ -6250,17 +6250,17 @@ Vesper menutup buku kecil itu.
 
 Rhoswen berdiri diam untuk beberapa saat.
 
-Lalu ia berkata, dengan suara yang jauh lebih pelan dan jauh lebih tua, “Dengar baik-baik, karena aku akan mengatakan ini satu kali saja. Yang mati di ranjang tidak membatalkan apa pun. Nama-nama di dalam bukumu itu bukan utang satu orang. Nama-nama itu utang sebuah rumah, dan rumah itu masih berdiri, dan mulai bulan depan yang duduk di dalamnya adalah anak perempuan yang selama tiga tahun minum anggur bersamamu.”
+Lalu ia berkata, dengan suara yang jauh lebih pelan dan jauh lebih tua, “Dengar baik-baik, karena aku akan mengatakan ini satu kali saja. Yang meninggal di ranjang tidak membatalkan apa pun. Nama-nama di dalam bukumu itu bukan utang satu orang. Nama-nama itu utang sebuah rumah, dan rumah itu masih berdiri, dan mulai bulan depan yang duduk di dalamnya adalah anak perempuan yang selama tiga tahun minum anggur bersamamu.”
 
 “Dame—”
 
-“Aku belum selesai.” Rhoswen meletakkan tangannya di atas Daftar Lingkar. “Dan karena itu, mulai sekarang, kau punya masalah yang jauh lebih buruk daripada seorang raja yang mati terlalu cepat. Kau punya seorang penagih yang harus memutuskan apakah ia masih sanggup menagih.”
+“Aku belum selesai.” Rhoswen meletakkan tangannya di atas Daftar Lingkar. “Dan karena itu, mulai sekarang, kau punya masalah yang jauh lebih buruk daripada seorang raja yang meninggal terlalu cepat. Kau punya seorang penagih yang harus memutuskan apakah ia masih sanggup menagih.”
 `
   },
   {
     id: "bab-25",
     label: "Bab 25",
-    title: "Raja yang Mati di Ranjangnya",
+    title: "Raja yang Meninggal di Ranjangnya",
     date: "Hari kedua puluh satu Musim Mati, Tahun Mahkota 1201, jalan berundak Mereth",
     image: "assets/images/mereth.webp",
     music: "amaranth",
@@ -6268,7 +6268,7 @@ Lalu ia berkata, dengan suara yang jauh lebih pelan dan jauh lebih tua, “Denga
     atmosphere: "mist",
     accent: "#5f7488",
     text: `
-Tyrion Drakhal mati pada hari kesembilan belas Musim Mati, Tahun Mahkota 1201, di ranjangnya, pada usia lima puluh empat tahun, setelah sebelas hari demam yang oleh tabib istana disebut demam paru dan oleh semua orang lain tidak disebut apa-apa.
+Tyrion Drakhal meninggal pada hari kesembilan belas Musim Mati, Tahun Mahkota 1201, di ranjangnya, pada usia lima puluh empat tahun, setelah sebelas hari demam yang oleh tabib istana disebut demam paru dan oleh semua orang lain tidak disebut apa-apa.
 
 Kabar itu sampai di Mereth dua hari kemudian, lewat kapal dagang, bukan lewat penunggang.
 
@@ -6294,7 +6294,7 @@ Ia membayar akar bakungnya, memasukkannya ke tas bahunya, dan berjalan keluar da
 
 Ia berjalan pulang lewat Jalan Tali seperti setiap hari, dan tubuhnya mengerjakan semuanya dengan benar tanpa diminta.
 
-Ia membeli roti di tempat biasa. Ia menghindari genangan di depan rumah serikat tenun. Ia membalas anggukan seorang kuli yang pernah ia tolong empat tahun lalu, dan menghitung tanpa sengaja bahwa orang itu masih memakai penyangga bahu yang salah. Semua itu berlangsung sementara di dalam kepalanya satu kalimat berputar terus tanpa menghasilkan apa pun, yaitu bahwa Tyrion Drakhal sudah mati dan ia tidak merasakan apa-apa.
+Ia membeli roti di tempat biasa. Ia menghindari genangan di depan rumah serikat tenun. Ia membalas anggukan seorang kuli yang pernah ia tolong empat tahun lalu, dan menghitung tanpa sengaja bahwa orang itu masih memakai penyangga bahu yang salah. Semua itu berlangsung sementara di dalam kepalanya satu kalimat berputar terus tanpa menghasilkan apa pun, yaitu bahwa Tyrion Drakhal sudah meninggal dan ia tidak merasakan apa-apa.
 
 Ia pernah membayangkan hari ini. Ia membayangkannya di loteng Garrick pada umur tiga belas tahun, di bawah tangga penginapan Harrowmere pada umur dua belas, di menara barat Kepalan pada umur dua puluh lima. Dalam setiap bayangannya, ada tubuh, ada lapangan, ada orang banyak, dan ada dirinya yang berdiri cukup dekat untuk dilihat.
 
@@ -6308,7 +6308,7 @@ Dan di dapur bawah, dua juru masak berdebat pelan tentang apakah boleh memasak d
 
 Vesper berdiri di koridor dapur selama beberapa hitungan, mendengarkan perdebatan itu sampai selesai, lalu naik tanpa ikut bicara.
 
-Itu yang kemudian ia catat di kepalanya sebagai hal paling jujur yang ia lihat sepanjang malam kematian Tyrion Drakhal, yaitu dua orang dewasa yang berdebat tentang daging di dapur sebuah sekolah, lima ratus pal dari istana, karena rasa takut yang ditanamkan selama tiga puluh tahun tidak ikut mati bersama orang yang menanamkannya.
+Itu yang kemudian ia catat di kepalanya sebagai hal paling jujur yang ia lihat sepanjang malam kematian Tyrion Drakhal, yaitu dua orang dewasa yang berdebat tentang daging di dapur sebuah sekolah, lima ratus pal dari istana, karena rasa takut yang ditanamkan selama tiga puluh tahun tidak ikut meninggal bersama orang yang menanamkannya.
 
 Mereth merayakannya pada malam itu, dengan cara kota pelabuhan merayakan sesuatu yang tidak boleh dirayakan, tanpa menyebut nama, tanpa pidato, hanya dengan harga anggur yang turun separuh di empat kedai di sepanjang dermaga dan pintu-pintu yang terbuka sampai subuh.
 
@@ -6324,13 +6324,13 @@ Dan di situ, akhirnya, sesuatu datang.
 
 Bukan kegembiraan.
 
-Yang datang adalah kemarahan—kemarahan yang begitu besar sehingga ia harus mencengkeram batu tanggul dengan dua tangan—dan kemarahan itu tidak tertuju kepada lelaki yang baru mati, melainkan kepada cara lelaki itu mati.
+Yang datang adalah kemarahan—kemarahan yang begitu besar sehingga ia harus mencengkeram batu tanggul dengan dua tangan—dan kemarahan itu tidak tertuju kepada lelaki yang baru meninggal, melainkan kepada cara lelaki itu meninggal.
 
 Di ranjangnya.
 
 Dengan selimut. Dengan tabib. Dengan sebelas hari untuk mengucapkan apa pun yang ingin ia ucapkan kepada siapa pun yang ingin ia ajak bicara.
 
-Ayahnya berjalan tiga puluh langkah di atas batu kelabu pada subuh hari kesembilan Musim Mati, dan tidak diberi sebelas hari, dan tidak diberi selimut, dan tidak diberi satu orang pun untuk diajak bicara. Ibunya mati di lantai sebuah lorong yang dipaku dua belas paku besi, sendirian, pada usia tiga puluh dua tahun. Tiga ratus lima puluh dua orang di dalam buku kecil di tas bahunya mati di tambang, di rawa, di lapangan, di jalan, dan tidak satu pun dari mereka mati di ranjangnya.
+Ayahnya berjalan tiga puluh langkah di atas batu kelabu pada subuh hari kesembilan Musim Mati, dan tidak diberi sebelas hari, dan tidak diberi selimut, dan tidak diberi satu orang pun untuk diajak bicara. Ibunya tewas di lantai sebuah lorong yang dipaku dua belas paku besi, sendirian, pada usia tiga puluh dua tahun. Tiga ratus lima puluh dua orang di dalam buku kecil di tas bahunya tewas di tambang, di rawa, di lapangan, di jalan, dan tidak satu pun dari mereka meninggal di ranjangnya.
 
 Dan lelaki yang melakukan semua itu meninggal karena paru-parunya basah.
 
@@ -6382,7 +6382,7 @@ Pertanyaan itu ternyata punya jawaban yang tidak ia sukai.
 
 Yang memegang Valdenmar pagi itu bukan anak perempuan berumur dua puluh empat tahun yang pernah duduk di seberangnya di ruang kerja menara timur selama dua tahun. Yang memegangnya adalah lelaki yang menandatangani maklumat ini, yang sudah tiga puluh tahun berdiri di belakang kursi Jantung Besi dan tahu persis berapa lama sebuah mahkota bisa dibiarkan menggantung sebelum ada yang mengambilnya.
 
-Dan Vesper, yang selama lima belas tahun melatih dirinya membenci sebuah wangsa sebagai satu benda utuh, berdiri di kabut subuh itu dan mendapati dirinya memikirkan hal yang sama sekali tidak ia rencanakan, yaitu apakah anak perempuan itu sudah tidur sejak ayahnya mati, dan siapa yang berdiri di belakang kursinya sekarang, dan apakah ada satu orang saja di istana itu yang bertanya kepadanya kabarnya bagaimana.
+Dan Vesper, yang selama lima belas tahun melatih dirinya membenci sebuah wangsa sebagai satu benda utuh, berdiri di kabut subuh itu dan mendapati dirinya memikirkan hal yang sama sekali tidak ia rencanakan, yaitu apakah anak perempuan itu sudah tidur sejak ayahnya meninggal, dan siapa yang berdiri di belakang kursinya sekarang, dan apakah ada satu orang saja di istana itu yang bertanya kepadanya kabarnya bagaimana.
 
 Ia membenci pertanyaan itu begitu ia selesai memikirkannya. Ia membencinya sepanjang jalan pulang. Ia membencinya terutama karena ia tahu jawabannya.
 
@@ -6422,7 +6422,7 @@ Yang ketiga, yang paling jelas dan paling tidak mungkin ditulis oleh perempuan i
 
 Dame Rhoswen menunggu jawaban yang tidak datang, lalu berkata satu hal lagi sebelum masuk.
 
-Ia mengatakan bahwa dalam tiga puluh satu tahun mengurus Kepalan, ia sudah dua kali melihat orang yang menghabiskan hidupnya untuk satu sasaran lalu kehilangan sasaran itu sebelum sempat mengenainya, dan bahwa keduanya mati dalam waktu dua tahun sesudahnya, dan bahwa keduanya mati bukan karena dibunuh siapa-siapa.
+Ia mengatakan bahwa dalam tiga puluh satu tahun mengurus Kepalan, ia sudah dua kali melihat orang yang menghabiskan hidupnya untuk satu sasaran lalu kehilangan sasaran itu sebelum sempat mengenainya, dan bahwa keduanya meninggal dalam waktu dua tahun sesudahnya, dan bahwa keduanya meninggal bukan karena dibunuh siapa-siapa.
 
 Vesper bertanya kenapa perempuan tua itu menceritakan hal itu kepadanya pagi ini, pada pagi ketika ia belum tidur dan belum makan dan baru saja membaca enam kata di halaman dalam.
 
@@ -6510,7 +6510,7 @@ Sesudah tungku, abu dihitung. Tiga puluh satu pendeta Tungku maju satu per satu 
 
 Dan sumpahnya dibacakan terbalik.
 
-Itu bagian tertua dari seluruh tata cara, dan yang paling tidak dimengerti orang kebanyakan. Sumpah raja Valdenmar dibacakan dari baris terakhir ke baris pertama, satu baris satu tarikan napas, supaya orang yang mengucapkannya tidak bisa mengandalkan hafalan dan irama. Orang yang berbohong akan tersandung pada urutan yang salah. Begitu kepercayaannya. Dua raja dalam sejarah Valdenmar tersandung, dan keduanya tetap naik takhta, dan satu di antaranya mati di tahun keempat.
+Itu bagian tertua dari seluruh tata cara, dan yang paling tidak dimengerti orang kebanyakan. Sumpah raja Valdenmar dibacakan dari baris terakhir ke baris pertama, satu baris satu tarikan napas, supaya orang yang mengucapkannya tidak bisa mengandalkan hafalan dan irama. Orang yang berbohong akan tersandung pada urutan yang salah. Begitu kepercayaannya. Dua raja dalam sejarah Valdenmar tersandung, dan keduanya tetap naik takhta, dan satu di antaranya meninggal di tahun keempat.
 
 Elysia Drakhal membacakan empat puluh empat baris sumpah itu terbalik, tanpa teks, tanpa satu pun jeda yang salah, dengan suara yang terdengar sampai ke pintu barat.
 
@@ -6558,7 +6558,7 @@ Elysia Drakhal berdiri di atas enam anak tangga batu, pada usia dua puluh lima t
 
 “Elysia Pertama dari Wangsa Drakhal, Ratu Valdenmar, Penjaga Delapan Kadipaten, Pemegang Jantung Besi.”
 
-Kata yang paling penting di dalam gelar itu adalah kata keempat dari belakang, dan hampir tidak ada orang di dalam balai itu yang memperhatikannya.
+Kata yang paling penting di dalam gelar itu adalah kata ketiga dari belakang, dan hampir tidak ada orang di dalam balai itu yang memperhatikannya.
 
 *Pemegang.* Tunggal. Bukan salah satu pemegang, bukan pemegang bersama. Seratus dua belas tahun sebelumnya, raja pertama Wangsa Drakhal menuliskan satu pasal pendek di kitab tata cara Valdenmar, dan pasal itu berbunyi bahwa kursi Jantung Besi tidak pernah dipegang dua tangan, tidak dibagi dengan permaisuri, tidak dibagi dengan wali, tidak dibagi dengan dewan, dan tidak dititipkan kepada siapa pun selain penerusnya pada hari penerusnya dimahkotai. Orang yang menikah dengan pemegang kursi itu tidak ikut memegangnya; ia mendapat sebutan, tempat duduk, dan tiga larangan.
 
@@ -6694,7 +6694,7 @@ Tiga, lidahnya dipotong, dan potongan itu tidak ditemukan di mana pun di dalam t
 
 Di Valdenmar, setiap orang di atas umur dua puluh lima tahun tahu nama ketiga hal itu.
 
-Abu di tangan, supaya yang mati membawa bukti bahwa ia pernah dihukum.
+Abu di tangan, supaya yang dihukum membawa bukti bahwa ia pernah dihukum.
 
 Paku di tumit, supaya ia tidak berjalan pulang.
 
@@ -6892,7 +6892,7 @@ Ia menarik kertas itu lebih dekat.
 
 “Tidak ada takut.” Ratu Valdenmar menatap mayat di atas meja batu itu seperti orang menatap surat yang ternyata ditulis dengan tulisan tangan yang ia kenal. “Sampai tanda pertama, orang ini tidak takut sama sekali. Dia merasa aman.” Ia memakai sarung tangannya lagi. “Orang tidak merasa aman di depan orang asing.”
 
-Malam itu Ratu Valdenmar tidak tidur, karena perih yang masuk tanpa perantara harus ditunggu sampai habis, dan perih orang yang mati menurut tata cara mahkota membutuhkan waktu sembilan jam untuk habis.
+Malam itu Ratu Valdenmar tidak tidur, karena perih yang masuk tanpa perantara harus ditunggu sampai habis, dan perih orang yang dihukum menurut tata cara mahkota membutuhkan waktu sembilan jam untuk habis.
 
 Di luar pintu kamarnya, di koridor, dua pengawal berdiri sepanjang sembilan jam itu dan tidak mendengar apa-apa, karena Ratu Valdenmar sudah belajar sejak umur sembilan tahun bahwa menahan suara adalah bagian pertama dari tata cara.
 `
@@ -7028,7 +7028,7 @@ Seratus dua belas prajurit berdiri di depan gerbang rumah adipati.
 
 Tidak ada yang tahu siapa yang pertama bergerak. Itu tidak pernah diketahui, dalam kejadian seperti ini, di mana pun, dan hal itu sendiri adalah bagian dari cara kejadian seperti ini bekerja.
 
-Sembilan belas orang mati di depan gerbang itu, tujuh belas dari Harrowmere, dua prajurit.
+Sembilan belas orang tewas di depan gerbang itu, tujuh belas dari Harrowmere, dua prajurit.
 
 Dan pada malam yang sama, di seluruh kadipaten itu, orang mulai menyebut nama yang sebelumnya hanya berupa gumaman di lorong tambang.
 
@@ -7050,17 +7050,17 @@ Ia pernah membayangkannya ratusan kali, selama enam belas tahun, dalam bentuk ya
 
 Sekarang hal itu sedang terjadi.
 
-Dan yang ia rasakan, sambil menaiki jalan berundak Mereth pada malam hari kedua puluh dua Musim Basah, adalah bahwa tujuh belas orang Harrowmere baru saja mati karena seorang ratu menarik tiga ratus prajurit dari kadipaten yang marah supaya tidak ada yang merasa diinjak.
+Dan yang ia rasakan, sambil menaiki jalan berundak Mereth pada malam hari kedua puluh dua Musim Basah, adalah bahwa tujuh belas orang Harrowmere baru saja tewas karena seorang ratu menarik tiga ratus prajurit dari kadipaten yang marah supaya tidak ada yang merasa diinjak.
 
 Ia duduk di tangga menara barat sampai lewat tengah malam.
 
-Lalu ia naik, menyalakan lentera, mengeluarkan buku kecilnya, dan menulis dua puluh satu nama baru di bawah tiga ratus lima puluh dua—Berrik Hallow, tujuh belas orang di depan gerbang rumah adipati, dan tiga orang yang mati di lubang selama lubang itu berhenti bekerja.
+Lalu ia naik, menyalakan lentera, mengeluarkan buku kecilnya, dan menulis dua puluh satu nama baru di bawah tiga ratus lima puluh dua—Berrik Hallow, tujuh belas orang di depan gerbang rumah adipati, dan tiga orang yang tewas di lubang selama lubang itu berhenti bekerja.
 
-Ia berhenti di depan dua nama prajurit yang mati di gerbang itu dan tidak tahu harus menaruhnya di mana.
+Ia berhenti di depan dua nama prajurit yang tewas di gerbang itu dan tidak tahu harus menaruhnya di mana.
 
 Keduanya berumur di bawah dua puluh tahun. Ia mengetahuinya karena ia bertanya di dermaga, kepada mulut ketiga, dan mulut ketiga itu kebetulan paman salah seorang di antaranya.
 
-Seorang anak dari Tanah Rendah yang masuk garnisun karena garnisun memberi makan, berdiri di barisan kedua, dan mati karena berdiri di tempat yang diperintahkan kepadanya, persis seperti seorang lelaki dua puluh tahun di gerbang utara Harrowmere empat puluh tahun sebelumnya. Vesper belum tahu nama lelaki itu malam itu, dan ketika akhirnya ia tahu, ia menemukan bahwa ia tidak sanggup menuliskan keduanya di halaman yang sama.
+Seorang anak dari Tanah Rendah yang masuk garnisun karena garnisun memberi makan, berdiri di barisan kedua, dan tewas karena berdiri di tempat yang diperintahkan kepadanya, persis seperti seorang lelaki dua puluh tahun di gerbang utara Harrowmere empat puluh tahun sebelumnya. Vesper belum tahu nama lelaki itu malam itu, dan ketika akhirnya ia tahu, ia menemukan bahwa ia tidak sanggup menuliskan keduanya di halaman yang sama.
 
 Untuk pertama kalinya dalam enam belas tahun, bukunya tidak cukup.
 
@@ -7068,11 +7068,11 @@ Buku itu dibuat untuk satu macam nama saja, orang yang dibunuh oleh mahkota. Ia 
 
 Pada jam ketiga pagi, ia melakukan sesuatu yang belum pernah ia lakukan. Ia membalik buku itu, membuka halaman terakhir, dan mulai menulis daftar kedua dari arah belakang, dengan judul yang ia tulis sangat kecil supaya tidak terbaca siapa pun yang kebetulan melihatnya.
 
-*Yang mati karena tidak ada yang memerintah.*
+*Yang tewas karena tidak ada yang memerintah.*
 
 Ia menatap judul itu sampai tintanya kering.
 
-Menulisnya berarti mengakui dua hal yang selama lima belas tahun tidak pernah boleh ia akui, yaitu bahwa mahkota bukan satu-satunya cara orang mati di Valdenmar, dan bahwa sebuah kerajaan yang tidak dipegang siapa pun bisa membunuh dengan jumlah yang sama rapinya dengan kerajaan yang dipegang seorang tiran.
+Menulisnya berarti mengakui dua hal yang selama lima belas tahun tidak pernah boleh ia akui, yaitu bahwa mahkota bukan satu-satunya cara orang tewas di Valdenmar, dan bahwa sebuah kerajaan yang tidak dipegang siapa pun bisa membunuh dengan jumlah yang sama rapinya dengan kerajaan yang dipegang seorang tiran.
 
 Daftar kedua itu tidak pernah menjadi panjang. Ia juga tidak pernah berhenti bertambah, dan dua puluh tahun kemudian, ketika buku kecil itu sudah diganti sampulnya tiga kali dan disimpan di laci kedua sebuah meja kerja di sayap timur Istana Jantung Besi, daftar dari arah belakang itu sudah bertemu dengan daftar dari arah depan di tengah halaman, dan Penasihat Ritual Mahkota harus memutuskan nama siapa yang ditulis di baris terakhir yang masih kosong.
 
@@ -7172,7 +7172,7 @@ Pada pembacaan ketiga, di geladak kapal garam yang berbau tali basah, Vesper ber
 
 Itu benar. Setiap kata di dalamnya benar, dan urutannya benar, dan tidak ada satu pun bagian dari kalimat itu yang bisa dibantah oleh siapa pun yang pernah melihatnya bekerja di ruang praktik mana pun di Kepalan.
 
-Dan itu ditulis oleh seorang perempuan berumur tujuh puluh satu tahun yang pernah menata dua mangkuk lumut berdampingan di atas mejanya sendiri seperti orang menata barang bukti, lalu bertanya berapa orang, lalu tidak pernah menanyakannya lagi selama empat tahun berikutnya persis seperti yang ia janjikan, dan yang pada surat ini menuliskan tiga puluh tiga tahun mengajar dengan tangan yang tidak gemetar sedikit pun.
+Dan itu ditulis oleh seorang perempuan berumur lima puluh sembilan tahun yang pernah menata dua mangkuk lumut berdampingan di atas mejanya sendiri seperti orang menata barang bukti, lalu bertanya berapa orang, lalu tidak pernah menanyakannya lagi selama empat tahun berikutnya persis seperti yang ia janjikan, dan yang pada surat ini menuliskan tiga puluh tiga tahun mengajar dengan tangan yang tidak gemetar sedikit pun.
 
 Vesper melipat surat itu dan menyimpannya di dalam jubahnya, dan berdiri di geladak sampai pelabuhan Mereth hilang di belakang, dan mengerti dengan sangat jelas bahwa yang baru saja diberikan Dame Rhoswen Vael kepadanya bukan rekomendasi.
 
@@ -7408,7 +7408,7 @@ Vesper mengangkat kepalanya.
 
 Ruang arsip bawah itu sangat sunyi.
 
-“Namanya Hesk Varran,” lanjut Vesper. “Pembantu algojo mahkota. Saya tidak pernah tahu namanya selama enam belas tahun. Saya tahu wajahnya—saya bisa menggambar wajahnya—tapi saya tidak pernah tahu namanya, dan sekarang saya tahu, dan dia sudah mati sembilan tahun lalu karena jatuh dari kuda.” Ia tertawa, satu kali, dan bunyinya buruk sekali di dalam ruangan batu itu. “Jatuh dari kuda.”
+“Namanya Hesk Varran,” lanjut Vesper. “Pembantu algojo mahkota. Saya tidak pernah tahu namanya selama enam belas tahun. Saya tahu wajahnya—saya bisa menggambar wajahnya—tapi saya tidak pernah tahu namanya, dan sekarang saya tahu, dan dia sudah tewas sembilan tahun lalu, pada tahun yang sama dengan algojo yang menyuruhnya.” Ia tertawa, satu kali, dan bunyinya buruk sekali di dalam ruangan batu itu. “Tahun yang sama.”
 
 Elysia meletakkan lenteranya di atas meja arsip.
 
@@ -7596,7 +7596,7 @@ Elysia menghitung. Ia tidak berpura-pura tidak menghitung.
 
 Satu.
 
-“Kalau ujung bayangan saya menyentuh ujung bayangan seseorang, saya bisa masuk,” kata Vanesha, dan suaranya tetap datar sepanjang kalimat itu, yang justru membuatnya lebih buruk. “Orangnya tidak pingsan. Tidak lupa. Dia ada di dalam sana sepanjang waktu, melihat tangannya sendiri bekerja, mendengar mulutnya sendiri bicara, dan tidak bisa berhenti. Yang pertama namanya Toller Breen, di Harrowmere, dan saya memakainya untuk membuka satu pintu dan menyerahkan satu kunci kepada istrinya. Ia minum sampai mati dalam dua tahun. Saya memakainya tiga kali lagi sesudah itu. Yang terakhir di Gang Garam, empat tahun lalu, pada anak tukang jaring yang menusuk anjing yang Anda bawa pulang.”
+“Kalau ujung bayangan saya menyentuh ujung bayangan seseorang, saya bisa masuk,” kata Vanesha, dan suaranya tetap datar sepanjang kalimat itu, yang justru membuatnya lebih buruk. “Orangnya tidak pingsan. Tidak lupa. Dia ada di dalam sana sepanjang waktu, melihat tangannya sendiri bekerja, mendengar mulutnya sendiri bicara, dan tidak bisa berhenti. Yang pertama namanya Toller Breen, di Harrowmere, dan saya memakainya untuk membuka satu pintu dan menyerahkan satu kunci kepada istrinya. Ia minum sampai meninggal dalam dua tahun. Saya memakainya tiga kali lagi sesudah itu. Yang terakhir di Gang Garam, empat tahun lalu, pada anak tukang jaring yang menusuk anjing yang Anda bawa pulang.”
 
 Ruang arsip bawah itu sangat sunyi.
 
@@ -7616,7 +7616,7 @@ Elysia berdiri dari lantai. Ia melakukannya pelan-pelan, dengan satu tangan di t
 
 “Dan dia benar.”
 
-“Tentang saya, iya,” kata Vanesha Mornhaven. “Tentang tiga ratus dua puluh enam orang di lapangan itu, tidak. Ayah saya tahu tujuh aturan dan melanggar nol. Dari tiga ratus dua puluh enam nama yang dibacakan di lapangan itu, yang bisa mengerjakan apa yang baru saja saya ceritakan mungkin tidak sampai lima orang, dan dua di antaranya adalah ayah dan ibu saya, dan keduanya memilih dengan cara yang berlawanan, dan yang satu mati karena pilihan yang satunya.” Ia berhenti. “Itu yang tidak pernah diurus oleh siapa pun yang menandatangani perintah. Mereka tidak membakar orang-orang yang berbahaya. Mereka membakar orang-orang yang kebetulan berdiri di dekat orang yang berbahaya, dan orang yang berbahaya hari ini sedang berdiri di ruang arsip Anda tanpa topeng.”
+“Tentang saya, iya,” kata Vanesha Mornhaven. “Tentang tiga ratus dua puluh enam orang di lapangan itu, tidak. Ayah saya tahu tujuh aturan dan melanggar nol. Dari tiga ratus dua puluh enam nama yang dibacakan di lapangan itu, yang bisa mengerjakan apa yang baru saja saya ceritakan mungkin tidak sampai lima orang, dan dua di antaranya adalah ayah dan ibu saya, dan keduanya memilih dengan cara yang berlawanan, dan yang satu tewas karena pilihan yang satunya.” Ia berhenti. “Itu yang tidak pernah diurus oleh siapa pun yang menandatangani perintah. Mereka tidak membakar orang-orang yang berbahaya. Mereka membakar orang-orang yang kebetulan berdiri di dekat orang yang berbahaya, dan orang yang berbahaya hari ini sedang berdiri di ruang arsip Anda tanpa topeng.”
 
 Elysia memandanginya lama sekali.
 
@@ -7632,7 +7632,7 @@ Elysia memandanginya lama sekali.
 
 “Dan kalau suatu hari itu satu-satunya cara supaya Anda tetap hidup?”
 
-“Maka aku mati,” kata Elysia Drakhal, “dan kau tetap orang yang pernah mengatakan tidak.”
+“Maka biarkan aku gugur,” kata Elysia Drakhal, “dan kau tetap orang yang pernah mengatakan tidak.”
 
 Vanesha Mornhaven tidak menjawab selama tujuh hitungan.
 
@@ -7780,7 +7780,7 @@ Vanesha Mornhaven tidak menjawab, dan Elysia Drakhal tidak bertanya untuk kedua 
 
 Dan di dalam dirinya, di tempat yang tidak bisa dilihat oleh perempuan di seberang meja itu, Vanesha mencatat hal yang sebenarnya paling ia takuti sejak semalam.
 
-Selama enam belas tahun ia menyiapkan dirinya untuk seorang Drakhal yang menyangkal. Utang membutuhkan orang yang menyangkal. Orang yang menyangkal bisa ditagih, bisa dipaksa mengaku, bisa dibawa ke lapangan dan diberi tahu nama orang yang dibunuhnya sebelum ia mati, dan seluruh perhitungan itu masih berdiri.
+Selama enam belas tahun ia menyiapkan dirinya untuk seorang Drakhal yang menyangkal. Utang membutuhkan orang yang menyangkal. Orang yang menyangkal bisa ditagih, bisa dipaksa mengaku, bisa dibawa ke lapangan dan diberi tahu nama orang yang dibunuhnya sebelum ia tewas, dan seluruh perhitungan itu masih berdiri.
 
 Ia tidak pernah menyiapkan dirinya untuk seorang Drakhal yang berdiri membelakangi jendela dan menyebutkan angka seratus enam puluh empat dari hafalan.
 
@@ -7934,7 +7934,7 @@ Kali ini Vanesha sampai ke mayatnya dalam waktu lima hari.
 
 Ia berangkat dengan kapal pada hari yang sama kabar itu tiba, atas perintah tertulis Ratu yang menyebutnya *ahli ritual mahkota*—jabatan yang tidak ada sampai Elysia menuliskannya pada pagi itu—dan yang membuat empat orang di istana bertanya-tanya dan satu orang tidak bertanya sama sekali.
 
-Gudang jaring di Ostmark sudah dibersihkan ketika ia tiba, tetapi mayatnya belum dikubur, karena pendeta Tungku setempat menolak menguburkan orang yang mati dengan Tiga Tanda sebelum ada keputusan dari Corvhein tentang apakah orang itu pengkhianat atau bukan.
+Gudang jaring di Ostmark sudah dibersihkan ketika ia tiba, tetapi mayatnya belum dikubur, karena pendeta Tungku setempat menolak menguburkan orang yang tewas dengan Tiga Tanda sebelum ada keputusan dari Corvhein tentang apakah orang itu pengkhianat atau bukan.
 
 [[location:ostmark]]
 
@@ -7960,11 +7960,11 @@ Dua paku besi tempa, panjang empat jari, berkepala pipih, dengan tanda tungku Gr
 
 Tali rami tiga pilin, jenis yang benar. Simpulnya simpul pelaut, bukan simpul tukang peti.
 
-**Keempat, lidahnya dipotong setelah mati.**
+**Keempat, lidahnya dipotong setelah korbannya meninggal.**
 
 Pada ketiga korban sebelumnya, Vanesha tidak bisa memastikan urutannya karena mayatnya sudah dikubur sebelum ia tiba. Pada Henrik Vale ia bisa. Pendarahan di mulut terlalu sedikit untuk potongan yang dilakukan pada orang hidup.
 
-Dalam tata cara mahkota, lidah dipotong terakhir, tetapi sebelum mati. Itu intinya. Itu yang membuatnya menjadi hukuman dan bukan sekadar pembunuhan.
+Dalam tata cara mahkota, lidah dipotong terakhir, tetapi sebelum korbannya meninggal. Itu intinya. Itu yang membuatnya menjadi hukuman dan bukan sekadar pembunuhan.
 
 **Kelima, dan yang membuatnya duduk diam selama seperempat jam di ruang bawah rumah pendeta itu, Henrik Vale tidak melawan.**
 
@@ -8016,7 +8016,7 @@ Dan itu adalah pertanyaan yang jauh lebih baik daripada yang bisa dijawab siapa 
 
 Vanesha menuliskannya juga.
 
-Ia menulisnya di halaman belakang catatannya, menyobeknya, dan menyerahkannya kepada perempuan itu tanpa segel dan tanpa jabatan, dengan satu baris yang berbunyi bahwa Henrik Vale, pengangkut gudang mahkota, mati dibunuh oleh orang yang berpura-pura menjadi mahkota, dan ditandatangani dengan satu kata.
+Ia menulisnya di halaman belakang catatannya, menyobeknya, dan menyerahkannya kepada perempuan itu tanpa segel dan tanpa jabatan, dengan satu baris yang berbunyi bahwa Henrik Vale, pengangkut gudang mahkota, tewas dibunuh oleh orang yang berpura-pura menjadi mahkota, dan ditandatangani dengan satu kata.
 
 “Vesper,” baca Odine. “Itu nama?”
 
@@ -8054,11 +8054,11 @@ Elysia berbalik.
 
 Ia membuka halaman terakhir catatannya dan memutarnya.
 
-“Di eksekusi tahun seribu seratus delapan puluh enam—yang hari kesembilan Musim Mati—ada tujuh tukang. Satu algojo, satu pembantu algojo, satu juru timbang, satu pengawas garam, satu pembuat peti, dan dua pengangkut.” Ia menelan. “Algojonya mati sembilan tahun lalu, jatuh dari kuda. Pembantunya, Hesk Varran, mati tahun yang sama.”
+“Di eksekusi tahun seribu seratus delapan puluh enam—yang hari kesembilan Musim Mati—ada tujuh tukang. Satu algojo, satu pembantu algojo, satu juru timbang, satu pengawas garam, satu pembuat peti, dan dua pengangkut.” Ia menelan. “Algojonya tewas sembilan tahun lalu, jatuh dari kuda. Pembantunya, Hesk Varran, tewas tahun yang sama.”
 
 “Dan lima sisanya?”
 
-“Odwin Serre, juru timbang. Mati di Greymarch, Musim Basah tahun lalu.” Vanesha membaca. “Berrik Hallow, pengawas garam. Mati di Harrowmere, Musim Abu tahun lalu. Mariset Holt, pembuat peti. Mati di Dunhollow, akhir Musim Basah tahun lalu. Henrik Vale, pengangkut. Mati di Ostmark, delapan hari lalu.”
+“Odwin Serre, juru timbang. Tewas di Greymarch, Musim Basah tahun lalu.” Vanesha membaca. “Berrik Hallow, pengawas garam. Tewas di Harrowmere, Musim Abu tahun lalu. Mariset Holt, pembuat peti. Tewas di Dunhollow, akhir Musim Basah tahun lalu. Henrik Vale, pengangkut. Tewas di Ostmark, delapan hari lalu.”
 
 Ruangan itu menjadi sangat dingin.
 
@@ -8074,7 +8074,7 @@ Lalu ia duduk di kursinya, pelan, seolah-olah kakinya tiba-tiba tidak bisa dipak
 
 “Yang Mulia kenal?”
 
-“Dia pelayan pribadiku selama sebelas tahun,” kata Ratu Valdenmar. “Aku memakainya sebagai perantara hidup di depan satu angkatan Fakultas Bayang. Kau menolongnya di lantai ruang bawah tanah Kolese Ordhallen dan merusak seluruh rencanamu sendiri untuk melakukannya.” Ia menatap Vanesha. “Aku memulangkannya ke Corvhein enam bulan sebelum aku pulang, karena aku ingin dia keluar dari istana ini sebelum ayahku mati dan semuanya jadi berbahaya.”
+“Dia pelayan pribadiku selama sebelas tahun,” kata Ratu Valdenmar. “Aku memakainya sebagai perantara hidup di depan satu angkatan Fakultas Bayang. Kau menolongnya di lantai ruang bawah tanah Kolese Ordhallen dan merusak seluruh rencanamu sendiri untuk melakukannya.” Ia menatap Vanesha. “Aku memulangkannya ke Corvhein enam bulan sebelum aku pulang, karena aku ingin dia keluar dari istana ini sebelum ayahku meninggal dan semuanya jadi berbahaya.”
 
 “Di mana dia sekarang?”
 
@@ -8264,7 +8264,7 @@ Dan di situ Vanesha Mornhaven melakukan kesalahan, dan ia tahu itu kesalahan pad
 
 Ia mengeluarkan buku kecilnya, membaliknya ke belakang, dan membuka daftar kedua.
 
-“Tiga ratus tujuh puluh tiga di depan,” katanya. “Dua puluh satu di belakang. Yang di belakang ini mati bukan karena mahkota memerintahkan sesuatu, melainkan karena tidak ada seorang pun yang memerintah apa-apa. Berrik Hallow, tujuh belas orang di depan gerbang rumah adipati Harrowmere, dan tiga orang yang mati di lubang selama lubang itu berhenti bekerja.” Ia meletakkan buku itu di lantai rumah perahu. “Saya mencatat keduanya sekarang. Karena keduanya mati.”
+“Tiga ratus tujuh puluh tiga di depan,” katanya. “Dua puluh satu di belakang. Yang di belakang ini tewas bukan karena mahkota memerintahkan sesuatu, melainkan karena tidak ada seorang pun yang memerintah apa-apa. Berrik Hallow, tujuh belas orang di depan gerbang rumah adipati Harrowmere, dan tiga orang yang tewas di lubang selama lubang itu berhenti bekerja.” Ia meletakkan buku itu di lantai rumah perahu. “Saya mencatat keduanya sekarang. Karena keduanya tewas.”
 
 Ruangan itu sunyi untuk waktu yang lama.
 
@@ -8296,7 +8296,7 @@ Vanesha pindah ke dekat sudut itu.
 
 Vanesha tidak bergerak.
 
-“Tiga puluh satu orang berdiri di papan itu pagi itu,” kata lelaki tua itu. “Empat dari kami Lingkar. Yang tiga mati sebelum Musim Mati tahun itu juga. Aku tidak mati, dan selama tujuh belas tahun aku tidak pernah bisa menjelaskan kepada siapa pun kenapa, dan kalau kau pernah bertemu orang yang tidak bisa menjelaskan kenapa ia tidak ikut mati, kau sudah tahu bagaimana cara orang itu hidup.”
+“Tiga puluh satu orang berdiri di papan itu pagi itu,” kata lelaki tua itu. “Empat dari kami Lingkar. Yang tiga tewas sebelum Musim Mati tahun itu juga. Aku tidak ikut mereka, dan selama tujuh belas tahun aku tidak pernah bisa menjelaskan kepada siapa pun kenapa, dan kalau kau pernah bertemu orang yang tidak bisa menjelaskan kenapa ia tidak ikut mereka, kau sudah tahu bagaimana cara orang itu hidup.”
 
 “Saya tahu,” kata Vanesha.
 
@@ -8316,7 +8316,7 @@ Ia berhenti.
 
 “Lalu saya harus jadi apa?”
 
-“Entah,” kata lelaki tua itu. “Aku ini orang yang tidak ikut mati. Aku tidak punya nasihat. Aku cuma punya dua jari dan ingatan, dan aku datang sembilan hari mendayung untuk melihat apakah masih ada satu orang di dunia ini yang menyebut nama Mornhaven di depan orang banyak.” Ia bersandar lagi ke dinding. “Ternyata ada. Sudah. Itu saja urusanku.”
+“Entah,” kata lelaki tua itu. “Aku ini orang yang tidak ikut mereka. Aku tidak punya nasihat. Aku cuma punya dua jari dan ingatan, dan aku datang sembilan hari mendayung untuk melihat apakah masih ada satu orang di dunia ini yang menyebut nama Mornhaven di depan orang banyak.” Ia bersandar lagi ke dinding. “Ternyata ada. Sudah. Itu saja urusanku.”
 
 “Nah,” kata Nenek Ilva.
 
@@ -8360,13 +8360,13 @@ Hujan mulai turun di atas atap rumah perahu.
 
 “Dan lingkar,” kata Nenek Ilva, “selalu menagih dari yang paling mudah dicapai.”
 
-“Kalau penjaminnya mati,” kata Vanesha.
+“Kalau penjaminnya meninggal,” kata Vanesha.
 
 “Tanyakan yang betul-betul kaumaksud.”
 
 Hujan di atap rumah perahu itu bertambah keras.
 
-“Kalau saya mati,” kata Vanesha Mornhaven, “apakah utangnya ikut mati?”
+“Kalau saya meninggal,” kata Vanesha Mornhaven, “apakah utangnya ikut mati?”
 
 Nenek Ilva tidak menjawab selama cukup lama sehingga dua orang tua yang masih tinggal di ruangan itu saling berpandangan.
 
@@ -8392,7 +8392,7 @@ Dan selama ia menakar, ia menyadari bahwa tujuh orang yang keluar dari rumah per
 
 Ia memang sudah memilih.
 
-Ia memilih pada suatu malam tiga bulan sebelumnya, di dalam ruangan terkunci, ketika ia melepas topengnya di hadapan seorang perempuan yang keluarganya memaku ayahnya ke papan, dan menyebutkan nama ayahnya keras-keras, dan tidak mati.
+Ia memilih pada suatu malam tiga bulan sebelumnya, di dalam ruangan terkunci, ketika ia melepas topengnya di hadapan seorang perempuan yang keluarganya memaku ayahnya ke papan, dan menyebutkan nama ayahnya keras-keras, dan tidak tewas.
 
 Yang belum ia putuskan hanyalah apa yang akan ia lakukan ketika tagihannya datang.
 `
@@ -8456,7 +8456,7 @@ Mereka menemukan tiga hal pada hari itu, dan ketiganya buruk.
 
 Nama kelima adalah *Orne, D.*
 
-Nama keenam adalah pendeta Tungku Orlen Hale, yang mati karena usia tua empat tahun lalu.
+Nama keenam adalah pendeta Tungku Orlen Hale, yang meninggal karena usia tua empat tahun lalu.
 
 Nama ketujuh, yang ditulis paling akhir, dengan tinta yang berbeda dan tulisan yang lebih buruk, bukan nama melainkan dua kata:
 
@@ -8566,7 +8566,7 @@ Elysia tertawa satu kali, pendek, tanpa isi.
 
 “Saya sedang mengatakan hal yang paling berguna yang saya punya.”
 
-“Kalau dia mati,” kata Elysia, “yang membunuhnya bukan orang berpakaian pelayan itu. Yang membunuhnya adalah kebiasaan rumah ini, yang mengajarkan kepada dua pengawal bahwa pelayan tidak perlu diantar, dan kebiasaan itu dibuat oleh keluargaku, dan sekarang kepalanya aku.”
+“Kalau dia tewas,” kata Elysia, “yang membunuhnya bukan orang berpakaian pelayan itu. Yang membunuhnya adalah kebiasaan rumah ini, yang mengajarkan kepada dua pengawal bahwa pelayan tidak perlu diantar, dan kebiasaan itu dibuat oleh keluargaku, dan sekarang kepalanya aku.”
 
 Vanesha tidak membantah, karena kalimat itu benar, dan karena ia sudah lama berhenti membohongi perempuan ini soal hal-hal yang benar.
 
@@ -8576,11 +8576,11 @@ Mereka duduk begitu untuk beberapa saat, dan lalu Vanesha membuka Daftar Hadir s
 
 “Bacakan.”
 
-“Hari kesembilan Musim Mati, Tahun Mahkota seribu seratus delapan puluh enam. Lapangan Abu, Corvhein. Yang dieksekusi Alaric Mornhaven.” Ia menarik napas. “Yang bekerja di lapangan hari itu tujuh orang. Enam sudah mati; empat di antaranya dalam delapan belas bulan terakhir dengan Tiga Tanda. Yang ketujuh hilang dari kamar di koridor ini dua malam lalu.”
+“Hari kesembilan Musim Mati, Tahun Mahkota seribu seratus delapan puluh enam. Lapangan Abu, Corvhein. Yang dieksekusi Alaric Mornhaven.” Ia menarik napas. “Yang bekerja di lapangan hari itu tujuh orang. Enam sudah meninggal; empat di antaranya dalam delapan belas bulan terakhir dengan Tiga Tanda. Yang ketujuh hilang dari kamar di koridor ini dua malam lalu.”
 
 Ia membalik satu halaman.
 
-“Yang hadir di barisan depan hari itu enam orang. Raja Tyrion Drakhal—mati. Pendeta Tungku Orlen Hale—mati, usia tua. Juru tulis Davic Orne—mati, dua hari lalu, di ruangan ini, dengan Tiga Tanda. Adipati Serrin dari Kelmoor—masih hidup, tujuh puluh satu tahun, tinggal di Kelmoor.” Ia mengangkat wajahnya. “Dan dua orang terakhir ada di dalam gedung ini sekarang.”
+“Yang hadir di barisan depan hari itu enam orang. Raja Tyrion Drakhal—meninggal. Pendeta Tungku Orlen Hale—meninggal, usia tua. Juru tulis Davic Orne—tewas, dua hari lalu, di ruangan ini, dengan Tiga Tanda. Adipati Serrin dari Kelmoor—masih hidup, tujuh puluh satu tahun, tinggal di Kelmoor.” Ia mengangkat wajahnya. “Dan dua orang terakhir ada di dalam gedung ini sekarang.”
 
 Elysia tidak bergerak.
 
@@ -8598,7 +8598,7 @@ Dan Vanesha Mornhaven, yang sudah memikirkan pertanyaan itu selama enam bulan da
 
 Elysia mengangkat wajahnya perlahan.
 
-“Ibu saya berpakta pada malam kedua puluh enam Musim Abu,” kata Vanesha. “Ayah saya mati lima bulan kemudian, pada subuh hari kesembilan Musim Mati, karena pakta itu. Selama tujuh belas tahun saya mengira kematian ayah saya adalah akhir dari apa yang ibu saya mulai.” Ia menatap tangannya sendiri. “Ternyata kematian ayah saya adalah bahannya.”
+“Ibu saya berpakta pada malam kedua puluh enam Musim Abu,” kata Vanesha. “Ayah saya tewas lima bulan kemudian, pada subuh hari kesembilan Musim Mati, karena pakta itu. Selama tujuh belas tahun saya mengira kematian ayah saya adalah akhir dari apa yang ibu saya mulai.” Ia menatap tangannya sendiri. “Ternyata kematian ayah saya adalah bahannya.”
 
 Ia menggeleng.
 
@@ -8728,7 +8728,7 @@ Elysia berdiri membungkuk di atas meja.
 
 “Keempat lembar ini ditulis pada hari yang sama.”
 
-“Keempatnya ditulis pada hari yang sama,” setuju Vanesha, “oleh orang yang punya akses ke buku gudang, yang tahu nama juru gudang yang sudah mati, dan yang sedang menyiapkan empat kali pengeluaran paku sekaligus karena dia tahu berapa kali dia akan membutuhkannya.”
+“Keempatnya ditulis pada hari yang sama,” setuju Vanesha, “oleh orang yang punya akses ke buku gudang, yang tahu nama juru gudang yang sudah meninggal, dan yang sedang menyiapkan empat kali pengeluaran paku sekaligus karena dia tahu berapa kali dia akan membutuhkannya.”
 
 “Empat,” kata Elysia. “Bukan lima.”
 
@@ -8824,7 +8824,7 @@ Ratu Valdenmar menyuruh menyegel keempat peti itu malam itu juga, dan menyuruh m
 
 Dua hal lagi dikerjakan sebelum subuh.
 
-Yang pertama, Lirren Hale disuruh menulis keterangan tertulis tentang dua belas lilin itu malam itu juga, dengan tangannya sendiri, dan menandatanganinya, dan menyimpan salinannya di Balai Tungku dan bukan di istana. Pendeta muda itu bertanya kenapa harus dua tempat, dan Vanesha menjawab bahwa satu-satunya dokumen yang pernah menuliskan hal semacam ini sebelumnya adalah buku catatan seorang juru tulis bernama Davic Orne, dan bahwa Davic Orne sekarang menjadi nama keenam di dalam daftar.
+Yang pertama, Lirren Hale disuruh menulis keterangan tertulis tentang dua belas lilin itu malam itu juga, dengan tangannya sendiri, dan menandatanganinya, dan menyimpan salinannya di Balai Tungku dan bukan di istana. Pendeta muda itu bertanya kenapa harus dua tempat, dan Vanesha menjawab bahwa satu-satunya dokumen yang pernah menuliskan hal semacam ini sebelumnya adalah buku catatan seorang juru tulis bernama Davic Orne, dan bahwa Davic Orne sekarang menjadi nama kelima di dalam daftarnya sendiri.
 
 Lirren Hale menulisnya dua kali malam itu, dan tidur dengan salinannya di bawah bantal, dan merasa bodoh karena melakukannya, dan tetap melakukannya setiap malam selama empat bulan berikutnya.
 
@@ -8942,7 +8942,7 @@ Tetapi lelaki itu tidak menawarkan namanya sendiri.
 
 Ia menawarkan cicilan.
 
-Tujuh nyawa, satu per satu, dibayar perlahan selama berapa pun waktu yang ia butuhkan, dengan syarat tidak satu pun dari tujuh orang itu boleh tahu untuk apa mereka mati—karena harga yang dibayar dengan sukarela lebih murah, dan harga yang dibayar oleh orang yang tidak tahu apa-apa lebih mahal.
+Tujuh nyawa, satu per satu, dibayar perlahan selama berapa pun waktu yang ia butuhkan, dengan syarat tidak satu pun dari tujuh orang itu boleh tahu untuk apa mereka tewas—karena harga yang dibayar dengan sukarela lebih murah, dan harga yang dibayar oleh orang yang tidak tahu apa-apa lebih mahal.
 
 Dan apa yang ia minta sebagai gantinya bukan kematian seorang raja.
 
@@ -9042,7 +9042,7 @@ Pada akhir jam kedua, tanpa mengangkat wajah dari kertas, ia berkata, “Aku tah
 
 Vanesha tidak menjawab.
 
-“Aku tidak tahu apa,” kata Elysia Drakhal. “Tetapi aku dibesarkan di rumah tempat orang berhenti memandang wajahku kira-kira sepekan sebelum mereka melakukan sesuatu yang mereka sendiri malu lakukan, dan aku belajar membaca hal itu sebelum aku belajar membaca huruf.” Ia membalik satu lembar. “Jadi hitunglah. Kau boleh. Tetapi kalau hasil hitunganmu adalah bahwa aku lebih aman tanpa kau di dalam gedung ini, aku ingin kau ingat bahwa aku sudah pernah dibuat aman dengan cara itu oleh ayahku selama dua belas tahun, dan aku membencinya sampai hari dia mati.”
+“Aku tidak tahu apa,” kata Elysia Drakhal. “Tetapi aku dibesarkan di rumah tempat orang berhenti memandang wajahku kira-kira sepekan sebelum mereka melakukan sesuatu yang mereka sendiri malu lakukan, dan aku belajar membaca hal itu sebelum aku belajar membaca huruf.” Ia membalik satu lembar. “Jadi hitunglah. Kau boleh. Tetapi kalau hasil hitunganmu adalah bahwa aku lebih aman tanpa kau di dalam gedung ini, aku ingin kau ingat bahwa aku sudah pernah dibuat aman dengan cara itu oleh ayahku selama dua belas tahun, dan aku membencinya sampai hari dia meninggal.”
 
 Di balik baja itu, Vanesha menutup matanya satu kali.
 
@@ -9060,7 +9060,7 @@ Di luar jendela sayap timur, Musim Basah hari keempat terus turun.
 
 “Sebutkan.”
 
-“Tujuh orang itu mati berurutan selama delapan belas bulan, dan tidak satu pun dari tujuh kadipaten yang mengirim pertanyaan ke Corvhein. Bukan karena mereka tidak tahu. Pengurus serikat di Ostmark tahu, dan juru tulis Harrowmere tahu, dan keduanya menulis surat yang tidak pernah mereka kirim.” Ia meletakkan dua lembar di meja. “Ini dua surat itu. Keduanya saya temukan di laci orang yang menulisnya, dan keduanya masih tersegel, dan segelnya tidak pernah dibuka karena tidak pernah ada yang mengambilnya.”
+“Tujuh orang itu tewas berurutan selama delapan belas bulan, dan tidak satu pun dari tujuh kadipaten yang mengirim pertanyaan ke Corvhein. Bukan karena mereka tidak tahu. Pengurus serikat di Ostmark tahu, dan juru tulis Harrowmere tahu, dan keduanya menulis surat yang tidak pernah mereka kirim.” Ia meletakkan dua lembar di meja. “Ini dua surat itu. Keduanya saya temukan di laci orang yang menulisnya, dan keduanya masih tersegel, dan segelnya tidak pernah dibuka karena tidak pernah ada yang mengambilnya.”
 
 Elysia membaca keduanya tanpa menyentuhnya.
 
@@ -9102,7 +9102,7 @@ Crest melihatnya, dan tidak menyentuhnya, dan tidak duduk kembali.
 
 Satu suku kata.
 
-“Pell Harrow sudah dua tahun mati,” kata Elysia.
+“Pell Harrow sudah dua tahun meninggal,” kata Elysia.
 
 “Satu tahun tujuh bulan.”
 
@@ -9156,7 +9156,7 @@ Crest menoleh kepada Ratu.
 
 “Lima puluh sembilan.”
 
-“Saya enam puluh satu,” katanya. “Dan saya seharusnya mati pada umur empat puluh lima.”
+“Saya enam puluh satu,” katanya. “Dan saya seharusnya meninggal pada umur empat puluh lima.”
 
 Ia membuka laci mejanya, mengeluarkan selembar kertas tua yang sudah menguning di lipatannya, dan meletakkannya di atas meja tanpa membukanya.
 
@@ -9178,11 +9178,11 @@ Elysia tidak bergerak.
 
 “Jadi Anda membeli waktu,” kata Vanesha.
 
-“Saya membeli enam belas tahun,” kata Crest. “Dan harganya tujuh nyawa, dicicil, dengan syarat tidak satu pun dari ketujuhnya boleh tahu untuk apa mereka mati.”
+“Saya membeli enam belas tahun,” kata Crest. “Dan harganya tujuh nyawa, dicicil, dengan syarat tidak satu pun dari ketujuhnya boleh tahu untuk apa mereka tewas.”
 
 “Kenapa tukang?” tanya Elysia, dan suaranya pecah di kata terakhir. “Kenapa orang-orang itu? Kenapa bukan—”
 
-“Karena mereka ada di dalam lingkar itu, Yang Mulia.” Crest mengatupkan tangannya di atas meja. “Bukan di rawa. Di lapangan. Tali itu dari peti Alaric Mornhaven; abu itu ditakar oleh Odwin Serre; garamnya dari lubang Berrik Hallow; petinya dibuat Mariset Holt; pakunya diangkut Henrik Vale dan seorang anak berumur dua belas tahun; dan seluruhnya dicatat oleh Davic Orne dengan tinta yang dibelinya sendiri.” Ia mengangkat wajahnya. “Yang saya bawa ke gudang bawah malam itu adalah tali mereka. Lingkar menghitung siapa yang menyentuh apa. Begitu saya memakai tali itu, ketujuh orang itu masuk ke dalam hitungan, dan sejak saat itu mereka bukan lagi manusia bagi benda itu. Mereka angka.”
+“Karena mereka ada di dalam lingkar itu, Yang Mulia.” Crest mengatupkan tangannya di atas meja. “Bukan di rawa. Di lapangan. Tali itu dari peti Alaric Mornhaven; abu itu ditakar oleh Odwin Serre; garamnya dari lubang Berrik Hallow; petinya dibuat Mariset Holt; pakunya diangkut Henrik Vale dan seorang anak berumur dua belas tahun; pakunya dipasang Hesk Varran dengan tangannya sendiri; dan seluruhnya dicatat oleh Davic Orne dengan tinta yang dibelinya sendiri.” Ia mengangkat wajahnya. “Yang saya bawa ke gudang bawah malam itu adalah tali mereka. Lingkar menghitung siapa yang menyentuh apa. Begitu saya memakai tali itu, ketujuh orang itu masuk ke dalam hitungan, dan sejak saat itu mereka bukan lagi manusia bagi benda itu. Mereka angka.”
 
 “Dan Anda membayarnya satu per satu selama tujuh belas tahun,” kata Vanesha.
 
@@ -9194,7 +9194,7 @@ Ia menoleh ke jendela.
 
 “Dan Davic Orne,” kata Elysia.
 
-“Davic Orne menyalin sembilan ratus empat puluh satu baris selama lima bulan karena Yang Mulia memerintahkannya,” kata Crest, “dan pada bulan keempat dia mendatangi saya dengan daftar tujuh nama di dalam buku catatannya dan bertanya apakah saya tahu kenapa teman-teman lamanya mati berurutan.” Ia berhenti. “Saya bilang saya akan menyelidikinya.”
+“Davic Orne menyalin sembilan ratus empat puluh satu baris selama lima bulan karena Yang Mulia memerintahkannya,” kata Crest, “dan pada bulan keempat dia mendatangi saya dengan daftar tujuh nama di dalam buku catatannya dan bertanya apakah saya tahu kenapa teman-teman lamanya tewas berurutan.” Ia berhenti. “Saya bilang saya akan menyelidikinya.”
 
 “Anda bilang kepadanya bahwa Anda akan menyelidikinya,” ulang Elysia.
 
@@ -9328,7 +9328,7 @@ Ambrose Hett berumur enam puluh tiga tahun dan telah menasihati dua orang raja, 
 
 Hett tidak mundur. Lelaki itu, harus diakui, tidak mundur satu langkah pun.
 
-“Davic Orne menulis kepada saya,” katanya akhirnya. “Tujuh bulan lalu. Satu lembar, delapan baris, ditulis dengan tangan sendiri, bukan dengan tangan juru tulis. Ia bertanya kenapa tujuh orang yang pernah bekerja di satu pagi yang sama di Lapangan Abu mati berurutan, dan ia menyebutkan bahwa ia telah menanyakan hal itu kepada Pelindung Mahkota Crest dan belum mendapat jawaban.”
+“Davic Orne menulis kepada saya,” katanya akhirnya. “Tujuh bulan lalu. Satu lembar, delapan baris, ditulis dengan tangan sendiri, bukan dengan tangan juru tulis. Ia bertanya kenapa tujuh orang yang pernah bekerja di satu pagi yang sama di Lapangan Abu tewas berurutan, dan ia menyebutkan bahwa ia telah menanyakan hal itu kepada Pelindung Mahkota Crest dan belum mendapat jawaban.”
 
 “Dan Kanselir menjawab apa?”
 
@@ -9336,13 +9336,13 @@ Hett tidak mundur. Lelaki itu, harus diakui, tidak mundur satu langkah pun.
 
 “Kanselir menjawab apa?” ulang Elysia, dan suaranya tidak naik sedikit pun, dan justru karena itu dua pengawal di luar pintu saling berpandangan.
 
-“Saya membakar suratnya,” kata Ambrose Hett. “Dan saya memanggil Davic Orne ke ruang kerja saya, dan saya mengatakan kepadanya bahwa ia sedang menyusun sesuatu yang akan menjatuhkan panglima kerajaan di tahun pertama seorang ratu berumur dua puluh lima tahun, dan bahwa kalau panglima kerajaan jatuh di tahun pertama, yang jatuh berikutnya adalah ratunya. Saya menyuruhnya berhenti. Ia berhenti.” Jeda. “Ia mati enam bulan kemudian dengan tiga tanda di tubuhnya, dan saya mengetahuinya dari laporan pagi, dan saya tidak mengatakan apa pun kepada siapa pun selama seratus delapan hari.”
+“Saya membakar suratnya,” kata Ambrose Hett. “Dan saya memanggil Davic Orne ke ruang kerja saya, dan saya mengatakan kepadanya bahwa ia sedang menyusun sesuatu yang akan menjatuhkan panglima kerajaan di tahun pertama seorang ratu berumur dua puluh lima tahun, dan bahwa kalau panglima kerajaan jatuh di tahun pertama, yang jatuh berikutnya adalah ratunya. Saya menyuruhnya berhenti. Ia berhenti.” Jeda. “Ia tewas enam bulan kemudian dengan tiga tanda di tubuhnya, dan saya mengetahuinya dari laporan pagi, dan saya tidak mengatakan apa pun kepada siapa pun selama seratus delapan hari.”
 
 Untuk beberapa saat tidak ada yang bicara.
 
 Lalu Elysia Drakhal bertanya, dengan rasa ingin tahu yang asli, dan itu adalah hal paling menakutkan yang bisa ia lakukan kepada seseorang, “Kenapa Kanselir memberitahu saya sekarang?”
 
-“Karena ahli ritual Yang Mulia sudah menemukan lembar pengeluaran itu, dan karena orang yang menyembunyikan sesuatu yang sudah ditemukan adalah orang yang akan digantung dua kali.” Hett merapikan lengan bajunya. “Dan karena saya enam puluh tiga tahun, Yang Mulia, dan saya ingin mati dengan dihukum, bukan dengan dicurigai.”
+“Karena ahli ritual Yang Mulia sudah menemukan lembar pengeluaran itu, dan karena orang yang menyembunyikan sesuatu yang sudah ditemukan adalah orang yang akan digantung dua kali.” Hett merapikan lengan bajunya. “Dan karena saya enam puluh tiga tahun, Yang Mulia, dan saya ingin pergi sebagai orang yang dihukum, bukan sebagai orang yang dicurigai.”
 
 “Kanselir akan mendapat keduanya,” kata Elysia.
 
@@ -9358,7 +9358,7 @@ Sisa pagi itu dipakai untuk hal yang tidak ada hubungannya dengan sidang, dan it
 
 Seril Ovenna masih hilang.
 
-Tujuh nama, dan enam sudah mati, dan yang ketujuh menghilang dari koridor sayap timur pada jam keempat pagi, hampir empat bulan lalu, dan Iovan Crest—yang sudah mengakui segalanya di depan Ratu, dengan tenang, sampai ke jumlah lilin dan bunyi simpul tali—tidak mengakui satu hal ini.
+Tujuh nama, dan enam sudah meninggal, dan yang ketujuh menghilang dari koridor sayap timur pada jam keempat pagi, hampir empat bulan lalu, dan Iovan Crest—yang sudah mengakui segalanya di depan Ratu, dengan tenang, sampai ke jumlah lilin dan bunyi simpul tali—tidak mengakui satu hal ini.
 
 Mereka masuk ke kamarnya pada jam kesepuluh. Lelaki itu duduk di kursi dekat jendela dengan selimut di pangkuannya, dan warna wajahnya sudah seperti kertas yang pernah basah, dan ia bangkit untuk memberi hormat kepada Ratunya karena ia telah melakukan hal itu setiap hari selama dua puluh dua tahun dan tidak tahu cara berhenti.
 
@@ -9372,7 +9372,7 @@ Mereka masuk ke kamarnya pada jam kesepuluh. Lelaki itu duduk di kursi dekat jen
 
 Vanesha melangkah maju. Ia tidak diminta bicara, dan ia bicara.
 
-“Tujuh nyawa,” katanya. “Enam sudah dibayar. Anda bilang sendiri, syaratnya tidak satu pun dari ketujuhnya boleh tahu untuk apa mereka mati. Yang ketujuh sekarang tahu. Dia duduk di ruangan ini pada Musim Abu dan mendengar namanya sendiri dibacakan keras-keras dari Daftar Hadir.”
+“Tujuh nyawa,” katanya. “Enam sudah dibayar. Anda bilang sendiri, syaratnya tidak satu pun dari ketujuhnya boleh tahu untuk apa mereka tewas. Yang ketujuh sekarang tahu. Dia duduk di ruangan ini pada Musim Abu dan mendengar namanya sendiri dibacakan keras-keras dari Daftar Hadir.”
 
 Iovan Crest memandangnya lama sekali.
 
@@ -9380,7 +9380,7 @@ Iovan Crest memandangnya lama sekali.
 
 “Jadi utangnya belum lunas.”
 
-“Utang saya belum lunas,” setuju lelaki itu, “dan itu sebabnya saya masih bernapas di kursi ini sementara seharusnya saya sudah mati pada Musim Abu tahun lalu. Benda itu tidak membunuh orang yang masih berutang kepadanya. Benda itu menunggu. Dan kalau cicilan terakhir tidak bisa saya bayar dengan cara yang disepakati—”
+“Utang saya belum lunas,” setuju lelaki itu, “dan itu sebabnya saya masih bernapas di kursi ini sementara seharusnya saya sudah meninggal pada Musim Abu tahun lalu. Benda itu tidak membunuh orang yang masih berutang kepadanya. Benda itu menunggu. Dan kalau cicilan terakhir tidak bisa saya bayar dengan cara yang disepakati—”
 
 “Maka ia akan mengambilnya dengan cara lain,” kata Vanesha.
 
@@ -9426,7 +9426,7 @@ Ia ditemukan empat jam kemudian, duduk bersandar ke dinding di ujung tangga guda
 
 Ia mengulang nama.
 
-Tiga ratus dua puluh enam nama, berurutan, dengan nama kelima yang sedikit lebih lambat dan satu ketukan jeda sesudah setiap nama kesepuluh, dalam logat Tanah Rendah Sarrowen yang tidak pernah ia dengar seumur hidupnya, dengan suara seorang perempuan berumur tiga puluh dua tahun yang sudah mati tujuh belas tahun lalu di lantai sebuah lorong yang dipaku dua belas paku besi.
+Tiga ratus dua puluh enam nama, berurutan, dengan nama kelima yang sedikit lebih lambat dan satu ketukan jeda sesudah setiap nama kesepuluh, dalam logat Tanah Rendah Sarrowen yang tidak pernah ia dengar seumur hidupnya, dengan suara seorang perempuan berumur tiga puluh dua tahun yang sudah tewas tujuh belas tahun lalu di lantai sebuah lorong yang dipaku dua belas paku besi.
 
 Vanesha Mornhaven berlutut di depan anak itu di ujung tangga gudang bawah, dan mendengarkan suara ibunya keluar dari mulut seorang anak laki-laki yang tidak pernah bertemu dengannya, dan tidak bisa bergerak.
 
@@ -9538,7 +9538,7 @@ Bukan namanya.
 
 Iramanya.
 
-Ibunya membaca daftar dengan cara yang khas, dan Vanesha tahu persis cara itu karena ia pernah duduk di lantai rumah yang berpindah-pindah selama belasan malam mendengarkan ibunya menghitung. Setiap nama kelima dibacakan sedikit lebih lambat, dan setiap nama kesepuluh diikuti satu ketukan jeda sepanjang satu tarikan napas pendek, supaya hitungan tidak hilang. Itu bukan tata cara. Itu kebiasaan. Itu cara satu orang, dan hanya satu orang, dan orang itu sudah tujuh belas tahun mati di rawa Tanah Rendah Sarrowen.
+Ibunya membaca daftar dengan cara yang khas, dan Vanesha tahu persis cara itu karena ia pernah duduk di lantai rumah yang berpindah-pindah selama belasan malam mendengarkan ibunya menghitung. Setiap nama kelima dibacakan sedikit lebih lambat, dan setiap nama kesepuluh diikuti satu ketukan jeda sepanjang satu tarikan napas pendek, supaya hitungan tidak hilang. Itu bukan tata cara. Itu kebiasaan. Itu cara satu orang, dan hanya satu orang, dan orang itu sudah meninggal tujuh belas tahun lalu di rawa Tanah Rendah Sarrowen.
 
 Pada nama kelima puluh, Hollin Serre menjeda satu tarikan napas pendek.
 
@@ -9554,7 +9554,7 @@ Vanesha menutup mata.
 
 Ia mengatakannya dengan suara biasa, suara yang ia pakai untuk mengatakan bahwa luka bakar derajat dua perlu dibersihkan dua kali sehari, dan justru karena itu Lirren Hale menoleh ke arahnya dengan wajah yang ketakutan untuk pertama kali sejak ia masuk ke ruangan itu.
 
-“Ibumu mati,” kata Elysia.
+“Ibumu tewas,” kata Elysia.
 
 “Ya.”
 
@@ -9668,9 +9668,9 @@ Elysia Drakhal sendiri yang melarang kursi itu diangkat.
 
 “Saya memang sengaja mempermalukan Greymarch.”
 
-“Dan kalau ternyata Adipati Holt mati di jalan?”
+“Dan kalau ternyata Adipati Holt tewas di jalan?”
 
-Elysia berhenti mengancing. “Kalau Adipati Holt mati di jalan,” katanya, “maka kursi kosong itu adalah hal paling jujur yang pernah berdiri di balai ini, dan saya akan meminta maaf di depan seluruh kerajaan, dan saya akan tetap senang karena orang sudah telanjur menghitung.”
+Elysia berhenti mengancing. “Kalau Adipati Holt tewas di jalan,” katanya, “maka kursi kosong itu adalah hal paling jujur yang pernah berdiri di balai ini, dan saya akan meminta maaf di depan seluruh kerajaan, dan saya akan tetap senang karena orang sudah telanjur menghitung.”
 
 Vanesha tidak menjawab. Ia sudah berhenti mencoba menang dalam percakapan semacam itu sejak Musim Abu.
 
@@ -9684,7 +9684,7 @@ Sidang dibuka oleh Kanselir sementara, seorang perempuan berumur lima puluh tahu
 
 Lalu Elysia Drakhal berbicara, dan ia tidak memakai satu pun kalimat pembuka.
 
-“Tujuh orang bekerja di Lapangan Abu pada satu pagi di tahun seribu seratus delapan puluh enam,” katanya. “Enam sudah mati dan satu hilang, dan empat kematian itu terjadi dalam delapan belas bulan terakhir dengan Tiga Tanda. Pelindung Mahkota saya sudah mengaku membunuh empat di antaranya. Juru tulis saya mati di ruangan saya. Kanselir saya sudah saya copot dua bulan lalu karena menyembunyikan surat selama tujuh bulan. Seorang saksi hilang dari koridor saya sendiri. Seorang anak dapur berumur lima belas tahun ditemukan di gudang saya dalam keadaan yang tidak bisa saya jelaskan dengan kalimat yang sopan.” Ia berhenti satu tarikan napas. “Saya mengundang Tuan-tuan untuk mendengar seluruhnya, bukan sebagian.”
+“Tujuh orang bekerja di Lapangan Abu pada satu pagi di tahun seribu seratus delapan puluh enam,” katanya. “Enam sudah meninggal dan satu hilang, dan empat kematian itu terjadi dalam delapan belas bulan terakhir dengan Tiga Tanda. Pelindung Mahkota saya sudah mengaku membunuh empat di antaranya. Juru tulis saya tewas di ruangan saya. Kanselir saya sudah saya copot dua bulan lalu karena menyembunyikan surat selama tujuh bulan. Seorang saksi hilang dari koridor saya sendiri. Seorang anak dapur berumur lima belas tahun ditemukan di gudang saya dalam keadaan yang tidak bisa saya jelaskan dengan kalimat yang sopan.” Ia berhenti satu tarikan napas. “Saya mengundang Tuan-tuan untuk mendengar seluruhnya, bukan sebagian.”
 
 Yang bangkit lebih dulu adalah Adipati Brant dari Harrowmere.
 
@@ -9700,7 +9700,7 @@ Dan di situlah, untuk pertama kalinya sejak hari ia masuk ke Istana Jantung Besi
 
 Elysia tidak menoleh ke belakang. Itu yang diingat Vanesha bertahun-tahun kemudian. Ratu itu tidak menoleh sedikit pun, karena menoleh berarti meminta izin.
 
-“Namanya ada di tiga puluh satu daftar kepegawaian istana, di surat pengangkatan yang saya tanda tangani sendiri, dan di laporan ritual yang dibaca Tuan sebulan sekali sejak Musim Abu,” kata Elysia. “Kalau Tuan ingin tahu wajahnya, Tuan boleh bertanya kepada saya di ruang kerja saya, berdua, dan saya akan menjawab dengan jujur bahwa itu bukan urusan Tuan. Kalau Tuan ingin tahu kerjanya, Tuan sudah membacanya. Kalau Tuan ingin tahu kenapa dia berdiri tiga langkah di belakang kursi saya, jawabannya adalah karena enam dari tujuh orang itu mati dengan tanda yang tidak bisa dibaca satu pun pendeta Tungku di kerajaan ini, dan dia bisa.”
+“Namanya ada di tiga puluh satu daftar kepegawaian istana, di surat pengangkatan yang saya tanda tangani sendiri, dan di laporan ritual yang dibaca Tuan sebulan sekali sejak Musim Abu,” kata Elysia. “Kalau Tuan ingin tahu wajahnya, Tuan boleh bertanya kepada saya di ruang kerja saya, berdua, dan saya akan menjawab dengan jujur bahwa itu bukan urusan Tuan. Kalau Tuan ingin tahu kerjanya, Tuan sudah membacanya. Kalau Tuan ingin tahu kenapa dia berdiri tiga langkah di belakang kursi saya, jawabannya adalah karena enam dari tujuh orang itu tewas dengan tanda yang tidak bisa dibaca satu pun pendeta Tungku di kerajaan ini, dan dia bisa.”
 
 “Yang Mulia, dengan hormat, kerajaan ini punya hukum tentang ritual yang—”
 
@@ -9736,7 +9736,7 @@ Dari bawah lengkung batu, Vanesha menghitung siapa yang tidak ikut menarik napas
 
 Tiga orang. Adipati Reyven, yang sejak pagi tampak seperti orang yang sudah menebak isi kalimat itu dan datang hanya untuk memastikan. Adipati Serrin, yang kedua tangannya tetap di atas tutup peti. Dan Delwyn Ashcombe, Kanselir sementara yang baru dua bulan memegang jabatan, yang penanya berhenti di tengah kata dan yang wajahnya, untuk satu saat yang terlalu panjang, adalah wajah orang yang sedang menghitung berapa lama lagi ia akan punya pekerjaan.
 
-Vanesha mencatat ketiganya, dan malam itu menuliskan dua dari tiga nama itu di halaman yang bukan halaman nama orang mati.
+Vanesha mencatat ketiganya, dan malam itu menuliskan dua dari tiga nama itu di halaman yang bukan halaman nama orang yang sudah meninggal.
 
 “Dibuka untuk kedelapan kadipaten, salinan lengkap, dengan tiga ratus dua puluh enam nama, umur, dan asal. Dibacakan di balai kadipaten masing-masing oleh juru tulis kadipaten, bukan oleh orang mahkota, supaya tidak ada yang bisa bilang mahkota memilih nama mana yang dibaca.” Elysia meletakkan kedua tangannya di sandaran kursinya. “Dan dibuka dengan satu kalimat di halaman pertama, yang saya diktekan pagi ini dan yang akan ada di setiap salinan, bahwa yang menandatangani eksekusi itu adalah ayah saya, Tyrion Drakhal, dan bahwa yang membacakan tuduhannya adalah pendeta Tungku kerajaan, dan bahwa tidak satu pun dari tiga ratus dua puluh enam orang itu pernah diadili.”
 
@@ -9782,7 +9782,7 @@ Edrin Holt.
 
 Lirren Hale yang menemukannya di arsip silsilah, pada jam ketiga pagi, dengan jari yang menunjuk satu baris di halaman Wangsa Holt dari Greymarch dan suara yang sudah tidak berusaha tenang lagi.
 
-“Edrin Holt,” katanya. “Putra kedua Adipati Maren Holt. Lahir hari keempat Musim Abu Tahun Mahkota 1154.” Ia mengangkat wajahnya. “Mati hari keenam Musim Abu Tahun Mahkota 1154. Umur dua hari. Ada catatan pemakamannya. Ada peti kecilnya. Ada doanya.”
+“Edrin Holt,” katanya. “Putra kedua Adipati Maren Holt. Lahir hari keempat Musim Abu Tahun Mahkota 1154.” Ia mengangkat wajahnya. “Meninggal hari keenam Musim Abu Tahun Mahkota 1154. Umur dua hari. Ada catatan pemakamannya. Ada peti kecilnya. Ada doanya.”
 
 Vanesha memandangi halaman itu lama sekali sampai Lirren Hale mulai gelisah.
 
@@ -9790,7 +9790,7 @@ Vanesha memandangi halaman itu lama sekali sampai Lirren Hale mulai gelisah.
 
 “Apa?”
 
-“Tujuh baris tujuh garis di lantai gudang. Empat puluh sembilan.” Ia menutup arsip silsilah itu dengan hati-hati, seperti orang menutup mata orang mati. “Seseorang memakai nama bayi yang mati dua hari untuk bekerja di tanah mahkota selama empat puluh sembilan tahun. Dan baris kedelapan baru lima.”
+“Tujuh baris tujuh garis di lantai gudang. Empat puluh sembilan.” Ia menutup arsip silsilah itu dengan hati-hati, seperti orang menutup mata jenazah. “Seseorang memakai nama bayi yang meninggal dua hari untuk bekerja di tanah mahkota selama empat puluh sembilan tahun. Dan baris kedelapan baru lima.”
 
 Pada pagi hari keempat Musim Mati, seorang utusan berkuda dari Greymarch tiba di Corvhein dengan kabar bahwa rombongan Adipati Holt tidak pernah berangkat.
 
@@ -9818,7 +9818,7 @@ Tujuh belas tahun sebelumnya, pada hari dan di tempat yang sama, tiga ratus dua 
 
 Pagi itu yang menghadap utara adalah seorang perempuan berumur dua puluh enam tahun dengan mahkota di kepalanya, berdiri di tanah yang sudah dipakai sebagai pasar kuda selama sebelas tahun terakhir karena tidak ada orang Corvhein yang mau menanam apa pun di sana.
 
-Mereka datang karena maklumat yang dipaku di dua puluh satu papan pengumuman, dan karena kabar yang berjalan lebih cepat daripada maklumat mana pun, dan karena pada akhirnya orang selalu datang ke tempat orang mati kalau ada yang menjanjikan akan menyebutkan sebabnya. Pengawal kota memperkirakan empat ribu orang. Juru tulis kadipaten Ostmark menulis enam ribu. Lirren Hale, yang berdiri di panggung kayu di sebelah Ratu sepanjang pagi itu, tidak pernah bisa memberi angka kepada siapa pun, karena yang ia ingat dari pagi itu bukan jumlah orang melainkan bunyinya, yaitu empat atau enam ribu orang yang sama sekali tidak bersuara.
+Mereka datang karena maklumat yang dipaku di dua puluh satu papan pengumuman, dan karena kabar yang berjalan lebih cepat daripada maklumat mana pun, dan karena pada akhirnya orang selalu datang ke tempat orang yang sudah meninggal kalau ada yang menjanjikan akan menyebutkan sebabnya. Pengawal kota memperkirakan empat ribu orang. Juru tulis kadipaten Ostmark menulis enam ribu. Lirren Hale, yang berdiri di panggung kayu di sebelah Ratu sepanjang pagi itu, tidak pernah bisa memberi angka kepada siapa pun, karena yang ia ingat dari pagi itu bukan jumlah orang melainkan bunyinya, yaitu empat atau enam ribu orang yang sama sekali tidak bersuara.
 
 Tidak ada tenda. Tidak ada kursi. Tidak ada panji Wangsa Drakhal.
 
@@ -9836,7 +9836,7 @@ Di barisan paling depan berdiri para juru tulis dari tujuh kadipaten, masing-mas
 
 Elysia Drakhal tetap membawa salinannya sendiri ke lapangan itu.
 
-Ia mulai pada jam kedua pagi, tanpa pendeta yang membuka, tanpa terompet, tanpa satu pun kalimat yang disiapkan Kanselir sementara semalam suntuk dan yang pagi itu masih ada di dalam sakunya, tidak terpakai, sampai ia mati sebelas tahun kemudian.
+Ia mulai pada jam kedua pagi, tanpa pendeta yang membuka, tanpa terompet, tanpa satu pun kalimat yang disiapkan Kanselir sementara semalam suntuk dan yang pagi itu masih ada di dalam sakunya, tidak terpakai, sampai ia meninggal sebelas tahun kemudian.
 
 “Nama saya Elysia, dari Wangsa Drakhal,” katanya. “Ayah saya Tyrion Drakhal. Kakek saya Haldric Drakhal. Mereka memerintah tanah ini dengan gelar Yang Bertangan Besi selama delapan puluh satu tahun, dan saya membuang gelar itu pada hari saya naik takhta karena saya pikir membuang sebuah kata sudah cukup.”
 
@@ -9856,11 +9856,11 @@ Lirren Hale menoleh. Delwyn Ashcombe menutup matanya. Di sudut panggung, Vanesha
 
 Ia berhenti. Dan yang ia katakan sesudah berhenti itu adalah satu-satunya bagian dari pagi itu yang tidak ada di dalam catatan Kanselir, tidak ada di dalam naskah mana pun, dan tidak pernah ia latih semalam.
 
-“Pada umur sembilan belas tahun, atas perintah ayah saya, saya mengembalikan rasa terbakar ke dalam tubuh seorang tawanan dan menahannya di sana selama sebelas jam sampai orang itu mati,” kata Elysia Drakhal. “Bukan memindahkan. Mengembalikan. Rasa sakit yang sudah selesai, yang sudah keluar dari tubuhnya, saya masukkan lagi, berulang-ulang, sebelas jam. Saya ingin Tuan-tuan dan Nyonya-nyonya tahu satu hal tentang sebelas jam itu, dan ini bagian yang paling ingin saya sembunyikan dari Tuan-tuan semua, bahwa saya tidak pernah sekali pun ingin berhenti.”
+“Pada umur sembilan belas tahun, atas perintah ayah saya, saya mengembalikan rasa terbakar ke dalam tubuh seorang tawanan dan menahannya di sana selama sebelas jam sampai orang itu tewas,” kata Elysia Drakhal. “Bukan memindahkan. Mengembalikan. Rasa sakit yang sudah selesai, yang sudah keluar dari tubuhnya, saya masukkan lagi, berulang-ulang, sebelas jam. Saya ingin Tuan-tuan dan Nyonya-nyonya tahu satu hal tentang sebelas jam itu, dan ini bagian yang paling ingin saya sembunyikan dari Tuan-tuan semua, bahwa saya tidak pernah sekali pun ingin berhenti.”
 
 Lapangan itu sudah sangat diam sejak tadi. Yang berubah pagi itu adalah jenis diamnya.
 
-“Nama orang itu Harlan Oslen. Umurnya empat puluh empat tahun. Dia seorang penenun dari Ostmark, dan dia bukan anggota sekte mana pun, dan dia tidak pernah berada di dalam satu lingkar pun seumur hidupnya, dan ayah saya tahu itu ketika memberi perintahnya, dan saya juga tahu.” Suaranya tetap rata. “Namanya tidak ada di dalam arsip ini karena dia mati sepuluh tahun sesudah pagi di tahun seribu seratus delapan puluh enam itu, di sebuah ruangan di bawah gudang mahkota, dan tidak ada orang yang mencatat kematian orang yang dipinjam untuk latihan. Jadi saya mencatatnya pagi ini, dengan mulut saya sendiri, di depan Tuan-tuan semua. Botolnya masih ada di laci meja saya. Saya tidak pernah bisa membuangnya, dan saya juga tidak pernah bisa menjelaskan kenapa tidak.”
+“Nama orang itu Harlan Oslen. Umurnya empat puluh empat tahun. Dia seorang penenun dari Ostmark, dan dia bukan anggota sekte mana pun, dan dia tidak pernah berada di dalam satu lingkar pun seumur hidupnya, dan ayah saya tahu itu ketika memberi perintahnya, dan saya juga tahu.” Suaranya tetap rata. “Namanya tidak ada di dalam arsip ini karena dia meninggal sepuluh tahun sesudah pagi di tahun seribu seratus delapan puluh enam itu, di sebuah ruangan di bawah gudang mahkota, dan tidak ada orang yang mencatat kematian orang yang dipinjam untuk latihan. Jadi saya mencatatnya pagi ini, dengan mulut saya sendiri, di depan Tuan-tuan semua. Botolnya masih ada di laci meja saya. Saya tidak pernah bisa membuangnya, dan saya juga tidak pernah bisa menjelaskan kenapa tidak.”
 
 “Saya memakai pelayan saya sendiri sebagai perantara di depan satu angkatan penuh di Kolese Ordhallen, dan tangannya tidak bisa dipakai selama dua hari. Saya membuat seorang pengawal berdiri tanpa sarung tangan selama tiga jam di udara Musim Panen supaya rombongan saya menonton. Saya meminum darah di hadapan dua puluh tiga orang untuk melihat siapa yang berani memalingkan wajah, dan saya menikmati bagian itu, dan saya ingin Tuan-tuan dan Nyonya-nyonya tahu bahwa saya menikmati bagian itu, karena saya lelah mendengar orang menyebut saya ratu yang keras padahal yang mereka maksud adalah sesuatu yang lain.” Jeda. “Saya memindahkan seorang pelayan bernama Marda Kell ke tambang garam Kelmoor karena dia melihat saya melakukan sesuatu yang tidak boleh dilihat siapa pun. Dia bertahan empat belas bulan. Umurnya tiga puluh satu tahun. Surat pemindahannya tidak saya tanda tangani, dan itu justru lebih buruk, karena artinya saya sudah tahu caranya.”
 
@@ -9894,7 +9894,7 @@ Setelah nama ketiga ratus dua puluh enam, setelah dua jam empat puluh menit, set
 
 Tidak ada yang bergerak.
 
-“Ada satu nama yang tidak ada di dalamnya, karena orangnya tidak mati di tanah ini. Dia mati di dalam istana saya, di lantai sebuah lorong yang dipaku dua belas paku besi, delapan belas hari sebelum pagi tujuh belas tahun lalu itu, dan dia mati sendirian, dan karena dia mati di luar daftar maka tidak ada satu orang pun di kerajaan ini yang berkewajiban mengingat namanya. Saya sudah memeriksa. Tidak ada catatan pemakaman. Tidak ada doa. Tidak ada peti.”
+“Ada satu nama yang tidak ada di dalamnya, karena orangnya tidak tewas di tanah ini. Dia tewas di dalam istana saya, di lantai sebuah lorong yang dipaku dua belas paku besi, delapan belas hari sebelum pagi tujuh belas tahun lalu itu, dan dia tewas sendirian, dan karena dia tewas di luar daftar maka tidak ada satu orang pun di kerajaan ini yang berkewajiban mengingat namanya. Saya sudah memeriksa. Tidak ada catatan pemakaman. Tidak ada doa. Tidak ada peti.”
 
 Ia mengangkat arsip itu, terbuka, ke arah empat ribu orang itu, pada halaman terakhir, pada baris tempat satu nama seharusnya ada.
 
@@ -9910,7 +9910,7 @@ Empat ribu orang di Lapangan Abu berdiri di dalam diam yang panjangnya kira-kira
 
 Ia menutup arsip itu.
 
-“Jadi saya berjanji di tanah ini, di hadapan Tuan-tuan semua, dan janji ini akan saya tuliskan di halaman pertama kedelapan salinan supaya tidak bisa saya batalkan diam-diam, bahwa pada hari saya bisa menyebutkan nama perempuan itu, saya akan kembali ke lapangan ini dan menyebutkannya keras-keras. Kalau saya mati sebelum hari itu, janji ini jatuh kepada penerus saya. Dan kalau tidak ada satu orang pun di kerajaan ini yang pernah bisa menyebutkannya lagi, maka garis di halaman terakhir itu tetap dicetak di setiap salinan, selamanya, supaya ada orang yang bertanya seratus tahun lagi kenapa ada satu baris yang kosong.”
+“Jadi saya berjanji di tanah ini, di hadapan Tuan-tuan semua, dan janji ini akan saya tuliskan di halaman pertama kedelapan salinan supaya tidak bisa saya batalkan diam-diam, bahwa pada hari saya bisa menyebutkan nama perempuan itu, saya akan kembali ke lapangan ini dan menyebutkannya keras-keras. Kalau saya meninggal sebelum hari itu, janji ini jatuh kepada penerus saya. Dan kalau tidak ada satu orang pun di kerajaan ini yang pernah bisa menyebutkannya lagi, maka garis di halaman terakhir itu tetap dicetak di setiap salinan, selamanya, supaya ada orang yang bertanya seratus tahun lagi kenapa ada satu baris yang kosong.”
 
 Dan di sudut panggung, di tempat yang paling jauh dari Ratu dan paling dekat dengan tangga, Vanesha Mornhaven mendengar seseorang berjanji di depan empat ribu orang untuk membawa nama ibunya, tanpa tahu apakah hari itu akan pernah ada.
 
@@ -9942,7 +9942,7 @@ Nama kelima lebih lambat. Nama kesepuluh diikuti satu ketukan jeda sepanjang sat
 
 Irama yang sama. Irama yang persis sama.
 
-“Hentikan dia,” kata Lirren Hale, dan suaranya naik untuk pertama kalinya sejak Vanesha mengenalnya. “Yang Mulia, hentikan dia. Daftar yang dibacakan sampai habis adalah penyerahan. Di lapangan ini. Di tanah tempat tiga ratus dua puluh enam orang itu mati. Kalau dia sampai ke nama terakhir di sini, bukan dia saja yang—”
+“Hentikan dia,” kata Lirren Hale, dan suaranya naik untuk pertama kalinya sejak Vanesha mengenalnya. “Yang Mulia, hentikan dia. Daftar yang dibacakan sampai habis adalah penyerahan. Di lapangan ini. Di tanah tempat tiga ratus dua puluh enam orang itu tewas. Kalau dia sampai ke nama terakhir di sini, bukan dia saja yang—”
 
 “Seril Ovenna,” kata Elysia Drakhal.
 
@@ -10006,13 +10006,13 @@ Lelaki tua itu duduk di kursi rotan di sudut, di tempat yang sama dengan sore ke
 
 “Sama seperti anak saya,” kata Maren Holt, dan tersenyum dengan cara yang membuat Lirren Hale mundur setengah langkah tanpa menyadarinya.
 
-Umurnya tujuh puluh tiga tahun. Rambutnya kelabu, dipotong pendek.
+Umurnya tujuh puluh satu tahun. Rambutnya kelabu, dipotong pendek.
 
 “Nyonya sudah menghitung garisnya,” katanya.
 
 “Empat puluh sembilan.”
 
-“Empat puluh sembilan tahun. Satu setahun. Itu harga perpanjangan, bukan harga pembelian. Pembeliannya sudah saya bayar di depan pada tahun seribu seratus lima puluh empat, dan harganya tangan ini.” Ia mengangkat tangan kirinya satu jengkal dari lutut, lalu menurunkannya lagi. “Yang saya beli adalah dua hari. Anak saya hidup dua hari, dan pada hari ketiga dia tidak mati, dan sejak itu dia tidak pernah mati, dan dia tidak pernah berumur tiga hari.”
+“Empat puluh sembilan tahun. Satu setahun. Itu harga perpanjangan, bukan harga pembelian. Pembeliannya sudah saya bayar di depan pada tahun seribu seratus lima puluh empat, dan harganya tangan ini.” Ia mengangkat tangan kirinya satu jengkal dari lutut, lalu menurunkannya lagi. “Yang saya beli adalah dua hari. Anak saya hidup dua hari, dan pada hari ketiga dia tidak meninggal, dan sejak itu dia tidak pernah meninggal, dan dia tidak pernah berumur tiga hari.”
 
 Di luar, dayung perahu Vanesha membentur tiang dermaga satu kali karena arus.
 
@@ -10030,7 +10030,7 @@ Di luar, dayung perahu Vanesha membentur tiang dermaga satu kali karena arus.
 
 “Siapa yang menggambar Tiga Tanda?”
 
-“Marsekal kerajaan,” kata Maren Holt. “Dengan tangannya sendiri, dengan sukarela, untuk membeli enam belas tahun supaya dia bisa mati di ranjang dan bukan di tanah. Saya tidak menipunya. Saya tidak pernah menipu siapa pun. Saya menawarkan, mereka menerima, dan saya mencatat.” Ia memiringkan kepalanya. “Satu-satunya yang saya tipu adalah ibu Nyonya, dan itu pun bukan saya yang menipunya. Dia yang tidak membaca sampai habis.”
+“Marsekal kerajaan,” kata Maren Holt. “Dengan tangannya sendiri, dengan sukarela, untuk membeli enam belas tahun supaya dia bisa meninggal di ranjang dan bukan di tanah. Saya tidak menipunya. Saya tidak pernah menipu siapa pun. Saya menawarkan, mereka menerima, dan saya mencatat.” Ia memiringkan kepalanya. “Satu-satunya yang saya tipu adalah ibu Nyonya, dan itu pun bukan saya yang menipunya. Dia yang tidak membaca sampai habis.”
 
 Vanesha tidak bergerak. “Katakan.”
 
@@ -10044,7 +10044,7 @@ Lirren Hale duduk di lantai papan tanpa menyadari bahwa ia sedang duduk, untuk k
 
 “Dan sekarang Tuan ingin menagihnya,” kata Vanesha.
 
-“Sekarang saya harus menagihnya. Saya tujuh puluh tiga tahun. Tangan saya tinggal satu. Anak saya tetap berumur dua hari, dan anak saya yang satu lagi, yang berumur empat puluh satu tahun dan menjadi adipati karena ada yang harus menjadi adipati, sudah berlutut di kamar itu sejak sebelas hari lalu untuk menggantikan saya membayar, dan dia tidak akan bertahan satu tahun.” Untuk pertama kalinya suara lelaki tua itu berubah, dan yang masuk ke dalamnya bukan kemarahan melainkan sesuatu yang jauh lebih buruk, yaitu kelelahan. “Saya ingin berhenti, Nyonya. Saya tidak bisa berhenti selama perjanjiannya terbuka. Satu-satunya cara menutup perjanjian yang sudah dibuka adalah membayarnya lunas, dan satu-satunya yang bisa melunasi uang muka ibu Nyonya adalah barang jaminannya.”
+“Sekarang saya harus menagihnya. Saya tujuh puluh satu tahun. Tangan saya tinggal satu. Anak saya tetap berumur dua hari, dan anak saya yang satu lagi, yang berumur empat puluh satu tahun dan menjadi adipati karena ada yang harus menjadi adipati, sudah berlutut di kamar itu sejak sebelas hari lalu untuk menggantikan saya membayar, dan dia tidak akan bertahan satu tahun.” Untuk pertama kalinya suara lelaki tua itu berubah, dan yang masuk ke dalamnya bukan kemarahan melainkan sesuatu yang jauh lebih buruk, yaitu kelelahan. “Saya ingin berhenti, Nyonya. Saya tidak bisa berhenti selama perjanjiannya terbuka. Satu-satunya cara menutup perjanjian yang sudah dibuka adalah membayarnya lunas, dan satu-satunya yang bisa melunasi uang muka ibu Nyonya adalah barang jaminannya.”
 
 “Nama saya.”
 
@@ -10222,7 +10222,7 @@ Nenek Ilva, yang sudah memanggilnya Nak sejak ia berumur dua belas tahun, memiri
 
 Dan Elysia Drakhal berdiri di lantai papan yang garamnya sudah tertutup, dengan pergelangan tangan yang masih dipegang perempuan buta itu, dan menjawab untuk keduanya, dengan suara yang tidak bergetar sama sekali karena ia sudah memutuskan di perahu bahwa suaranya tidak akan bergetar.
 
-“Namanya Vanesha Mornhaven. Dia kakak saya. Dan saya akan mengulanginya setiap pagi sampai saya mati, karena saya satu-satunya orang di kerajaan ini yang masih bisa.”
+“Namanya Vanesha Mornhaven. Dia kakak saya. Dan saya akan mengulanginya setiap pagi sampai saya meninggal, karena saya satu-satunya orang di kerajaan ini yang masih bisa.”
 `
   },
   {
@@ -10366,7 +10366,7 @@ Kata itu jatuh ke lantai batu di antara mereka dan tinggal di sana.
 
 Elysia sudah mengucapkannya satu kali sebelumnya, di rumah perahu, di depan seorang perempuan buta dan seorang pendeta yang sudah lupa. Ini kali kedua, dan kali ini tidak ada orang lain di dalam ruangan, dan karena itu kali ini tidak bisa dianggap pernyataan politik oleh siapa pun.
 
-Vanesha Mornhaven, yang tidak menangis di Lapangan Abu pada umur dua belas tahun, yang tidak menangis ketika ibunya mati di lantai sebuah lorong di istana ini, yang tidak menangis ketika Elysia menyebut nama ayahnya di hadapan empat ribu orang, meletakkan lenteranya di lantai batu dengan sangat hati-hati supaya tidak terbalik.
+Vanesha Mornhaven, yang tidak menangis di Lapangan Abu pada umur dua belas tahun, yang tidak menangis ketika ibunya tewas di lantai sebuah lorong di istana ini, yang tidak menangis ketika Elysia menyebut nama ayahnya di hadapan empat ribu orang, meletakkan lenteranya di lantai batu dengan sangat hati-hati supaya tidak terbalik.
 
 Lalu ia menangis.
 
@@ -10394,7 +10394,7 @@ Ia membawa dua orang, kanselirnya dan seorang juru tulis dengan meja lipat.
 
 Kanselir Delwyn Ashcombe membuka arsip itu pada halaman terakhir, pada baris yang tercetak sebagai garis, dan memegangnya terbuka dengan kedua tangan.
 
-“Marithe Mornhaven,” kata Elysia Drakhal. “Istri Alaric Mornhaven. Ibu dari satu anak perempuan. Tiga puluh dua tahun. Mati di lantai sebuah lorong di istana saya, delapan belas hari sebelum pagi di tanah ini, tanpa peti, tanpa doa, dan tanpa catatan.”
+“Marithe Mornhaven,” kata Elysia Drakhal. “Istri Alaric Mornhaven. Ibu dari satu anak perempuan. Tiga puluh dua tahun. Tewas di lantai sebuah lorong di istana saya, delapan belas hari sebelum pagi di tanah ini, tanpa peti, tanpa doa, dan tanpa catatan.”
 
 Juru tulis itu menulis nama itu di atas garis, di sela sempit antara dua baris, dengan tinta yang dibelinya sendiri.
 
@@ -10558,7 +10558,7 @@ Mereka berjalan sepuluh langkah lagi sebelum Vanesha mengatakan hal yang sebenar
 
 “Brant tidak akan berhenti di kalimat itu, Yang Mulia. Di sidang pajak garam dia akan menanyakan hal yang lebih buruk, dan dia akan menanyakannya dengan sopan, dan seluruh ruangan akan ikut menunggu jawabannya.”
 
-“Siapa yang duduk di kursi itu kalau aku mati,” kata Elysia.
+“Siapa yang duduk di kursi itu kalau aku meninggal,” kata Elysia.
 
 “Ya.”
 
@@ -10610,7 +10610,7 @@ Seril Ovenna menikah pada Musim Panen 1206 dan membelanjakan keping tembaga itu 
 
 Jorund Holt menjalani tahun kelima dari dua belas tahun hukumannya, dan setiap Musim Abu mengirim satu surat ke Corvhein berisi daftar hal yang ia ingat tentang pekerjaan ayahnya, dan Penasihat membalas setiap suratnya, dan keduanya tidak pernah bertemu lagi.
 
-Ratu Valdenmar menikah pada hari kedua Musim Panen Tahun Mahkota seribu dua ratus lima, karena hitungan dan bukan karena rayuan. Sesudah menyaksikan satu wangsa nyaris habis karena tinggal dua orang, delapan kadipaten mulai menanyakan di setiap sidang siapa yang akan duduk di kursi Jantung Besi kalau Ratu mati tanpa anak. Ia membiarkan pertanyaan itu ditanyakan empat kali, lalu menjawabnya dengan satu nama, yaitu Adipati Reyven dari Ostmark, dan sesudah itu tidak pernah lagi membicarakan perkara itu di depan umum.
+Ratu Valdenmar menikah pada hari kedua Musim Panen Tahun Mahkota seribu dua ratus lima, karena hitungan dan bukan karena rayuan. Sesudah menyaksikan satu wangsa nyaris habis karena tinggal dua orang, delapan kadipaten mulai menanyakan di setiap sidang siapa yang akan duduk di kursi Jantung Besi kalau Ratu meninggal tanpa anak. Ia membiarkan pertanyaan itu ditanyakan empat kali, lalu menjawabnya dengan satu nama, yaitu Adipati Reyven dari Ostmark, dan sesudah itu tidak pernah lagi membicarakan perkara itu di depan umum.
 
 Maklumat perkawinan itu panjangnya sebelas baris, dan sepuluh di antaranya mengurus satu hal saja. Reyven dari Ostmark menyerahkan kursi kadipatennya pada hari yang sama dan menerima sebutan Pangeran Pendamping, yang di dalam kitab tata cara dijelaskan dengan tiga larangan dan tanpa satu pun wewenang, yaitu tidak bersegel, tidak bersuara di sidang, tidak mewarisi. Mahkota tidak dibagi dua. Kalimat terakhir maklumat itu kemudian dihafalkan juru tulis mana pun yang pernah menyalin arsip Drakhal, bahwa kursi Jantung Besi berpemegang tunggal, dan pemegangnya Elysia Drakhal, Ratu Valdenmar.
 
@@ -10760,7 +10760,7 @@ Vanesha Mornhaven memikirkannya dengan sungguh-sungguh, karena ia tidak pernah m
 
 “Itu bukan jawaban.”
 
-“Itu jawaban, Yang Mulia. Nama ibu saya dipegang oleh satu anak berumur dua belas tahun selama tujuh belas tahun, dan karena itu ada pintu di bawah istana Anda yang tidak pernah menutup, dan karena itu empat puluh sembilan orang mati satu per satu selama empat puluh sembilan tahun.” Ia menoleh. “Nama yang dipegang satu orang itu berbahaya. Nama yang dibacakan tiga ratus dua puluh enam kali setahun di delapan balai tidak bisa dipakai siapa pun untuk apa pun. Jadi saya pilih yang kedua, dan saya sudah memilihnya di lantai papan rumah perahu lima tahun lalu, dan saya tidak akan mengulang pilihan yang sama dua kali supaya Anda merasa lebih baik.”
+“Itu jawaban, Yang Mulia. Nama ibu saya dipegang oleh satu anak berumur dua belas tahun selama tujuh belas tahun, dan karena itu ada pintu di bawah istana Anda yang tidak pernah menutup, dan karena itu tujuh orang yang bekerja di satu pagi yang sama ditagih satu per satu selama tujuh belas tahun.” Ia menoleh. “Nama yang dipegang satu orang itu berbahaya. Nama yang dibacakan tiga ratus dua puluh enam kali setahun di delapan balai tidak bisa dipakai siapa pun untuk apa pun. Jadi saya pilih yang kedua, dan saya sudah memilihnya di lantai papan rumah perahu lima tahun lalu, dan saya tidak akan mengulang pilihan yang sama dua kali supaya Anda merasa lebih baik.”
 
 Elysia tertawa. Pendek, keras, dan sama sekali tidak pantas di pemakaman.
 
@@ -10778,7 +10778,7 @@ Perahu itu dibuat enam tahun sebelumnya oleh seorang perempuan berumur empat pul
 
 Perempuan itu tidak tahu siapa yang menyewa perahunya hari itu, karena yang mengurus sewanya adalah juru tulis mahkota, dan karena di Tanah Rendah orang tidak bertanya. Ia hanya ingat bahwa salah satu penumpangnya berdiri terlalu lama di dermaga memandangi papan nama galangannya, lama sekali sampai ia hampir keluar untuk bertanya apakah ada yang salah dengan papan itu.
 
-Tidak ada yang salah dengan papan itu. Hollis Osward mati pada Musim Basah Tahun Mahkota seribu seratus sembilan puluh empat, di tempat tidurnya, dalam usia lima puluh sembilan tahun, setelah empat puluh tahun membuat perahu untuk orang-orang yang hampir semuanya pergi dan tidak kembali, dan tidak seorang pun di Kelok Tiga pernah tahu bahwa pada satu malam di Musim Abu tahun seribu seratus delapan puluh enam seorang perempuan pernah menyebut namanya di dalam sebuah rumah yang berpindah-pindah dan menuduhnya berkhianat, dan bahwa seorang lelaki kurus yang meramu obat pernah menjawab, di ruangan yang sama, bahwa takut bukan khianat.
+Tidak ada yang salah dengan papan itu. Hollis Osward meninggal pada Musim Basah Tahun Mahkota seribu seratus sembilan puluh empat, di tempat tidurnya, dalam usia lima puluh sembilan tahun, setelah empat puluh tahun membuat perahu untuk orang-orang yang hampir semuanya pergi dan tidak kembali, dan tidak seorang pun di Kelok Tiga pernah tahu bahwa pada satu malam di Musim Abu tahun seribu seratus delapan puluh enam seorang perempuan pernah menyebut namanya di dalam sebuah rumah yang berpindah-pindah dan menuduhnya berkhianat, dan bahwa seorang lelaki kurus yang meramu obat pernah menjawab, di ruangan yang sama, bahwa takut bukan khianat.
 `
   },
   {
@@ -10802,7 +10802,7 @@ Vanesha Mornhaven sudah berdiri di depan pintunya, berpakaian lengkap, dengan ma
 
 Ia sudah menyiapkannya sejak Musim Basah.
 
-Nenek Ilva pernah mengatakan aturannya di dapur rumah perahu, bertahun-tahun sebelumnya, kepada seorang perempuan muda yang waktu itu menganggapnya peringatan teknis, bahwa setelah tiga belas kali memegang perantara yang sama, tubuhmu berhenti bisa membedakan rasa sakitmu dari rasa sakitnya, dan itu tidak bisa dibatalkan, dan tidak ada ramuan untuk itu, dan satu-satunya cara memutusnya adalah salah satu dari kalian mati.
+Nenek Ilva pernah mengatakan aturannya di dapur rumah perahu, bertahun-tahun sebelumnya, kepada seorang perempuan muda yang waktu itu menganggapnya peringatan teknis, bahwa setelah tiga belas kali memegang perantara yang sama, tubuhmu berhenti bisa membedakan rasa sakitmu dari rasa sakitnya, dan itu tidak bisa dibatalkan, dan tidak ada ramuan untuk itu, dan satu-satunya cara memutusnya adalah salah satu dari kalian meninggal.
 
 Mereka sudah dua belas kali.
 
@@ -10836,7 +10836,7 @@ Ia berjalan sampai ke tikungan koridor, di tempat yang tidak terlihat dari pintu
 
 Tidak ada yang berani lewat. Pangeran Pendamping Valdenmar membawakan air dua kali dan meletakkannya di lantai dalam jarak satu langkah, tanpa berbicara, karena pada kali pertama ia bertanya apakah ada yang bisa ia kerjakan dan mendapat jawaban yang jujur, yaitu tidak ada.
 
-Dan sejak pagi itu, sampai salah satu dari mereka mati bertahun-tahun kemudian, tidak satu pun dari kedua perempuan itu pernah bisa lagi memastikan rasa sakit siapa yang sedang mereka rasakan. Ketika punggung Ratu Valdenmar nyeri di musim dingin, Penasihat Ritual Mahkota berhenti di tengah tangga tanpa tahu kenapa. Ketika tiga jari di tangan kiri Penasihat berdenyut pada malam-malam basah, Ratu Valdenmar meletakkan penanya di tengah kalimat. Keduanya tidak pernah membicarakannya satu kali pun, karena tidak ada yang perlu dibicarakan. Aturan Nenek Ilva mengatakan bahwa hal itu tidak bisa dibatalkan, dan tidak satu pun dari mereka berniat membatalkannya.
+Dan sejak pagi itu, sampai salah satu dari mereka meninggal bertahun-tahun kemudian, tidak satu pun dari kedua perempuan itu pernah bisa lagi memastikan rasa sakit siapa yang sedang mereka rasakan. Ketika punggung Ratu Valdenmar nyeri di musim dingin, Penasihat Ritual Mahkota berhenti di tengah tangga tanpa tahu kenapa. Ketika tiga jari di tangan kiri Penasihat berdenyut pada malam-malam basah, Ratu Valdenmar meletakkan penanya di tengah kalimat. Keduanya tidak pernah membicarakannya satu kali pun, karena tidak ada yang perlu dibicarakan. Aturan Nenek Ilva mengatakan bahwa hal itu tidak bisa dibatalkan, dan tidak satu pun dari mereka berniat membatalkannya.
 
 Sembilan hari kemudian, nama anak itu dibacakan di Balai Tungku, Marithe Drakhal.
 
@@ -10904,7 +10904,7 @@ Perempuan bertopeng itu berjalan ke kursi itu dan berlutut di sampingnya, karena
 
 “Yang Mulia—”
 
-“Bukan untukku. Aku sudah hafal, dan aku akan menyebutnya setiap pagi sampai mati, dan kau tahu itu.” Ia menunduk ke arah anak itu, yang matanya terpejam dan yang tidak mengerti satu pun kata di dalam ruangan itu. “Untuk dia. Satu kali. Dia tidak akan mengingatnya, karena dia berumur dua hari, dan tidak ada manusia yang mengingat umur dua hari. Tapi dia akan pernah mendengarnya, dan itu dua hal yang berbeda.”
+“Bukan untukku. Aku sudah hafal, dan aku akan menyebutnya setiap pagi sampai akhir hidupku, dan kau tahu itu.” Ia menunduk ke arah anak itu, yang matanya terpejam dan yang tidak mengerti satu pun kata di dalam ruangan itu. “Untuk dia. Satu kali. Dia tidak akan mengingatnya, karena dia berumur dua hari, dan tidak ada manusia yang mengingat umur dua hari. Tapi dia akan pernah mendengarnya, dan itu dua hal yang berbeda.”
 
 Vanesha Mornhaven diam cukup lama sampai jendela itu mulai terang.
 

@@ -6,6 +6,7 @@ const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 const ICONS = {
+  characters: 'M12 12a4 4 0 100-8 4 4 0 000 8zM4.500 21c.4-4.700 3.300-7 7.500-7s7.100 2.300 7.500 7',
   back: 'M15 5l-7 7 7 7M8 12h13',
   prev: 'M15 4l-8 8 8 8',
   next: 'M9 4l8 8-8 8',
@@ -691,7 +692,7 @@ function openEvidence(id, onclose) {
   const item = byId(EVIDENCE, id);
   state.seen[id] = true;
   Store.save();
-  layer([h('h2', { class: 'layer-title' }, item.title), EvidenceViews[item.type](item)], { cls: `layer-${item.type}`, onclose, label: item.title });
+  layer([h('h2', { class: 'layer-title' }, item.title), EvidenceViews[item.type](item), story('p', { class: 'about layer-about' }, item.about)], { cls: `layer-${item.type}`, onclose, label: item.title });
 }
 
 function collect(id) {
@@ -711,6 +712,7 @@ function discover(id) {
 
 const TABS = [
   { id: 'chapters', name: 'Chapters', glyph: 'chapters' },
+  { id: 'characters', name: 'Characters', glyph: 'characters' },
   { id: 'archive', name: 'Archive', glyph: 'archive' },
   { id: 'map', name: 'Map', glyph: 'map' },
   { id: 'settings', name: 'Settings', glyph: 'settings' }
@@ -964,11 +966,64 @@ function archiveScreen(target) {
         h('small', { class: 'kicker' }, entry.category),
         h('h2', {}, entry.title),
         h('p', { class: 'dateline' }, 'Found in ', story('span', {}, `${chapter.label}, ${chapter.title}`)),
+        story('p', { class: 'about' }, entry.about),
         h('div', { class: 'actions' }, button({ letter: 'Open envelope', print: 'Examine', diary: 'Read journal', secret: 'Read document', clipping: 'Read', object: 'Examine' }[entry.type], () => examine(id), { cls: 'btn-main', glyph: 'zoom' }))
       ];
     },
     activate: id => { if (state.evidence[id]) examine(id); }
   });
+}
+
+function charactersScreen(target) {
+  setScene({ image: CONFIG.images.title, atmosphere: 'ember', music: CONFIG.audio.titleMusic, ambient: 'vault' });
+  const cast = CHARACTERS.filter(entry => !entry.reveal || isDone(entry.reveal));
+  let index = Math.max(0, cast.findIndex(entry => entry.id === (target || memory.character)));
+  const stage = h('div', { class: 'cast-stage' });
+  const strip = h('div', { class: 'cast-strip', role: 'tablist', 'aria-label': 'Characters' }, cast.map((entry, at) =>
+    h('button', { type: 'button', role: 'tab', class: 'cast-pick', title: entry.name, 'aria-label': entry.name, onclick: () => { Sound.play('tick', 0.5); show(at); } }, h('img', { src: entry.image, alt: '' }))));
+  const chips = (title, list) => [h('h3', {}, title), story('ul', { class: 'cast-chips' }, list.map(text => h('li', {}, text)))];
+
+  function show(next) {
+    index = (next + cast.length) % cast.length;
+    const entry = cast[index];
+    const chapter = chapterById(entry.chapter);
+    memory.character = entry.id;
+    const shots = entry.images || [{ src: entry.image, label: entry.name }];
+    const art = h('img', { src: shots[0].src, alt: entry.name });
+    const pose = shots.length < 2 ? null : h('div', { class: 'cast-pose' }, shots.map((shot, at) => {
+      const tab = button(shot.label, () => {
+        art.src = shot.src;
+        $$('.cast-pose button', stage).forEach(other => other.setAttribute('aria-pressed', other === tab));
+      }, { cls: 'pose-btn' });
+      tab.setAttribute('aria-pressed', at === 0);
+      return tab;
+    }));
+    stage.replaceChildren(
+      h('div', { class: 'cast-portrait' }, art, pose),
+      h('div', { class: 'cast-text' },
+        story('small', { class: 'kicker' }, entry.title),
+        story('h2', {}, entry.name),
+        story('p', { class: 'about' }, entry.text),
+        chips('Occupation', entry.role),
+        chips('Power', entry.power),
+        h('a', { class: 'cast-chapter', href: `#/chapters/${chapter.id}` }, 'First seen in ', story('span', {}, `${chapter.label}, ${chapter.title}`))));
+    stage.scrollTop = 0;
+    $$('.cast-pick', strip).forEach((pick, at) => pick.setAttribute('aria-selected', at === index));
+    const pick = strip.children[index];
+    strip.scrollTo({ left: pick.offsetLeft - strip.clientWidth / 2 + pick.offsetWidth / 2, behavior: still() ? 'auto' : 'smooth' });
+  }
+
+  const root = h('section', { class: 'cast' }, h('h1', { class: 'menu-title' }, 'Characters'), stage,
+    h('div', { class: 'cast-bar' },
+      button('Previous character', () => show(index - 1), { glyph: 'prev', iconOnly: true }), strip,
+      button('Next character', () => show(index + 1), { glyph: 'next', iconOnly: true })));
+  root.onkey = event => {
+    if (event.key === 'ArrowLeft') show(index - 1);
+    if (event.key === 'ArrowRight') show(index + 1);
+  };
+  root.onmount = () => show(index);
+  show(index);
+  return root;
 }
 
 function mapScreen(target) {
@@ -1021,6 +1076,8 @@ function mapScreen(target) {
       h('div', { class: 'panel-text' },
         h('small', { class: 'kicker' }, place.kind),
         h('h2', {}, place.name),
+        story('p', { class: 'about' }, place.about),
+        h('h3', {}, 'From the novel'),
         story('div', { class: 'prose' }, paragraphs(place.text)),
         h('h3', {}, 'First seen'),
         h('div', { class: 'chips' }, h('a', { href: `#/read/${chapter.id}`, lang: 'id', onclick: () => Object.assign(record(chapter.id), { b: chapter.blocks.findIndex(block => block.type === 'location' && block.id === id), page: null }) }, `${chapter.label}, ${chapter.title}`)),
@@ -1612,7 +1669,7 @@ async function route(first) {
     await wait(420);
     if (id !== turnId) return;
   }
-  const screens = { title: titleScreen, chapters: chaptersScreen, archive: archiveScreen, map: mapScreen, settings: settingsScreen, read: readScreen };
+  const screens = { title: titleScreen, chapters: chaptersScreen, archive: archiveScreen, characters: charactersScreen, map: mapScreen, settings: settingsScreen, read: readScreen };
   const build = screens[name] || titleScreen;
   const node = build(param);
   if (!node) { location.replace('#/chapters'); return; }
