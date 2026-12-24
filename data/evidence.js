@@ -7,7 +7,10 @@ const EVIDENCE = [
     image: "assets/images/cermin.webp",
     about: "Cermin tangan bergagang perak milik keluarga Mornhaven. Ibu Vanesha meletakkannya di tengah lingkar pada malam perjanjian, dan ke arah cermin inilah kedua belas api lilin menunduk.",
     text: [
-      "cermin tangan bergagang perak yang selama ini tergantung di dinding rumah mereka, satu-satunya barang mahal yang mereka punya dan yang tidak pernah mereka jual bahkan ketika mereka makan bubur garam selama dua puluh hari."
+      "Cermin tangan, gagang perak. Di rumah kami ia tergantung di dinding, dan ikut setiap kali rumah itu pindah.",
+      "Dua puluh hari kami makan bubur garam, dan cermin ini tidak dijual.",
+      "Malam itu Ibu meletakkannya menghadap ke langit. Sesudahnya Ibu mengangkatnya, melihat ke dalamnya lama sekali, dan berkata, “Oh.”",
+      "Lalu cermin itu diletakkan menghadap ke bawah. Aku tidak tahu apa yang Ibu lihat di sana."
     ]
   },
   {
@@ -18,10 +21,11 @@ const EVIDENCE = [
     emblem: true,
     eyes: true,
     about: "Selebaran pertama dari Corvhein, dipaku di tiang dermaga Kelok Tiga. Wajah perempuan yang dicari mahkota di selebaran itu adalah wajah ibu Vanesha.",
-    body: [],
-    text: [
-      "Kertasnya tebal, jauh lebih tebal daripada kertas mana pun yang pernah ia pegang, dan di bagian atas ada lambang Wangsa Drakhal, seekor anjing pemburu yang menoleh ke belakang, dicetak dengan tinta hitam yang tidak luntur meskipun sudah kena air semalaman. Itu hal pertama yang diperhatikan Vanesha. Bukan gambarnya. Tintanya.",
-      "Gambar itu dibuat dengan garis-garis tipis yang rapat, cara menggambar yang tidak pernah ia lihat, dan tukang gambarnya jelas belum pernah melihat orangnya langsung—pipinya terlalu lebar, dan dagunya salah. Tetapi matanya benar. Jarak antara kedua mata itu benar, bentuk kelopaknya benar, dan sudut turun di ujung alis kiri, yang muncul kalau perempuan itu sedang berpikir bahwa lawan bicaranya bodoh, juga benar."
+    body: [
+      "Dicari atas nama mahkota",
+      "Seorang perempuan, praktisi terlarang, Tanah Rendah Sarrowen.",
+      "Barang siapa menyembunyikan, memberi makan, atau menumpangkan perahu kepada orang yang menyerupai gambar ini, dihukum menurut Pasal Kesembilan Belas.",
+      "Musim Abu, Tahun Mahkota 1186"
     ]
   },
   {
@@ -32,7 +36,10 @@ const EVIDENCE = [
     image: "assets/images/lapangan.webp",
     about: "Lapangan tempat mahkota melaksanakan Tiga Tanda. Vanesha berdiri di sini pada umur dua belas tahun, di barisan keempat, ketika ayahnya dieksekusi.",
     back: [
-      "Namanya bukan kiasan. Tanahnya memang berwarna abu-abu, dilapisi abu bertahun-tahun yang dicampur pasir supaya tidak beterbangan, dan di tengahnya ada panggung kayu rendah dengan dua belas lubang paku di lantainya."
+      "Barisan keempat dari depan, sisi barat.",
+      "Dua belas lubang paku. Yang dipakai sembilan, karena tiga di ujung selatan sudah pecah kayunya.",
+      "Tangga istana, empat puluh satu anak tangga. Jendela ketiga menyala paling lama.",
+      "Penjaga berganti tiga kali semalam. Yang ketiga selalu terlambat."
     ]
   },
   {
@@ -43,8 +50,10 @@ const EVIDENCE = [
     image: "assets/images/pelat.webp",
     about: "Pelat timah dari peti mati ayah Vanesha. Ia menyelundupkannya keluar dari Lapangan Abu di dalam keranjang, lalu melapisinya dengan baja dan menempanya menjadi topeng.",
     text: [
-      "Yang diambil Vanesha dari tumpukan kayu peti itu adalah selembar pelat timah seukuran dua telapak tangan, melengkung di satu sisi, dengan dua lubang paku di ujungnya.",
-      "Peti mati rakyat jelata di Corvhein tidak terbuat dari kayu utuh. Kota itu kekurangan kayu, dan karena itu peti orang miskin dibuat dari papan bekas yang disambung dengan pelat timah tipis di sudut-sudutnya, supaya tidak pecah waktu diangkat. Setelah tujuh hari, peti-peti itu dibongkar, kayunya dibakar, dan pelatnya dikumpulkan untuk dipakai lagi."
+      "Pelat timah, selebar dua telapak tangan, melengkung di satu sisi. Dua lubang paku di ujungnya.",
+      "Diambil dari tumpukan kayu peti pada hari ketujuh, sebelum fajar. Penjaganya dua orang, lima belas langkah dariku, dan mereka sedang mengeluh tentang angin.",
+      "Kayunya akan dibakar. Pelatnya akan dipakai lagi untuk peti orang lain.",
+      "Yang satu ini tidak. Yang satu ini milik Ayah."
     ]
   },
   {
@@ -57,11 +66,19 @@ const EVIDENCE = [
     entries: [
       {
         after: "bab-8",
-        text: "Greymarch"
+        text: "Baris ketiga ratus lima puluh. Greymarch."
+      },
+      {
+        after: "bab-11",
+        text: "Pewaris. Tiga tahun. Jangan disentuh. Belum."
       },
       {
         after: "bab-13",
-        text: "dia mencicipi ayahku dan menyebutnya cuaca."
+        text: "Dia mencicipi ayahku dan menyebutnya cuaca."
+      },
+      {
+        after: "bab-14",
+        text: "Hari ini aku berlutut. Dua ratus. Lutut kiri, batu."
       },
       {
         after: "bab-14",
@@ -72,8 +89,12 @@ const EVIDENCE = [
         text: "Dia membuat aku membaca nama ayahku keras-keras untuk hiburan pagi. Aku akan mengingat tanggalnya. Hari kedua puluh sembilan Musim Basah, Tahun Mahkota 1198."
       },
       {
+        after: "bab-17",
+        text: "Brannoc Hale, penakar garam, enam puluh satu tahun. Thornfell. Tiga ratus lima puluh dua sekarang."
+      },
+      {
         after: "bab-18",
-        text: "Yang tewas karena aku."
+        text: "Yang tewas karena aku. Marda Kell."
       },
       {
         after: "bab-23",
@@ -96,6 +117,10 @@ const EVIDENCE = [
         text: "Dia tidak boleh tahu nama Mornhaven. Dan dia sudah tahu."
       },
       {
+        after: "bab-36",
+        text: "Kecuali ada penjamin baru."
+      },
+      {
         after: "bab-39",
         text: "Tujuh baris tujuh garis adalah empat puluh sembilan. Baris kedelapan baru lima. Yang menghitung bukan ibu saya. Ibu saya hanya yang pertama, dan yang paling murah."
       }
@@ -109,8 +134,9 @@ const EVIDENCE = [
     image: "assets/images/kolese.webp",
     about: "Kolese tempat Vesper bekerja sebagai asisten Fakultas Bayang dan Elysia belajar sebagai murid. Karena bentuknya, orang Mereth menyebutnya Kepalan.",
     back: [
-      "Kolese Ordhallen berdiri di atas bukit kapur di sisi barat Mereth, dan dari jauh bentuknya seperti tangan yang setengah mengepal, empat menara pendek mengelilingi satu halaman dalam yang tidak pernah kena matahari penuh.",
-      "Orang Mereth menyebutnya Kepalan."
+      "Empat menara pendek, satu halaman dalam yang tidak pernah kena matahari penuh.",
+      "Seratus enam puluh tahun lebih tua daripada Wangsa Drakhal. Setiap pengajar menyebutkannya pada kuliah pertama, seperti menyebut utang yang belum dibayar.",
+      "Orang Mereth menyebutnya Kepalan. Aku masuk lewat gerbang pelayan."
     ]
   },
   {
@@ -121,10 +147,15 @@ const EVIDENCE = [
     about: "Daftar eksekusi yang dibawa Elysia ke kelas. Ia menyuruh Vesper membacakannya keras-keras. Nama keenam puluh satu di dalamnya adalah nama ayah Vesper sendiri.",
     body: [
       "Daftar Pelaksanaan Hukuman, Lapangan Abu, Corvhein, Tahun Mahkota 1186",
-      "Alaric Mornhaven, peramu, Tanah Rendah Sarrowen"
+      "Tiga tanda, tujuh pelaksana, satu lingkar garam. Tangan, tengkuk, dada, dengan jeda di antaranya untuk pembacaan nama.",
+      "Nama dibacakan keras-keras, satu per satu, lengkap dengan pekerjaannya.",
+      "61. Alaric Mornhaven, peramu, Tanah Rendah Sarrowen"
     ],
     text: [
-      "Dan tangan itu, pada nama keenam puluh satu, mengencang di tepi halaman sampai kulit sarung tangannya berbunyi."
+      "*Dari buku catatan seorang murid, barisan ketiga*",
+      "Hari kedua puluh sembilan Musim Basah. Pelajaran tata cara, bahan dari Yang Mulia Pewaris. Dibacakan oleh asisten Dame Vael.",
+      "Enam puluh empat nama. Suaranya rata, jedanya benar, tidak ada yang diulang.",
+      "Tidak ada kejadian yang perlu dicatat."
     ]
   },
   {
@@ -135,7 +166,10 @@ const EVIDENCE = [
     image: "assets/images/simpul.webp",
     about: "Tali bersimpul di rumah perahu Nenek Ilva. Sekte dilarang menulis daftar, jadi setiap nama disimpan sebagai satu simpul.",
     text: [
-      "Mereka duduk berhadapan di lantai kayu. Di dinding, tergantung puluhan untai tali bersimpul—ratusan simpul kecil, tiap satu berarti satu nama—dan di sudut, sebuah peti kayu yang tidak dikunci dan tidak dibuka siapa pun."
+      "Satu simpul, satu nama. Nenek Ilva membacanya dengan dua jari, seperti memegang nadi.",
+      "Tahun ini sebelas simpul baru. Tujuh dari Harrowmere, tiga dari Kelmoor, satu dari Thornfell.",
+      "Simpul dari Thornfell ia temukan pada hitungan ketiga, tanpa menoleh.",
+      "Ia menyimpan namanya. Alasannya ia serahkan kepadaku."
     ]
   },
   {
@@ -165,7 +199,9 @@ const EVIDENCE = [
     image: "assets/images/botol.webp",
     about: "Racun yang dibuat Vesper selama sembilan hari. Akibatnya menyerupai demam garam, penyakit yang tidak pernah diselidiki siapa pun di kota pelabuhan.",
     text: [
-      "Ia bening, tidak berbau, dan tidak berasa di dalam anggur manis. Ia bekerja dalam waktu antara dua sampai lima jam, meniru gejala demam garam, yang di kota pelabuhan seperti Mereth membunuh belasan orang setiap Musim Abu dan tidak pernah diselidiki siapa pun."
+      "Bukan obat. Jangan dibuka.",
+      "Sembilan hari, dan satu bahan yang kucatat sebagai tumpah.",
+      "Aku duduk memegang botol ini dan menunggu merasa gembira. Yang datang rasanya seperti selesai mengerjakan tugas sekolah."
     ]
   },
   {
@@ -174,9 +210,12 @@ const EVIDENCE = [
     category: "Objects",
     title: "A Healer's Cloth",
     image: "assets/images/kain.webp",
-    about: "Kain lap tangan Alaric Mornhaven, satu-satunya benda dari rumah lama yang masih dimiliki Vanesha. Ia tidak pernah mencucinya, dan memakainya untuk membungkus daun obat.",
+    about: "Kain lap tangan Alaric Mornhaven, satu-satunya benda dari rumah lama yang masih dimiliki Vanesha. Ia memakainya untuk membungkus daun obat, dan tidak pernah mencucinya sampai malam sesudah ujian itu.",
     text: [
-      "Kain itu selebar dua telapak tangan, warnanya kelabu kotor karena getah yang sudah lama meresap, dan di satu sudutnya ada jahitan tambalan yang dikerjakan dengan benang yang warnanya tidak cocok. Itu kain lap tangan ayahnya. Alaric Mornhaven memakainya untuk mengelap tangan setiap kali ia selesai bekerja, setiap hari, selama dua belas tahun yang sempat dilihat anaknya, dan kain itu satu-satunya benda dari rumah yang berpindah-pindah itu yang sempat ikut masuk ke dalam keranjang seorang anak berumur dua belas tahun yang berjalan ke selatan. Ia tidak pernah mencucinya. Ia memakainya untuk membungkus daun, karena itu yang akan dilakukan ayahnya, dan karena selama kain itu dipakai membungkus daun maka kain itu masih bekerja."
+      "Kain lap tangan Ayah. Di satu sudutnya ada tambalan, dan warna benangnya tidak cocok.",
+      "Sejak itu kupakai membungkus daun, karena itu yang akan dilakukan Ayah.",
+      "Satu hari kupakai menutup wajah. Sembilan jam, tujuh soal dari sembilan.",
+      "Kucuci malam itu juga, karena Ayah tidak pernah membiarkan alat kerjanya kotor. Paginya kain ini kering dan bersih, dan bau getah gelagahnya sudah tidak ada."
     ]
   },
   {
@@ -190,7 +229,10 @@ const EVIDENCE = [
       "Penjaga Lingkar: —"
     ],
     text: [
-      "Satu garis mendatar, ditulis dengan tinta dan tangan yang sama persis seperti seluruh baris lainnya, dengan jarak huruf yang rapi di kedua sisinya, seperti juru tulis itu menulis nama yang memang berbentuk garis."
+      "*Disalin di antara rak, dengan lentera sendiri*",
+      "Sudah kubandingkan dengan tiga puluh dua entri lain di halaman yang sama. Tintanya sama. Tangannya sama. Jarak hurufnya sama.",
+      "Dorrin membacakannya keras-keras sampai ke baris ini, lalu berhenti. “Tidak ada apa-apa,” katanya. “Juru tulisnya lupa mengisi.”",
+      "Baris di bawahnya diisi."
     ]
   },
   {
@@ -201,7 +243,9 @@ const EVIDENCE = [
     image: "assets/images/bungkus.webp",
     about: "Tiga bungkus obat yang diberikan Vesper kepada Elysia sebelum ia berkuda pulang ke Corvhein, untuk mual, untuk tangan yang gemetar, dan untuk tidur.",
     text: [
-      "“Yang ini untuk mual,” katanya, meletakkannya di atas peti. “Satu jumput di air hangat, pagi dan malam. Yang ini kalau tangan Anda mulai gemetar—dan tangan Anda akan gemetar, karena Anda akan berkuda delapan belas jam sehari dan tidak tidur. Yang ini jangan dipakai kecuali Anda benar-benar tidak bisa tidur dua malam berturut-turut, karena ini membuat orang tidur terlalu dalam, dan Anda tidak boleh tidur terlalu dalam di istana itu.”"
+      "*Bungkus pertama.* Untuk mual. Satu jumput di air hangat, pagi dan malam.",
+      "*Bungkus kedua.* Untuk tangan yang gemetar. Tangan Anda akan gemetar, karena Anda akan berkuda delapan belas jam sehari dan tidak tidur.",
+      "*Bungkus ketiga.* Untuk tidur. Jangan dipakai kecuali Anda tidak bisa tidur dua malam berturut-turut. Anda tidak boleh tidur terlalu dalam di istana itu."
     ]
   },
   {
@@ -212,10 +256,10 @@ const EVIDENCE = [
     emblem: true,
     about: "Maklumat resmi wafatnya Raja Tyrion, dipaku di dekat kantor syahbandar Mereth. Vesper membacanya dalam perjalanan pulang ke Kepalan.",
     body: [
-      "Ia turun dari tanggul dan berjalan pulang ke Kepalan lewat jalan yang lebih panjang, melewati gerbang pelabuhan, dan di papan pengumuman dekat kantor syahbandar ia melihatnya, maklumat yang sudah dipaku semalam, dengan lambang anjing pemburu yang menoleh ke belakang dicap di bagian bawah.",
       "Dimaklumkan kepada seluruh Valdenmar dan kepada kota-kota sahabat:",
       "Yang Mulia Tyrion dari Wangsa Drakhal, Raja Valdenmar, Penjaga Delapan Kadipaten, Pemegang Jantung Besi, Yang Bertangan Besi, telah berpulang pada hari kesembilan belas Musim Mati, Tahun Mahkota 1201.",
-      "Penobatan pewaris akan dilaksanakan pada hari pertama Musim Panen tahun depan di Corvhein."
+      "Penobatan pewaris akan dilaksanakan pada hari pertama Musim Panen tahun depan di Corvhein.",
+      "Ditandatangani atas nama mahkota: Iovan Crest, Marsekal Valdenmar."
     ]
   },
   {
@@ -237,11 +281,12 @@ const EVIDENCE = [
     seal: "R",
     about: "Surat Dame Rhoswen Vael yang mengirim Vesper ke istana Ratu. Syaratnya hanya satu, yaitu topeng Vesper tidak boleh dibuka untuk siapa pun.",
     body: [
-      "Surat Dame Rhoswen kepada Ratu berbunyi delapan baris, dan Vesper membacanya tiga kali di kapal:",
-      "Yang Mulia. Saya punya orangnya. Dia bukan dari Valdenmar, tidak berutang kepada kadipaten mana pun, dan tidak akan menjual isi laporannya kepada siapa pun karena tidak ada seorang pun di dunia ini yang mau membeli sesuatu darinya.",
+      "Saya punya orangnya. Dia bukan dari Valdenmar, tidak berutang kepada kadipaten mana pun, dan tidak akan menjual isi laporannya kepada siapa pun karena tidak ada seorang pun di dunia ini yang mau membeli sesuatu darinya.",
       "Dia menguasai Akar dan Bayang. Dia bekerja dengan tangannya sendiri dan tidak memakai perantara hidup. Dia akan menolak dibayar lebih dari upah peramu biasa, dan saya sarankan Yang Mulia tidak memaksa.",
-      "Satu syarat. Dia tidak membuka topengnya, tidak untuk Yang Mulia, tidak untuk dewan, tidak untuk pendeta Tungku, dan tidak untuk siapa pun. Kalau syarat itu tidak bisa dipenuhi, kembalikan dia dengan kapal yang sama dan jangan tanyakan apa-apa."
-    ]
+      "Satu syarat. Dia tidak membuka topengnya, tidak untuk Yang Mulia, tidak untuk dewan, tidak untuk pendeta Tungku, dan tidak untuk siapa pun. Kalau syarat itu tidak bisa dipenuhi, kembalikan dia dengan kapal yang sama dan jangan tanyakan apa-apa.",
+      "Saya mengirim asisten terbaik yang pernah saya miliki dalam tiga puluh tiga tahun. Jaga dia, atau kembalikan dia utuh."
+    ],
+    salutation: "Yang Mulia."
   },
   {
     id: "attendance",
@@ -250,11 +295,16 @@ const EVIDENCE = [
     title: "The Attendance Roll",
     about: "Salinan daftar hadir eksekusi Tiga Tanda sejak Tahun Mahkota 1162. Di baris inilah Vesper menemukan siapa saja yang berdiri di barisan depan ketika ayahnya dieksekusi.",
     body: [
-      "Pada jam keempat ia menemukan baris itu.",
       "TM 1186, Musim Mati, hari kesembilan. Lapangan Abu, Corvhein.",
       "Dieksekusi: Alaric Mornhaven, peramu, Tanah Rendah Sarrowen, Kadipaten Kelmoor. Tuduhan: persekongkolan dengan pelaku serangan terhadap mahkota.",
       "Algojo: Hesk Varran, pembantu algojo mahkota.",
-      "Pembacaan: Pendeta Tungku Orlen Hale."
+      "Pembacaan: Pendeta Tungku Orlen Hale.",
+      "Hadir di barisan depan: Yang Mulia Raja Tyrion Drakhal; Putri Elysia Drakhal; Marsekal Iovan Crest; Kanselir Ambrose Hett; Adipati Serrin dari Kelmoor; juru tulis Davic Orne."
+    ],
+    text: [
+      "Kubaca empat belas kali.",
+      "Hesk Varran. Enam belas tahun aku bisa menggambar wajahnya, dan baru malam ini aku tahu namanya.",
+      "Daftar ini hanya mencatat barisan depan. Barisan keempat tidak ada."
     ]
   },
   {
@@ -265,7 +315,10 @@ const EVIDENCE = [
     image: "assets/images/topengbaja.webp",
     about: "Topeng yang dibuat Vanesha di loteng Garrick Oanes selama empat puluh malam, dari pelat peti mati ayahnya dan baja bekas sisir tenun.",
     text: [
-      "Dan ia membuka ikatan tali kulit di belakang kepalanya, satu demi satu, dengan tangan yang sangat tenang, dan mengangkat topeng baja itu dari wajahnya di depan orang ketiga dalam enam belas tahun."
+      "Timah dari peti Ayah, dilapisi baja bekas sisir tenun, disambung dengan paku keling. Empat puluh malam, dan setiap malam hanya satu lilin.",
+      "Sambungan pertama retak pada malam kesembilan. Yang kedua mengiris kulit di bawah telingaku. Yang ketiga kubuang, karena lubang matanya terlalu lebar.",
+      "Yang ini bertahan.",
+      "Sudah kubuka di depan dua orang. Malam ini di depan orang ketiga, dan ia tidak memintanya."
     ]
   },
   {
@@ -287,7 +340,11 @@ const EVIDENCE = [
     image: "assets/images/koin.webp",
     about: "Keping tembaga yang ditemukan di anak tangga dapur istana setelah Seril Ovenna hilang. Tujuh belas tahun sebelumnya, Seril menerima satu keping yang sama supaya tidak bilang apa-apa.",
     text: [
-      "Vanesha mengamati benda itu di atas telapak tangannya yang bersarung untuk waktu yang lama, di ruangan yang penuh orang, dan tidak mengatakan kepada siapa pun di ruangan itu bahwa tujuh belas tahun lalu seorang anak perempuan berumur dua belas tahun menerima benda yang sama di sebuah lapangan berwarna abu-abu, dari seorang tuan berpakaian bagus, supaya tidak mengatakan apa-apa."
+      "*Hasil penggeledahan istana, dua hari*",
+      "Satu setel pakaian pelayan, ukuran lelaki dewasa, di saluran cucian sayap barat. Benang di dalam kerahnya putih. Benang istana biru.",
+      "Palang pintu kecil di kaki tangga barat. Tidak dirusak. Diangkat, lalu disandarkan ke dinding.",
+      "Satu keping tembaga, di anak tangga dapur. Pemilik tidak diketahui.",
+      "Seril Ovenna tidak ditemukan."
     ]
   },
   {
@@ -298,7 +355,10 @@ const EVIDENCE = [
     image: "assets/images/tali.webp",
     about: "Tali dari peti mati Alaric Mornhaven. Seseorang mengambilnya dari tumpukan kayu peti di Lapangan Abu, lalu memakainya di dalam sebuah lingkar.",
     text: [
-      "Sepotong tali rami tiga pilin, dengan simpul tukang peti."
+      "Tali rami tiga pilin. Simpulnya simpul tukang peti.",
+      "Asalnya dari peti Ayah. Diambil dari tumpukan kayu peti di Lapangan Abu pada subuh hari kesembilan Musim Mati.",
+      "Pada subuh yang ketujuh sesudahnya aku mengambil pelat dari tumpukan yang sama, dan tidak tahu bahwa ada yang sudah lebih dulu datang.",
+      "Tujuh hari sesudah diambil, tali ini dipakai di dalam lingkar. Rambut orang yang mengambilnya kelabu, dipotong pendek. Namanya belum kutulis."
     ]
   },
   {
@@ -309,7 +369,10 @@ const EVIDENCE = [
     image: "assets/images/lingkar.webp",
     about: "Goresan di lantai batu gudang bawah istana, tersembunyi di dalam lingkar garam. Hitungannya dibuat dengan paku oleh orang yang tidak terburu-buru.",
     back: [
-      "Goresan itu adalah hitungan. Tujuh baris, masing-masing tujuh garis, dan satu baris terakhir yang baru punya lima garis dengan ruang kosong di sebelahnya untuk dua garis lagi."
+      "Disalin dari lantai gudang bawah sayap timur, di dalam garis garam.",
+      "Tujuh baris, masing-masing tujuh garis. Baris kedelapan baru lima, dengan ruang kosong untuk dua garis lagi.",
+      "Goresannya dangkal, rapi, dan tua. Orang yang membuatnya tidak terburu-buru.",
+      "Di bawahnya ada satu nama. Bukan nama Ibu. Bukan Iovan Crest."
     ]
   },
   {
@@ -320,7 +383,10 @@ const EVIDENCE = [
     image: "assets/images/lilin.webp",
     about: "Lilin dalam lingkar besar yang tidak pernah dinyalakan. Orang yang memegangnya adalah orang yang akan mengingat, seperti Vanesha pada malam perjanjian ibunya.",
     text: [
-      "“Yang ketiga belas tidak pernah dinyalakan, Nyonya,” kata lelaki tua itu. “Yang ketiga belas dipegang. Yang membayar menyalakan dua belas; yang ketiga belas diberikan kepada orang yang akan mengingat, supaya tangannya ada di dalam perjanjian meskipun namanya tidak. Itu sebabnya ia tidak perlu tanda tangan. Tangannya sudah di sana.”"
+      "Tiga untuk membuka. Empat untuk menahan pintu. Empat untuk menyebut.",
+      "Itu sebelas. Waktu aku bertanya untuk apa dua yang tersisa, Ibu tidak menjawab.",
+      "Yang ketiga belas tidak dinyalakan. Yang ketiga belas dipegang oleh orang yang akan mengingat, supaya tangannya ada di dalam perjanjian meskipun namanya tidak.",
+      "Malam itu lilin ini tergeletak di atas segenggam lumut kering, persis di tempat aku akan bersembunyi. Ibu yang meletakkannya di sana."
     ]
   },
   {
@@ -330,10 +396,14 @@ const EVIDENCE = [
     title: "Page 29, Line 11",
     about: "Risalah resmi pengangkatan Penasihat Ritual Mahkota. Kalimat ini adalah jawaban Ratu ketika ditanya apa hubungan Penasihat itu dengan mahkota.",
     body: [
-      "Dia kakak saya."
+      "Risalah resmi Valdenmar, hari pertama Musim Panen, Tahun Mahkota 1204",
+      "Adipati Brant dari Harrowmere bertanya, untuk risalah, apa hubungan Penasihat dengan mahkota.",
+      "Jawaban Yang Mulia:",
+      "**Dia kakak saya.**"
     ],
     text: [
-      "Di dalam risalah resmi Valdenmar tertanggal hari pertama Musim Panen Tahun Mahkota seribu dua ratus empat, pada halaman kedua puluh sembilan, baris kesebelas, ada satu kalimat yang selama dua ratus tahun berikutnya dikutip oleh para juru tulis sebagai contoh penyimpangan bahasa yang paling aneh dalam seluruh arsip mahkota, karena kalimat itu memakai kata kekerabatan untuk seseorang yang namanya di dalam dokumen yang sama tidak bisa dibaca sampai habis oleh pembaca mana pun:"
+      "*Di tepi halaman, tulisan juru tulis Harrowmere*",
+      "Dicatat persis seperti yang diucapkan."
     ]
   },
   {
@@ -344,7 +414,10 @@ const EVIDENCE = [
     image: "assets/images/gayung.webp",
     about: "Gayung terakhir dalam ritus penyucian pada hari perkawinan Ratu. Gayung itu kosong, tetapi tetap dituangkan.",
     text: [
-      "Bagian Reyven dari Ostmark selesai dalam waktu kurang dari satu jam. Ia berdiri di dalam cincin garam selebar satu jari, bertelanjang kaki, memakai kain putih tanpa jahitan, dan tujuh pendeta Tungku menyiramnya tujuh kali dari tujuh gayung tanah, yang terakhir kosong dan tetap dituangkan, karena menurut kitab tata cara gayung ketujuh melambangkan bagian dari diri seseorang yang tidak bisa dibersihkan oleh siapa pun. Sesudah itu ia menyebutkan tiga larangannya sendiri keras-keras sebagai janji, dan sesudah itu ia tidak dikerjakan lagi oleh upacara tersebut."
+      "*Dari kitab tata cara, ritus penyucian*",
+      "Yang disucikan berdiri di dalam cincin garam selebar satu jari, bertelanjang kaki, memakai kain putih tanpa jahitan.",
+      "Tujuh pendeta Tungku menyiramnya tujuh kali, dari tujuh gayung tanah.",
+      "Gayung ketujuh kosong, dan tetap dituangkan. Ia melambangkan bagian dari diri seseorang yang tidak bisa dibersihkan oleh siapa pun."
     ]
   },
   {
@@ -355,8 +428,11 @@ const EVIDENCE = [
     image: "assets/images/garam.webp",
     about: "Hadiah dua belas pekerja garam Harrowmere untuk kelahiran putri Ratu. Isinya garam dari lubang nomor tiga, ditakar tiga kali, jenis yang dipakai untuk menggambar lingkar.",
     text: [
-      "Kotak garam dari Harrowmere itu tidak pernah dipakai untuk menggambar apa pun.",
-      "Ia disimpan di laci kedua meja kerja sayap timur, di sebelah buku kecil bersampul ketiga, dan setiap tahun pada hari kesembilan Musim Mati, sebelum tiga ratus dua puluh enam nama dibacakan ulang, Penasihat Ritual Mahkota membukanya satu kali, mencium baunya, dan menutupnya lagi."
+      "*Untuk anak Yang Mulia*",
+      "Garam dari lubang nomor tiga, sudah ditakar tiga kali. Kami merundingkan hadiah ini selama dua musim dan berjalan sembilan hari untuk mengantarkannya.",
+      "Dari dua belas pekerja garam Harrowmere.",
+      "*Di balik tutupnya, dengan tulisan yang jauh lebih kecil*",
+      "Laci kedua. Bukan untuk menggambar. Bukan gula."
     ]
   }
 ];
