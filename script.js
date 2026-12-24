@@ -106,7 +106,8 @@ function parseBlocks(chapter) {
     if (raw.startsWith('~')) return { type: 'paper', text: raw.slice(1).trim() };
     if (raw.startsWith('>')) {
       const lines = raw.split('\n').map(line => line.replace(/^>\s?/, ''));
-      return { type: 'quote', text: lines.join('\n') };
+      const kind = lines[0].startsWith('>') ? lines.shift().slice(1) : '';
+      return { type: 'quote', kind, text: lines.join('\n').trim() };
     }
     return { type: 'text', text: raw };
   });
@@ -604,6 +605,11 @@ function openZoom(source, title = '') {
   if (image.complete) view.apply(); else image.onload = () => view.apply();
 }
 
+function pinned(text, attrs) {
+  return h('div', attrs, h('div', { class: 'pin-wrap' }, h('div', { class: 'pinned' }, story('p', { class: 'scrawl', html: inline(text) })),
+    h('span', { class: 'tape left' }), h('span', { class: 'tape right' })));
+}
+
 function picture(source, title = '', cls = '') {
   return h('button', { type: 'button', class: `picture ${cls}`, 'aria-label': `Enlarge ${title || 'image'}`, onclick: event => { event.stopPropagation(); openZoom(source, title); } },
     h('img', { src: source, alt: '', loading: 'lazy' }), h('span', { class: 'picture-zoom' }, icon('zoom')));
@@ -980,10 +986,12 @@ function archiveScreen(target) {
 function charactersScreen(target) {
   setScene({ image: CONFIG.images.title, atmosphere: 'ember', music: CONFIG.audio.titleMusic, ambient: 'vault' });
   const cast = CHARACTERS.filter(reached);
+  const faces = entry => (entry.images || []).filter(reached);
+  const face = entry => { const open = faces(entry); return open.length ? open[open.length - 1].src : entry.image; };
   let index = Math.max(0, cast.findIndex(entry => entry.id === (target || memory.character)));
   const stage = h('div', { class: 'cast-stage' });
   const strip = h('div', { class: 'cast-strip', role: 'tablist', 'aria-label': 'Characters' }, cast.map((entry, at) =>
-    h('button', { type: 'button', role: 'tab', class: 'cast-pick', title: entry.name, 'aria-label': entry.name, onclick: () => { Sound.play('tick', 0.5); show(at); } }, h('img', { src: entry.image, alt: '' }))));
+    h('button', { type: 'button', role: 'tab', class: 'cast-pick', title: entry.name, 'aria-label': entry.name, onclick: () => { Sound.play('tick', 0.5); show(at); } }, h('img', { src: face(entry), alt: '' }))));
   const chips = (title, list) => !list.length ? [] : [h('h3', {}, title), story('ul', { class: 'cast-chips' }, list.map(item => h('li', {}, item.text)))];
 
   function show(next) {
@@ -991,17 +999,18 @@ function charactersScreen(target) {
     const entry = cast[index];
     const chapter = chapterById(entry.chapter);
     memory.character = entry.id;
-    const open = (entry.images || []).filter(reached);
+    const open = faces(entry);
     const shots = open.length ? open : [{ src: entry.image, label: entry.name }];
+    const last = shots.length - 1;
     const known = (entry.titles || []).filter(reached);
     const rank = known.length ? known[known.length - 1].text : entry.title;
-    const art = h('img', { src: shots[0].src, alt: entry.name });
+    const art = h('img', { src: shots[last].src, alt: entry.name });
     const pose = shots.length < 2 ? null : h('div', { class: 'cast-pose' }, shots.map((shot, at) => {
       const tab = button(shot.label, () => {
         art.src = shot.src;
         $$('.cast-pose button', stage).forEach(other => other.setAttribute('aria-pressed', other === tab));
       }, { cls: 'pose-btn' });
-      tab.setAttribute('aria-pressed', at === 0);
+      tab.setAttribute('aria-pressed', at === last);
       return tab;
     }));
     stage.replaceChildren(
@@ -1268,19 +1277,33 @@ class Reader {
       if (index === this.blocks.findIndex(entry => entry.type === 'text')) attrs.class += ' first';
       return story('p', { ...attrs, html: inline(block.text) });
     }
+    if (block.type === 'paper' || (block.type === 'quote' && block.kind === 'note')) {
+      if (block.type === 'quote') attrs.class += ' sheet-note';
+      return pinned(block.text, attrs);
+    }
+    if (block.type === 'quote' && block.kind) {
+      attrs.class += ` sheet-${block.kind}`;
+      return h('div', attrs, h('div', { class: `doc doc-${block.kind}` }, story('div', { class: 'doc-body' }, paragraphs(block.text))));
+    }
     if (block.type === 'quote') return story('blockquote', attrs, paragraphs(block.text));
-    if (block.type === 'paper') return h('div', attrs, h('div', { class: 'pin-wrap' }, h('div', { class: 'pinned' }, story('p', { class: 'scrawl', html: inline(block.text) })), h('span', { class: 'tape left' }), h('span', { class: 'tape right' })));
-    if (block.type === 'image') return h('figure', attrs, picture(imagePath(block.id)));
-    if (block.type === 'location') return this.place(block, index, attrs);
+    if (block.type === 'image' || block.type === 'location') {
+      const source = this.shot(block);
+      if (!source || this.shown(index, source)) return h('div', { ...attrs, 'aria-hidden': 'true' });
+      const place = block.type === 'location' ? byId(LOCATIONS, block.id) : null;
+      return h('figure', attrs, picture(source, place ? place.name : ''));
+    }
     return h('div', { ...attrs, 'aria-hidden': 'true' });
   }
 
-  place(block, index, attrs) {
+  shot(block) {
+    if (block.type === 'image') return imagePath(block.id);
     const place = byId(LOCATIONS, block.id);
-    const before = this.blocks[index - 1];
-    const plain = place.image === this.chapter.image || (before && before.type === 'image');
-    return h('figure', attrs, !plain && picture(place.image, place.name),
-      h('a', { class: 'place-link', href: `#/map/${place.id}` }, icon('place'), h('span', {}, place.name), h('small', {}, 'View on map')));
+    return place && place.image;
+  }
+
+  shown(index, source) {
+    if (source === this.chapter.image) return true;
+    return this.blocks.slice(0, index).some(earlier => this.shot(earlier) === source);
   }
 
   ending() {

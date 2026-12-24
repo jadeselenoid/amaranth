@@ -4584,6 +4584,7 @@ Vesper mengambilnya.
 
 Kertasnya tebal dan mahal. Tulisannya rapi, bukan tulisan tangan raja melainkan tulisan juru tulis istana, kecuali tiga baris terakhir yang ditulis dengan tinta berbeda dan tangan yang jauh lebih berat.
 
+>>letter
 > *Kepada Elysia dari Wangsa Drakhal, di Mereth.*
 >
 > *Laporan triwulanmu diterima. Isinya tidak memuaskan.*
@@ -4598,6 +4599,7 @@ Kertasnya tebal dan mahal. Tulisannya rapi, bukan tulisan tangan raja melainkan 
 
 Lalu tiga baris dengan tinta berbeda:
 
+>>letter
 > *Aku tidak akan hidup selama yang dikira orang. Ketika aku meninggal, yang kauwarisi bukan takhta melainkan utang. Belajar membayar lebih cepat daripada aku dulu.*
 
 [[evidence:letter-tyrion]]
@@ -5802,12 +5804,12 @@ Lingkar Ketujuh ada di sana.
 
 Ia selalu ada di sana, dan itu yang membuat Vesper kembali berulang-ulang seperti orang yang menekan memar untuk memastikan masih sakit.
 
+>>record
 > *Lingkar Ketujuh, Tanah Rendah Sarrowen, Kadipaten Kelmoor. Berdiri sejak TM 1119. Tiga belas penjaga. Dibubarkan TM 1186 atas titah mahkota.*
-
-[[evidence:register]]
-
 >
 > *Penjaga Lingkar: —*
+
+[[evidence:register]]
 
 Satu garis.
 
@@ -6363,16 +6365,16 @@ Subuh datang dengan kabut.
 
 Ia turun dari tanggul dan berjalan pulang ke Kepalan lewat jalan yang lebih panjang, melewati gerbang pelabuhan, dan di papan pengumuman dekat kantor syahbandar ia melihatnya, maklumat yang sudah dipaku semalam, dengan lambang anjing pemburu yang menoleh ke belakang dicap di bagian bawah.
 
+>>notice
 > *Dimaklumkan kepada seluruh Valdenmar dan kepada kota-kota sahabat:*
 >
 > *Yang Mulia Tyrion dari Wangsa Drakhal, Raja Valdenmar, Penjaga Delapan Kadipaten, Pemegang Jantung Besi, Yang Bertangan Besi, telah berpulang pada hari kesembilan belas Musim Mati, Tahun Mahkota 1201.*
 >
 > *Penobatan pewaris akan dilaksanakan pada hari pertama Musim Panen tahun depan di Corvhein.*
-
-[[evidence:proclamation]]
-
 >
 > *Ditandatangani atas nama mahkota: Iovan Crest, Marsekal Valdenmar.*
+
+[[evidence:proclamation]]
 
 Vesper membaca baris terakhir itu tiga kali.
 
@@ -6408,6 +6410,7 @@ Tidak ada nama pengirim di luar. Di dalam, satu kalimat, ditulis tangan, tanpa s
 
 [[evidence:letter-elysia]]
 
+>>letter
 > *Tiga bungkus yang kedua sudah habis. Kirim lagi.*
 
 Itu saja.
@@ -7158,16 +7161,16 @@ Perempuan itu mengerjap.
 
 Surat Dame Rhoswen kepada Ratu berbunyi delapan baris, dan Vesper membacanya tiga kali di kapal:
 
+>>letter
 > *Yang Mulia. Saya punya orangnya. Dia bukan dari Valdenmar, tidak berutang kepada kadipaten mana pun, dan tidak akan menjual isi laporannya kepada siapa pun karena tidak ada seorang pun di dunia ini yang mau membeli sesuatu darinya.*
 >
 > *Dia menguasai Akar dan Bayang. Dia bekerja dengan tangannya sendiri dan tidak memakai perantara hidup. Dia akan menolak dibayar lebih dari upah peramu biasa, dan saya sarankan Yang Mulia tidak memaksa.*
 >
 > *Satu syarat. Dia tidak membuka topengnya, tidak untuk Yang Mulia, tidak untuk dewan, tidak untuk pendeta Tungku, dan tidak untuk siapa pun. Kalau syarat itu tidak bisa dipenuhi, kembalikan dia dengan kapal yang sama dan jangan tanyakan apa-apa.*
-
-[[evidence:letter-rhoswen]]
-
 >
 > *Saya mengirim asisten terbaik yang pernah saya miliki dalam tiga puluh tiga tahun. Jaga dia, atau kembalikan dia utuh.*
+
+[[evidence:letter-rhoswen]]
 
 Surat itu tidak menyebut satu pun nama.
 
@@ -7379,6 +7382,7 @@ Ia mulai pada jam kedua siang.
 
 Pada jam keempat ia menemukan baris itu.
 
+>>record
 > *TM 1186, Musim Mati, hari kesembilan. Lapangan Abu, Corvhein.*
 >
 > *Dieksekusi: Alaric Mornhaven, peramu, Tanah Rendah Sarrowen, Kadipaten Kelmoor. Tuduhan: persekongkolan dengan pelaku serangan terhadap mahkota.*
@@ -7386,11 +7390,10 @@ Pada jam keempat ia menemukan baris itu.
 > *Algojo: Hesk Varran, pembantu algojo mahkota.*
 >
 > *Pembacaan: Pendeta Tungku Orlen Hale.*
-
-[[evidence:attendance]]
-
 >
 > *Hadir di barisan depan: Yang Mulia Raja Tyrion Drakhal; Putri Elysia Drakhal; Marsekal Iovan Crest; Kanselir Ambrose Hett; Adipati Serrin dari Kelmoor; juru tulis Davic Orne.*
+
+[[evidence:attendance]]
 
 Ia sudah tahu lima dari enam nama itu.
 
@@ -8204,6 +8207,7 @@ Satu baris, ditulis tangan orang lain karena perempuan itu buta:
 
 [[evidence:summons]]
 
+>>note
 > *Pulang. Lingkar memanggil penjaganya.*
 
 Ia berangkat keesokan paginya dan tidak mengatakan ke mana.

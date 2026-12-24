@@ -3,17 +3,17 @@ const CHARACTERS = [
     id: "vanesha",
     title: "Anak Peramu Sarrowen",
     name: "Vanesha Mornhaven",
-    image: "assets/images/characters/vesper.webp",
+    image: "assets/images/characters/vanesha.webp",
     images: [
-      {
-        src: "assets/images/characters/vesper.webp",
-        label: "Vesper",
-        chapter: "bab-7"
-      },
       {
         src: "assets/images/characters/vanesha.webp",
         label: "Unmasked",
-        chapter: "bab-30"
+        chapter: "prolog"
+      },
+      {
+        src: "assets/images/characters/vesper.webp",
+        label: "Masked",
+        chapter: "bab-7"
       }
     ],
     text: "Anak peramu dari Tanah Rendah Sarrowen yang melihat ayahnya dieksekusi pada umur dua belas tahun. Ia menempa topeng baja dari pelat peti mati ayahnya, mengenakan jubah ungu amaranth, dan memakai nama Vesper supaya bisa mendekati Wangsa Drakhal.",
