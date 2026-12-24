@@ -100,7 +100,7 @@ const CHARACTERS = [
     title: "Penjaga Lingkar Ketujuh",
     name: "Marithe Mornhaven",
     image: "assets/images/characters/marithe.webp",
-    text: "Ibu Vanesha, perempuan berjubah ungu tua yang memimpin Lingkar Ketujuh. Pada malam kedua puluh enam Musim Abu ia membuat perjanjian dengan tiga belas lilin dan membayarnya dengan namanya sendiri, sehingga selama tujuh belas tahun hanya anaknya yang masih bisa menyebut nama itu.",
+    text: "Ibu Vanesha, perempuan berjubah ungu tua yang memimpin Lingkar Ketujuh. Pada malam kedua puluh enam Musim Abu ia membuat perjanjian di tengah dua belas lilin yang menyala dan membayarnya dengan namanya sendiri, sehingga selama tujuh belas tahun tidak seorang pun, termasuk anaknya, bisa menyebut nama itu.",
     role: [
       {
         text: "Penjaga Lingkar",

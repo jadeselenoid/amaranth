@@ -5,9 +5,9 @@ const EVIDENCE = [
     category: "Objects",
     title: "The Silver-Handled Mirror",
     image: "assets/images/cermin.webp",
-    about: "Cermin tangan bergagang perak milik keluarga Mornhaven. Ibu Vanesha meletakkannya di tengah lingkar pada malam perjanjian, dan ke arah cermin inilah ketiga belas api lilin menunduk.",
+    about: "Cermin tangan bergagang perak milik keluarga Mornhaven. Ibu Vanesha meletakkannya di tengah lingkar pada malam perjanjian, dan ke arah cermin inilah kedua belas api lilin menunduk.",
     text: [
-      "cermin tangan bergagang perak yang selama ini tergantung di dinding rumah mereka, satu-satunya barang mahal yang mereka punya, satu-satunya barang yang tidak pernah mereka jual bahkan ketika mereka makan bubur garam selama dua puluh hari."
+      "cermin tangan bergagang perak yang selama ini tergantung di dinding rumah mereka, satu-satunya barang mahal yang mereka punya dan yang tidak pernah mereka jual bahkan ketika mereka makan bubur garam selama dua puluh hari."
     ]
   },
   {
@@ -68,7 +68,7 @@ const EVIDENCE = [
         text: "Dia memakai suara orang-orang yang dibakar ayahnya untuk membuat orang tertawa."
       },
       {
-        after: "bab-16",
+        after: "bab-17",
         text: "Dia membuat aku membaca nama ayahku keras-keras untuk hiburan pagi. Aku akan mengingat tanggalnya. Hari kedua puluh sembilan Musim Basah, Tahun Mahkota 1198."
       },
       {
@@ -93,7 +93,7 @@ const EVIDENCE = [
       },
       {
         after: "bab-36",
-        text: "Dia tidak boleh tahu nama ibu saya. Dan dia sudah tahu."
+        text: "Dia tidak boleh tahu nama Mornhaven. Dan dia sudah tahu."
       },
       {
         after: "bab-39",
@@ -176,7 +176,7 @@ const EVIDENCE = [
     image: "assets/images/kain.webp",
     about: "Kain lap tangan Alaric Mornhaven, satu-satunya benda dari rumah lama yang masih dimiliki Vanesha. Ia tidak pernah mencucinya, dan memakainya untuk membungkus daun obat.",
     text: [
-      "Kain itu selebar dua telapak tangan, warnanya kelabu kotor karena getah yang sudah lama meresap, dan di satu sudutnya ada jahitan tambalan yang dikerjakan dengan benang yang warnanya tidak cocok. Itu kain lap tangan ayahnya. Alaric Mornhaven memakainya untuk mengelap tangan setiap kali ia selesai bekerja, setiap hari, selama dua belas tahun yang sempat dilihat anaknya, dan kain itu satu-satunya benda dari rumah yang berpindah-pindah itu yang sempat ikut masuk ke dalam keranjang seorang anak berumur dua belas tahun yang mendayung ke selatan. Ia tidak pernah mencucinya. Ia memakainya untuk membungkus daun, karena itu yang akan dilakukan ayahnya, dan karena selama kain itu dipakai membungkus daun maka kain itu masih bekerja."
+      "Kain itu selebar dua telapak tangan, warnanya kelabu kotor karena getah yang sudah lama meresap, dan di satu sudutnya ada jahitan tambalan yang dikerjakan dengan benang yang warnanya tidak cocok. Itu kain lap tangan ayahnya. Alaric Mornhaven memakainya untuk mengelap tangan setiap kali ia selesai bekerja, setiap hari, selama dua belas tahun yang sempat dilihat anaknya, dan kain itu satu-satunya benda dari rumah yang berpindah-pindah itu yang sempat ikut masuk ke dalam keranjang seorang anak berumur dua belas tahun yang berjalan ke selatan. Ia tidak pernah mencucinya. Ia memakainya untuk membungkus daun, karena itu yang akan dilakukan ayahnya, dan karena selama kain itu dipakai membungkus daun maka kain itu masih bekerja."
     ]
   },
   {
@@ -224,7 +224,7 @@ const EVIDENCE = [
     category: "Letters",
     title: "A Letter of One Line",
     seal: "E",
-    about: "Surat Elysia untuk Vesper setelah ayahnya wafat. Bagi orang lain isinya hanya pesanan obat. Bagi Vesper enam kata itu mengatakan tiga hal.",
+    about: "Surat Elysia untuk Vesper setelah ayahnya wafat. Bagi orang lain isinya hanya pesanan obat. Bagi Vesper delapan kata itu mengatakan tiga hal.",
     body: [
       "Tiga bungkus yang kedua sudah habis. Kirim lagi."
     ]
@@ -265,7 +265,7 @@ const EVIDENCE = [
     image: "assets/images/topengbaja.webp",
     about: "Topeng yang dibuat Vanesha di loteng Garrick Oanes selama empat puluh malam, dari pelat peti mati ayahnya dan baja bekas sisir tenun.",
     text: [
-      "Dan ia membuka ikatan tali kulit di belakang kepalanya, satu demi satu, dengan tangan yang sangat tenang, dan mengangkat topeng baja itu dari wajahnya untuk ketiga kalinya dalam enam belas tahun."
+      "Dan ia membuka ikatan tali kulit di belakang kepalanya, satu demi satu, dengan tangan yang sangat tenang, dan mengangkat topeng baja itu dari wajahnya di depan orang ketiga dalam enam belas tahun."
     ]
   },
   {
@@ -287,7 +287,7 @@ const EVIDENCE = [
     image: "assets/images/koin.webp",
     about: "Keping tembaga yang ditemukan di anak tangga dapur istana setelah Seril Ovenna hilang. Tujuh belas tahun sebelumnya, Seril menerima satu keping yang sama supaya tidak bilang apa-apa.",
     text: [
-      "Vanesha memandangi benda itu di atas telapak tangannya yang bersarung untuk waktu yang lama, di ruangan yang penuh orang, dan tidak mengatakan kepada siapa pun di ruangan itu bahwa tujuh belas tahun lalu seorang anak perempuan berumur dua belas tahun menerima benda yang sama di sebuah lapangan berwarna abu-abu, dari seorang tuan berpakaian bagus, supaya tidak mengatakan apa-apa."
+      "Vanesha mengamati benda itu di atas telapak tangannya yang bersarung untuk waktu yang lama, di ruangan yang penuh orang, dan tidak mengatakan kepada siapa pun di ruangan itu bahwa tujuh belas tahun lalu seorang anak perempuan berumur dua belas tahun menerima benda yang sama di sebuah lapangan berwarna abu-abu, dari seorang tuan berpakaian bagus, supaya tidak mengatakan apa-apa."
     ]
   },
   {
@@ -355,7 +355,7 @@ const EVIDENCE = [
     image: "assets/images/garam.webp",
     about: "Hadiah dua belas pekerja garam Harrowmere untuk kelahiran putri Ratu. Isinya garam dari lubang nomor tiga, ditakar tiga kali, jenis yang dipakai untuk menggambar lingkar.",
     text: [
-      "Kotak garam itu tidak pernah dipakai untuk menggambar apa pun.",
+      "Kotak garam dari Harrowmere itu tidak pernah dipakai untuk menggambar apa pun.",
       "Ia disimpan di laci kedua meja kerja sayap timur, di sebelah buku kecil bersampul ketiga, dan setiap tahun pada hari kesembilan Musim Mati, sebelum tiga ratus dua puluh enam nama dibacakan ulang, Penasihat Ritual Mahkota membukanya satu kali, mencium baunya, dan menutupnya lagi."
     ]
   }
