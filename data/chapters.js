@@ -4910,7 +4910,7 @@ Satu jam kemudian, lingkar penyembuhan berlapis itu berdiri utuh di lantai gudan
 
 “Kita selesai.”
 
-“Lima bulan lebih cepat.”
+“Lima bulan lebih cepat," balas Elysia.
 
 “Lima bulan lebih cepat.”
 
