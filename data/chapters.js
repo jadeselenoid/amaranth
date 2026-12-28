@@ -7200,7 +7200,7 @@ Vesper dibawa masuk lewat pintu samping, bukan lewat balai, dan itu sudah merupa
 
 Ia menunggu di sebuah ruangan kecil selama dua jam.
 
-Lalu pintu dibuka, dan seorang perempuan masuk sendirian, tanpa dayang, tanpa pengawal, tanpa pengumuman, dengan mahkota besi hitam yang jelas-jelas baru saja dilepas karena masih ada bekas tekanannya di dahi.
+Lalu pintu dibuka, dan seorang perempuan masuk tanpa pengawal, tanpa pengumuman, dengan mahkota besi hitam yang jelas-jelas baru saja dilepas karena masih ada bekas tekanannya di dahi.
 
 Mereka saling memandang di ruangan kecil itu.
 
