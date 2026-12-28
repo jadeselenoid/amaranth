@@ -7218,7 +7218,7 @@ Elysia lebih kurus. Itu hal pertama. Hal kedua adalah bahwa ia berjalan lebih pe
 
 Dan Elysia Pertama dari Wangsa Drakhal tertawa—pendek, kaget, dan tanpa dibuat-buat—untuk pertama kalinya dalam, menurut hitungan dayang-dayang yang kemudian membicarakannya di dapur, sekitar empat bulan.
 
-Malam itu Vesper makan di ruang makan kecil di sayap timur istana.
+Malam itu Vesper diminta makan di ruang makan kecil di sayap timur istana.
 
 Ia tidak mau makan di sana. Ia mengatakan bahwa asisten peramu makan di dapur, dan bahwa topengnya membuat makan di hadapan orang menjadi masalah teknis, dan bahwa ia lebih suka bekerja.
 
