@@ -10772,7 +10772,7 @@ Vanesha Mornhaven tidak menjawab selama cukup lama.
 
 “Empat tahun.”
 
-“Empat tahun.”
+“Empat tahun," ulang Vanesha.
 
 “Aku ratu, bukan orang baik,” kata Elysia Drakhal. “Aku merencanakan segala sesuatu empat tahun.”
 
